@@ -8,6 +8,8 @@ que llegeix l'app:
   <sortida>/zones.json      zones, a quina zona va cada emissora, la de recanvi i els feeds que
                             l'app llegeix directament quan l'usuari refresca
   <sortida>/<zona>.json     les notícies de la zona (titular, resum curt, mitjà, enllaç, imatge, hora)
+  <sortida>/mes/<zona>.json les següents notícies pròpies de la zona, més velles que les de <zona>.json, per
+                            quan l'usuari arriba al final de la llista
 
 Ús:
   python3 agrega.py --sortida sortida/ [--estat estat.json] [--informe informe.md]
@@ -44,6 +46,10 @@ FEED_MAX = 6_000_000
 ZONE_LIMIT = 20
 # Una zona amb menys notícies pròpies que això s'omple amb les de la zona de recanvi.
 ZONE_MIN_OWN = 12
+# `mes/<zona>.json`: carpeta, notícies pròpies entre els dos fitxers i quantes vegades el sostre per mitjà de la zona.
+MORE_DIR = 'mes'
+MORE_LIMIT = 60
+MORE_PER_SOURCE_FACTOR = 2
 # Les notícies més velles no entren (un feed municipal lent pot tenir-les de fa setmanes).
 MAX_AGE_DAYS = 7
 # Un feed local que s'assembla tant al «farcit» del mitjà (el que torna amb una adreça falsa) no és local.
@@ -375,6 +381,36 @@ def build_zone(zone_id, zones, by_source, built):
     return result
 
 
+def build_more(zone_id, zones, by_source, first):
+    """Les notícies pròpies de la zona que no caben a [first] (la llista de `<zona>.json`): només les més velles que
+    la més vella pròpia de la llista, sense cap que ja hi sigui, amb el doble de sostre per mitjà i fins a [MORE_LIMIT]
+    pròpies entre tots dos fitxers. Les de recanvi no hi van: cada zona té els seus fitxers."""
+    own = [i for i in first if i['zone'] == zone_id]
+    if not own:
+        return []
+    oldest = min(i['date'] for i in own)
+    zone = zones[zone_id]
+    cap = zone.get('maxPerSource', 6) * MORE_PER_SOURCE_FACTOR
+    pool = sorted((i for s in zone['sources'] for i in by_source.get(s, [])), key=lambda i: i['date'], reverse=True)
+    candidates = []
+    dedupe_into(candidates, pool, set())
+    taken = {canonical_url(i['url']) for i in own}
+    per = {}
+    for i in own:
+        per[i['source']] = per.get(i['source'], 0) + 1
+    out = []
+    for i in candidates:
+        if len(own) + len(out) >= MORE_LIMIT:
+            break
+        if canonical_url(i['url']) in taken or i['date'] > oldest or per.get(i['source'], 0) >= cap:
+            continue
+        if any(similar_titles(i['title'], f['title']) for f in first):
+            continue
+        per[i['source']] = per.get(i['source'], 0) + 1
+        out.append(dict(i, zone=zone_id))
+    return out
+
+
 def item_json(i):
     return {
         'id': hashlib.sha1(canonical_url(i['url']).encode()).hexdigest()[:12],
@@ -444,7 +480,8 @@ def run(fonts, out_dir, state, now=None, fetcher=fetch):
 
     zones = fonts['zones']
     built = {}
-    out_dir.mkdir(parents=True, exist_ok=True)
+    more_dir = out_dir / MORE_DIR
+    more_dir.mkdir(parents=True, exist_ok=True)
     changed = []
     for zid in zones:
         items = build_zone(zid, zones, by_source, built)
@@ -452,12 +489,19 @@ def run(fonts, out_dir, state, now=None, fetcher=fetch):
                'items': [item_json(i) for i in items]}
         if write_if_changed(out_dir / f'{zid}.json', doc, stamp):
             changed.append(zid)
+        more = dict(doc, items=[item_json(i) for i in build_more(zid, zones, by_source, items)])
+        if write_if_changed(more_dir / f'{zid}.json', more, stamp):
+            changed.append(f'{MORE_DIR}/{zid}')
     if write_if_changed(out_dir / 'zones.json', index_of(fonts), stamp):
         changed.append('zones')
     for old in out_dir.glob('*.json'):
         if old.stem != 'zones' and old.stem not in zones:
             old.unlink()
             changed.append(old.stem)
+    for old in more_dir.glob('*.json'):
+        if old.stem not in zones:
+            old.unlink()
+            changed.append(f'{MORE_DIR}/{old.stem}')
     return changed
 
 
@@ -527,7 +571,7 @@ def report(state, now, fail_days=REPORT_FAIL_DAYS):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--fonts', default=str(Path(__file__).with_name('fonts.json')))
-    ap.add_argument('--sortida', help='carpeta on van zones.json i <zona>.json')
+    ap.add_argument('--sortida', help='carpeta on van zones.json, <zona>.json i mes/<zona>.json')
     ap.add_argument('--index', help='només escriu zones.json en aquest fitxer (la còpia de l\'app), sense baixar res')
     ap.add_argument('--estat', help='fitxer JSON amb l\'estat de cada font (es llegeix i es reescriu)')
     ap.add_argument('--informe', help='fitxer Markdown amb les fonts amb problemes (s\'esborra si no n\'hi ha)')
