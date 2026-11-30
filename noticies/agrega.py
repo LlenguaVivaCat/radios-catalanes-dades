@@ -382,13 +382,18 @@ def build_zone(zone_id, zones, by_source, built):
 
 
 def build_more(zone_id, zones, by_source, first):
-    """Les notícies pròpies de la zona que no caben a [first] (la llista de `<zona>.json`): només les més velles que
-    la més vella pròpia de la llista, sense cap que ja hi sigui, amb el doble de sostre per mitjà i fins a [MORE_LIMIT]
-    pròpies entre tots dos fitxers. Les de recanvi no hi van: cada zona té els seus fitxers."""
+    """Les notícies pròpies de la zona que no caben a [first] (la llista de `<zona>.json`): de cada mitjà, només les més
+    velles que la més vella d'aquell mitjà a la llista (d'un mitjà que no hi és, les més velles que la més vella pròpia),
+    sense cap que ja hi sigui, amb el doble de sostre per mitjà i fins a [MORE_LIMIT] pròpies entre tots dos fitxers.
+    Les de recanvi no hi van: cada zona té els seus fitxers. El llindar és per mitjà perquè un mitjà que publica poc (la
+    seva més vella, de fa dies) no deixi fora el que els que publiquen cada dia han tret entremig."""
     own = [i for i in first if i['zone'] == zone_id]
     if not own:
         return []
     oldest = min(i['date'] for i in own)
+    oldest_by_source = {}
+    for i in own:
+        oldest_by_source[i['source']] = min(i['date'], oldest_by_source.get(i['source'], i['date']))
     zone = zones[zone_id]
     cap = zone.get('maxPerSource', 6) * MORE_PER_SOURCE_FACTOR
     pool = sorted((i for s in zone['sources'] for i in by_source.get(s, [])), key=lambda i: i['date'], reverse=True)
@@ -402,7 +407,7 @@ def build_more(zone_id, zones, by_source, first):
     for i in candidates:
         if len(own) + len(out) >= MORE_LIMIT:
             break
-        if canonical_url(i['url']) in taken or i['date'] > oldest or per.get(i['source'], 0) >= cap:
+        if canonical_url(i['url']) in taken or i['date'] > oldest_by_source.get(i['source'], oldest) or per.get(i['source'], 0) >= cap:
             continue
         if any(similar_titles(i['title'], f['title']) for f in first):
             continue
