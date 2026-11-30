@@ -18,6 +18,8 @@ que llegeix l'app:
 Només fa servir la biblioteca estàndard de Python 3.
 """
 import argparse
+import bisect
+import functools
 import hashlib
 import html
 import json
@@ -30,7 +32,7 @@ import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 import zlib
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, wait
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
@@ -59,28 +61,77 @@ REPORT_FAIL_DAYS = 2
 REPORT_SILENT_DAYS = 7
 # Feeds per zona que l'app llegeix directament en refrescar.
 LIVE_MAX = 3
+# Temps màxim per baixar un feed (amb els reintents) i per a tota la passada: un servidor que envia un byte cada pocs
+# segons, o molts feeds lents alhora, no poden aturar el robot fins que la Action es cancel·li.
+FEED_SECONDS = 60
+RUN_SECONDS = 600
+# Notícies que es queden de cada feed (les més noves), i sostres de mida abans de netejar el text.
+ITEMS_PER_FEED = 100
+RAW_TITLE_MAX = 10_000
+RAW_DESC_MAX = 200_000
+# Un enllaç o una imatge més llargs que això no són de cap notícia normal.
+URL_MAX = 2000
+# Mida màxima d'un fitxer de zona: si no hi cap, es treuen les últimes notícies.
+ZONE_FILE_MAX = 200_000
+# Una data del futur fins aquí és un error d'hora (fus horari mal declarat) i compta com a «ara»; més enllà, fora.
+FUTURE_HOURS = 2
 
 CTX = ssl.create_default_context()
 
 
 # ---------- Baixar ----------
 
-def fetch(url, timeout=20, tries=2):
-    last = None
+def fetch(url, timeout=20, tries=2, seconds=FEED_SECONDS, run_deadline=None):
+    """Baixa un feed. `timeout` és per operació de sòcol; `seconds` és el total, reintents inclosos, i mai passa de
+    `run_deadline` (temps de `time.monotonic()`)."""
+    deadline = time.monotonic() + seconds
+    if run_deadline is not None:
+        deadline = min(deadline, run_deadline)
+    last = TimeoutError('temps esgotat')
     for attempt in range(tries):
+        left = deadline - time.monotonic()
+        if left <= 0:
+            break
         try:
             req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept-Encoding': 'gzip, deflate'})
-            with urllib.request.urlopen(req, timeout=timeout, context=CTX) as r:
-                data = r.read(FEED_MAX)
+            with urllib.request.urlopen(req, timeout=min(timeout, left), context=CTX) as r:
+                data = read_until(r, deadline, timeout)
                 enc = r.headers.get('Content-Encoding', '')
                 if enc in ('gzip', 'deflate'):
                     data = inflate(data, enc)
                 return data
         except Exception as e:  # noqa: BLE001 — qualsevol error de xarxa compta igual
             last = e
-            if attempt + 1 < tries:
+            if attempt + 1 < tries and deadline - time.monotonic() > 2:
                 time.sleep(2)
     raise last
+
+
+def read_until(r, deadline, timeout):
+    """Llegeix el cos a trossos fins a [FEED_MAX] bytes, sense passar de `deadline`: cada lectura espera, com a molt,
+    el que queda."""
+    sock = getattr(getattr(getattr(r, 'fp', None), 'raw', None), '_sock', None)
+    parts, size = [], 0
+    while size < FEED_MAX:
+        left = deadline - time.monotonic()
+        if left <= 0:
+            raise TimeoutError('el feed triga massa a arribar')
+        if sock is not None:
+            try:
+                sock.settimeout(max(0.1, min(timeout, left)))
+            except OSError:
+                pass
+        try:
+            chunk = r.read1(min(65536, FEED_MAX - size)) if hasattr(r, 'read1') else r.read(min(65536, FEED_MAX - size))
+        except OSError as e:
+            if time.monotonic() >= deadline - 0.2:
+                raise TimeoutError('el feed triga massa a arribar') from e
+            raise
+        if not chunk:
+            break
+        parts.append(chunk)
+        size += len(chunk)
+    return b''.join(parts)
 
 
 def inflate(data, enc):
@@ -135,15 +186,67 @@ def catalan_to_english(s):
 
 # ---------- Text ----------
 
-# Controls C0 i C1 (menys els espais en blanc, que després s'unifiquen) i caràcters de format Unicode que poden
-# amagar o capgirar text: amplada zero, marques bidi i BOM.
-INVISIBLE = re.compile('[\x00-\x08\x0b\x0c\x0e-\x1f\x7f-\x9f\u200b-\u200f\u202a-\u202e\u2066-\u2069\ufeff]')
+# Controls C0 i C1 (menys els espais en blanc, que després s'unifiquen), tots els caràcters de format Unicode (categoria
+# Cf: amplada zero, marques bidi, guionet discrecional, BOM, etiquetes) i els «farcits» que es veuen buits.
+INVISIBLE = re.compile('[\x00-\x08\x0b\x0c\x0e-\x1f\x7f-\x9f\xad\u0600-\u0605\u061c\u06dd\u070f\u08e2\u115f\u1160'
+                       '\u180e\u200b-\u200f\u202a-\u202e\u2060-\u2064\u2066-\u206f\u3164\ufeff\uffa0\ufff9-\ufffb'
+                       '\U000110bd\U000110cd\U00013430-\U00013438\U0001bca0-\U0001bca3\U0001d173-\U0001d17a'
+                       '\U000e0001\U000e0020-\U000e007f]')
+SCRIPT_OPEN = re.compile(r'<(script|style)\b', re.I)
+SCRIPT_CLOSE = {'script': re.compile(r'</script>', re.I), 'style': re.compile(r'</style>', re.I)}
+# Una etiqueta HTML que surt després de desfer les entitats («&amp;lt;img&amp;gt;»): no ha d'arribar al text. Només les
+# etiquetes conegudes, perquè «<<Títol>>» escrit a mà no és cap etiqueta.
+TAG_AFTER_UNESCAPE = re.compile(
+    r'</?(?:a|abbr|audio|b|blockquote|br|button|code|div|em|embed|figcaption|figure|font|form|h[1-6]|hr|i|iframe|img|'
+    r'input|li|link|meta|object|ol|p|picture|pre|script|source|span|strong|style|sub|sup|svg|table|tbody|td|th|tr|u|ul|'
+    r'video)(?=[\s/>])[^<>]*>', re.I)
+
+
+def drop_scripts(s):
+    """Com `re.sub(r'<(script|style)\\b.*?</\\1>', ' ', s, flags=re.S | re.I)`, però en temps lineal: un `<script`
+    sense tancar es busca un sol cop, no un cop per cada obertura."""
+    out, pos, start, unclosed = [], 0, 0, set()
+    while True:
+        m = SCRIPT_OPEN.search(s, start)
+        if not m:
+            break
+        name = m.group(1).lower()
+        close = None if name in unclosed else SCRIPT_CLOSE[name].search(s, m.end())
+        if close is None:
+            unclosed.add(name)
+            start = m.start() + 1
+            continue
+        out.append(s[pos:m.start()])
+        out.append(' ')
+        pos = start = close.end()
+    out.append(s[pos:])
+    return ''.join(out)
+
+
+def drop_tags(s):
+    """Com `re.sub(r'<[^>]+>', ' ', s)`, en temps lineal."""
+    out, pos = [], 0
+    while True:
+        j = s.find('<', pos)
+        if j < 0:
+            break
+        k = s.find('>', j + 1)
+        if k < 0:
+            break
+        if k == j + 1:            # «<>» no és cap etiqueta
+            out.append(s[pos:j + 1])
+            pos = j + 1
+            continue
+        out.append(s[pos:j])
+        out.append(' ')
+        pos = k + 1
+    out.append(s[pos:])
+    return ''.join(out)
 
 
 def strip_html(s):
-    s = re.sub(r'<(script|style)\b.*?</\1>', ' ', s or '', flags=re.S | re.I)
-    s = re.sub(r'<[^>]+>', ' ', s)
-    s = INVISIBLE.sub('', html.unescape(s))
+    s = drop_tags(drop_scripts(s or ''))
+    s = INVISIBLE.sub('', TAG_AFTER_UNESCAPE.sub(' ', html.unescape(s)))
     return re.sub(r'\s+', ' ', s).strip()
 
 
@@ -233,17 +336,66 @@ def canonical_url(u):
 
 
 def similar_titles(a, b):
-    ta, tb = set(normalize(a).split()), set(normalize(b).split())
+    return _similar(_title_key(a), _title_key(b))
+
+
+def _title_key(t):
+    n = normalize(t)
+    return n, frozenset(n.split())
+
+
+def _similar(ka, kb):
+    (na, ta), (nb, tb) = ka, kb
     if len(ta) < 5 or len(tb) < 5:
-        return normalize(a) == normalize(b)
+        return na == nb
     # El mateix titular amb un retoc («… aquest cap de setmana!»), no dues notícies que s'assemblen.
     return len(ta & tb) / len(ta | tb) >= 0.8
+
+
+def title_key(i):
+    """El titular normalitzat d'una notícia, calculat un sol cop."""
+    k = i.get('_title')
+    if k is None:
+        k = i['_title'] = _title_key(i['title'])
+    return k
+
+
+def similar_to_any(i, items):
+    k = title_key(i)
+    return any(_similar(k, title_key(t)) for t in items)
 
 
 # ---------- Feeds ----------
 
 def local(tag):
     return tag.rsplit('}', 1)[-1]
+
+
+IMG_OPEN = re.compile(r'<img', re.I)
+IMG_SRC = re.compile(r'(?=src=["\'](https://[^"\']))', re.I)
+IMG_URL = re.compile(r'https://[^"\']+', re.I)
+
+
+def img_in_html(desc):
+    """Com `re.search(r'<img[^>]+src=["\'](https://[^"\']+)', desc, re.I)`, en temps lineal: de la primera `<img` que
+    en té, el `src` de més a la dreta abans del `>`."""
+    if not desc:
+        return None
+    srcs = [m.start() for m in IMG_SRC.finditer(desc)]
+    if not srcs:
+        return None
+    gt = -2
+    for m in IMG_OPEN.finditer(desc):
+        j = m.start()
+        if gt != -1 and gt < j + 4:
+            gt = desc.find('>', j + 4)
+        end = len(desc) if gt < 0 else gt
+        lo = bisect.bisect_left(srcs, j + 5)
+        hi = bisect.bisect_left(srcs, end)
+        if hi > lo:
+            p = srcs[hi - 1]
+            return IMG_URL.match(desc, p + 5).group(0)
+    return None
 
 
 def image_of(item, desc):
@@ -258,12 +410,38 @@ def image_of(item, desc):
                 continue
             if url.startswith('https://'):
                 return url
-    m = re.search(r'<img[^>]+src=["\'](https://[^"\']+)', desc or '', re.I)
-    return html.unescape(m.group(1)) if m else None
+    url = img_in_html(desc)
+    return html.unescape(url) if url else None
+
+
+def has_doctype(data):
+    """Si el feed porta una declaració `<!DOCTYPE` (i, per tant, entitats pròpies) abans de l'element arrel."""
+    head = data[:65536]
+    if head[:2] in (b'\xff\xfe', b'\xfe\xff'):
+        text = head.decode('utf-16', errors='ignore')
+    else:
+        text = head.decode('utf-8', errors='ignore')
+    text = text.lstrip('\ufeff')
+    pos = 0
+    while True:
+        while pos < len(text) and text[pos] in ' \t\r\n':
+            pos += 1
+        if text.startswith('<?', pos):
+            close = '?>'
+        elif text.startswith('<!--', pos):
+            close = '-->'
+        else:
+            return text.startswith('<!', pos)
+        end = text.find(close, pos)
+        if end < 0:
+            return False
+        pos = end + len(close)
 
 
 def parse_feed(data):
     """Elements d'un feed RSS 2.0, RSS 1.0 o Atom: diccionaris amb title, url, summary, image, date."""
+    if has_doctype(data):
+        raise ValueError('el feed porta DOCTYPE')
     root = ET.fromstring(data)
     if local(root.tag) not in ('rss', 'feed', 'RDF'):
         raise ValueError(f'no és un feed ({local(root.tag)})')
@@ -274,7 +452,7 @@ def parse_feed(data):
         fields = {}
         for c in it:
             fields.setdefault(local(c.tag), c)
-        title = clip_title(strip_html(fields['title'].text if 'title' in fields else ''))
+        title = clip_title(strip_html((fields['title'].text or '')[:RAW_TITLE_MAX] if 'title' in fields else ''))
         link = fields.get('link')
         url = ''
         if link is not None:
@@ -284,7 +462,7 @@ def parse_feed(data):
         desc = ''
         for k in ('description', 'summary', 'encoded', 'content'):
             if k in fields and (fields[k].text or '').strip():
-                desc = fields[k].text
+                desc = fields[k].text[:RAW_DESC_MAX]
                 break
         date = None
         for k in ('pubDate', 'published', 'updated', 'date'):
@@ -292,9 +470,11 @@ def parse_feed(data):
                 date = parse_date(fields[k].text)
                 if date:
                     break
-        if title and url.startswith(('http://', 'https://')):
-            out.append({'title': title, 'url': url, 'summary': clean_summary(desc, title),
-                        'image': image_of(it, desc), 'date': date})
+        if title and url.startswith(('http://', 'https://')) and len(url) <= URL_MAX:
+            image = image_of(it, desc)
+            if image and len(image) > URL_MAX:
+                image = None
+            out.append({'title': title, 'url': url, 'summary': clean_summary(desc, title), 'image': image, 'date': date})
     return out
 
 
@@ -329,8 +509,9 @@ def prepare(items, now, source):
         if d is None:
             continue
         if d > now + timedelta(hours=1):
-            # Data del futur (Catalunya Press en té): si és d'avui, «ara»; si és de més enllà, fora.
-            if d > now + timedelta(days=1):
+            # Data del futur (Catalunya Press en té): un error de fus horari compta com a «ara»; més enllà, fora, perquè
+            # no quedi a dalt de tot a cada passada.
+            if d > now + timedelta(hours=FUTURE_HOURS):
                 continue
             i['date'] = now
         if d < now - timedelta(days=MAX_AGE_DAYS):
@@ -338,44 +519,65 @@ def prepare(items, now, source):
         i['source'] = source['name']
         i['sourceId'] = source['id']
         keep.append(i)
+    # Les més noves de cada feed (l'ordre entre les de la mateixa hora no canvia).
+    if len(keep) > ITEMS_PER_FEED:
+        keep = sorted(keep, key=lambda i: i['date'], reverse=True)[:ITEMS_PER_FEED]
     return keep
 
 
 # ---------- Zones ----------
 
-def dedupe_into(target, items, seen_urls):
+def item_id(i):
+    """L'id que veu l'app: 12 xifres hexadecimals de l'adreça canònica."""
+    k = i.get('_id')
+    if k is None:
+        k = i['_id'] = hashlib.sha1(canonical_url(i['url']).encode()).hexdigest()[:12]
+    return k
+
+
+def dedupe_into(target, items, seen_ids):
+    """Afegeix a [target] les que no hi són: ni el mateix id (la mateixa adreça, o dues adreces amb el mateix id) ni un
+    titular semblant."""
     for i in items:
-        key = canonical_url(i['url'])
-        if key in seen_urls or any(similar_titles(i['title'], t['title']) for t in target):
+        key = item_id(i)
+        if key in seen_ids or similar_to_any(i, target):
             continue
-        seen_urls.add(key)
+        seen_ids.add(key)
         target.append(i)
 
 
 def build_zone(zone_id, zones, by_source, built):
-    """Llista d'una zona: les seves fonts primer; si en té poques, s'omple amb la zona de recanvi."""
+    """Llista d'una zona: les seves fonts primer; si en té poques, s'omple amb la zona de recanvi.
+
+    El sostre per mitjà s'aplica alhora que es treuen els repetits, i un titular només es compara amb els que ja han
+    entrat: un mitjà que copia els titulars dels altres no en pot treure cap més enllà del seu propi sostre."""
     if zone_id in built:
         return built[zone_id]
     zone = zones[zone_id]
     cap = zone.get('maxPerSource', 6)
     pool = sorted((i for s in zone['sources'] for i in by_source.get(s, [])), key=lambda i: i['date'], reverse=True)
     own, seen, per = [], set(), {}
-    candidates = []
-    dedupe_into(candidates, pool, seen)
-    for i in candidates:
+    for i in pool:
+        if len(own) >= ZONE_LIMIT:
+            break
+        key = item_id(i)
+        if key in seen:
+            continue
         # Per mitjà, no per feed: El Punt Avui hi entra amb el feed del municipi i el de la comarca.
         if per.get(i['source'], 0) >= cap:
             continue
+        if similar_to_any(i, own):
+            continue
+        seen.add(key)
         per[i['source']] = per.get(i['source'], 0) + 1
         own.append(dict(i, zone=zone_id))
-        if len(own) >= ZONE_LIMIT:
-            break
     result = own
     fallback = zone.get('fallback')
     if fallback and len(own) < ZONE_MIN_OWN:
+        # Cap de recanvi amb l'adreça d'una de pròpia, tampoc de les que el sostre ha deixat fora.
+        seen |= {item_id(i) for i in pool}
         extra = []
-        dedupe_into(extra, [i for i in build_zone(fallback, zones, by_source, built)
-                            if not any(similar_titles(i['title'], o['title']) for o in own)], seen)
+        dedupe_into(extra, [i for i in build_zone(fallback, zones, by_source, built) if not similar_to_any(i, own)], seen)
         result = own + extra[:ZONE_LIMIT - len(own)]
     built[zone_id] = result
     return result
@@ -397,20 +599,20 @@ def build_more(zone_id, zones, by_source, first):
     zone = zones[zone_id]
     cap = zone.get('maxPerSource', 6) * MORE_PER_SOURCE_FACTOR
     pool = sorted((i for s in zone['sources'] for i in by_source.get(s, [])), key=lambda i: i['date'], reverse=True)
-    candidates = []
-    dedupe_into(candidates, pool, set())
-    taken = {canonical_url(i['url']) for i in own}
+    seen = {item_id(i) for i in first}
     per = {}
     for i in own:
         per[i['source']] = per.get(i['source'], 0) + 1
     out = []
-    for i in candidates:
+    for i in pool:
         if len(own) + len(out) >= MORE_LIMIT:
             break
-        if canonical_url(i['url']) in taken or i['date'] > oldest_by_source.get(i['source'], oldest) or per.get(i['source'], 0) >= cap:
+        if item_id(i) in seen or i['date'] > oldest_by_source.get(i['source'], oldest) or per.get(i['source'], 0) >= cap:
             continue
-        if any(similar_titles(i['title'], f['title']) for f in first):
+        # Com a la llista: només es compara amb les que ja hi són, perquè un mitjà que copia no en tregui d'altres.
+        if similar_to_any(i, first) or similar_to_any(i, out):
             continue
+        seen.add(item_id(i))
         per[i['source']] = per.get(i['source'], 0) + 1
         out.append(dict(i, zone=zone_id))
     return out
@@ -418,7 +620,7 @@ def build_more(zone_id, zones, by_source, first):
 
 def item_json(i):
     return {
-        'id': hashlib.sha1(canonical_url(i['url']).encode()).hexdigest()[:12],
+        'id': item_id(i),
         'title': i['title'],
         'summary': i['summary'] or None,
         'url': i['url'],
@@ -437,8 +639,14 @@ def run(fonts, out_dir, state, now=None, fetcher=fetch):
     sources = fonts['sources']
     controls = fonts.get('controls', {})
     urls = sorted({s['url'] for s in sources.values()} | set(controls.values()))
-    with ThreadPoolExecutor(16) as ex:
-        raw = dict(zip(urls, ex.map(lambda u: _safe(fetcher, u), urls)))
+    run_deadline = time.monotonic() + RUN_SECONDS
+    if fetcher is fetch:
+        fetcher = functools.partial(fetch, run_deadline=run_deadline)
+    ex = ThreadPoolExecutor(16)
+    futures = {u: ex.submit(_safe, fetcher, u) for u in urls}
+    wait(futures.values(), timeout=RUN_SECONDS + 30)
+    raw = {u: f.result() if f.done() else TimeoutError('la passada ha esgotat el temps') for u, f in futures.items()}
+    ex.shutdown(wait=False, cancel_futures=True)
 
     control_links = {}
     for host, url in controls.items():
@@ -490,11 +698,10 @@ def run(fonts, out_dir, state, now=None, fetcher=fetch):
     changed = []
     for zid in zones:
         items = build_zone(zid, zones, by_source, built)
-        doc = {'zone': zid, 'name': zones[zid]['name'], 'title': zones[zid]['title'],
-               'items': [item_json(i) for i in items]}
+        doc = zone_doc(zid, zones[zid], items)
         if write_if_changed(out_dir / f'{zid}.json', doc, stamp):
             changed.append(zid)
-        more = dict(doc, items=[item_json(i) for i in build_more(zid, zones, by_source, items)])
+        more = zone_doc(zid, zones[zid], build_more(zid, zones, by_source, items), {i['id'] for i in doc['items']})
         if write_if_changed(more_dir / f'{zid}.json', more, stamp):
             changed.append(f'{MORE_DIR}/{zid}')
     if write_if_changed(out_dir / 'zones.json', index_of(fonts), stamp):
@@ -508,6 +715,21 @@ def run(fonts, out_dir, state, now=None, fetcher=fetch):
             old.unlink()
             changed.append(f'{MORE_DIR}/{old.stem}')
     return changed
+
+
+def zone_doc(zid, zone, items, exclude=()):
+    """El document d'una zona: cada id un sol cop (i cap de [exclude]) i, com a molt, [ZONE_FILE_MAX] bytes."""
+    out, ids = [], set(exclude)
+    for i in items:
+        j = item_json(i)
+        if j['id'] in ids:
+            continue
+        ids.add(j['id'])
+        out.append(j)
+    doc = {'zone': zid, 'name': zone['name'], 'title': zone['title'], 'items': out}
+    while out and len(json.dumps(doc, ensure_ascii=False, separators=(',', ':')).encode()) > ZONE_FILE_MAX:
+        out.pop()
+    return doc
 
 
 def index_of(fonts):
