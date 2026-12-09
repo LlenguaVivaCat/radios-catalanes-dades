@@ -1,5 +1,5 @@
 {
-  "serial": 12,
+  "serial": 13,
   "version": 2,
   "source": "llenguaviva.cat",
   "license": "Tots els drets reservats",
@@ -61,11 +61,11 @@
         "type": "triton",
         "mount": "RAC_1AAC_RW",
         "clock": {
-          "baseMs": 1790820898000,
+          "baseMs": 1796258779440,
           "segmentMs": 9984.580498866213,
           "encoderOffsetsMs": {
-            "22743": 560016,
-            "27773": 0
+            "20053": 499839851,
+            "27923": 0
           }
         },
         "latencySeconds": 70
@@ -716,7 +716,6 @@
         "lat": 41.4,
         "lon": 2.198
       },
-      "newUntil": "2026-11-25",
       "band": "am",
       "region": "barcelona",
       "coverage": "territory"
