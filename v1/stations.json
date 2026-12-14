@@ -1,5 +1,5 @@
 {
-  "serial": 15,
+  "serial": 16,
   "version": 2,
   "source": "llenguaviva.cat",
   "license": "Tots els drets reservats",
@@ -719,6 +719,30 @@
       "band": "am",
       "region": "barcelona",
       "coverage": "territory"
+    },
+    {
+      "id": "digitalhitsfm",
+      "name": "Digital Hits FM",
+      "shortName": "Digital Hits",
+      "territory": "catalunya",
+      "category": "musical",
+      "streamUrl": "https://dhits.frilab.com:8443/dhits",
+      "streamType": "mp3",
+      "fallbackUrls": [],
+      "website": "https://www.digitalhits.cat/",
+      "logo": "digitalhitsfm",
+      "hasIcyMetadata": false,
+      "lang": "ca",
+      "place": {
+        "name": "Sabadell",
+        "area": "Vallès Occidental",
+        "lat": 41.5483,
+        "lon": 2.1075
+      },
+      "band": "am",
+      "region": "barcelona",
+      "coverage": "territory",
+      "newUntil": "2026-12-21"
     },
     {
       "id": "coolturafm",
@@ -3174,7 +3198,7 @@
       "fallbackUrls": [
         "https://enacast.com/emunfmradio/streams/HD"
       ],
-      "website": "https://www.emunfmradio.cat/",
+      "website": "https://www.emun.cat/",
       "logo": "emunfmradio",
       "hasIcyMetadata": false,
       "lang": "ca",
