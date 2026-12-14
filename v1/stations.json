@@ -1,5 +1,5 @@
 {
-  "serial": 16,
+  "serial": 17,
   "version": 2,
   "source": "llenguaviva.cat",
   "license": "Tots els drets reservats",
@@ -47,7 +47,7 @@
       "logo": "rac1",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -16.1,
+      "loudnessLufs": -18,
       "lowBitrateUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/RAC_1AAC.aac",
       "lowDelayUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/RAC_1AAC_LD.aac",
       "place": {
@@ -110,7 +110,7 @@
       "logo": "apuntfm",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -19.9,
+      "loudnessLufs": -18.7,
       "place": {
         "name": "Burjassot",
         "area": "Horta Nord",
@@ -184,7 +184,7 @@
       "logo": "radio4",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -14.8,
+      "loudnessLufs": -15.9,
       "lowBitrateUrl": "https://dispatcher.rndfnk.com/crtve/rner4/main/aac/low",
       "place": {
         "name": "Barcelona",
@@ -235,7 +235,7 @@
       "logo": "flaixfm",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -8.8,
+      "loudnessLufs": -7.8,
       "place": {
         "name": "Barcelona",
         "area": "Barcelonès",
@@ -339,7 +339,7 @@
       "logo": "radiovilablareix",
       "hasIcyMetadata": true,
       "lang": "ca",
-      "loudnessLufs": -10.4,
+      "loudnessLufs": -8.5,
       "lowBitrateUrl": "https://enacast.com/radiovilablareix/streams/SD",
       "place": {
         "name": "Vilablareix",
@@ -363,7 +363,7 @@
       "logo": "ib3",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -17.7,
+      "loudnessLufs": -19.2,
       "badge": "Menorca",
       "place": {
         "name": "Maó",
@@ -387,7 +387,7 @@
       "logo": "ib3",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -17.4,
+      "loudnessLufs": -17.6,
       "badge": "Pitiüses",
       "place": {
         "name": "Eivissa",
@@ -435,7 +435,7 @@
       "logo": "radioribaroja",
       "hasIcyMetadata": true,
       "lang": "ca",
-      "loudnessLufs": -11.8,
+      "loudnessLufs": -12.8,
       "lowBitrateUrl": "https://enacast.com/radioribarroja/streams/SD",
       "place": {
         "name": "Riba-roja de Túria",
@@ -459,7 +459,7 @@
       "logo": "radiobenicarlo",
       "hasIcyMetadata": true,
       "lang": "ca",
-      "loudnessLufs": -14.7,
+      "loudnessLufs": -15.7,
       "lowBitrateUrl": "https://enacast.com/radiobenicarlo/streams/SD",
       "place": {
         "name": "Benicarló",
@@ -506,7 +506,7 @@
       "logo": "tarragonaradio",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -18,
+      "loudnessLufs": -14.9,
       "place": {
         "name": "Tarragona",
         "area": "Tarragonès",
@@ -529,7 +529,7 @@
       "logo": "canalblau",
       "hasIcyMetadata": true,
       "lang": "ca",
-      "loudnessLufs": -21.1,
+      "loudnessLufs": -23.3,
       "place": {
         "name": "Vilanova i la Geltrú",
         "area": "Garraf",
@@ -550,7 +550,7 @@
       "logo": "radiosabadell",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -20.9,
+      "loudnessLufs": -22.2,
       "place": {
         "name": "Sabadell",
         "area": "Vallès Occidental",
@@ -573,7 +573,7 @@
       "logo": "radiovic",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -19.3,
+      "loudnessLufs": -18.2,
       "place": {
         "name": "Vic",
         "area": "Osona",
@@ -660,7 +660,7 @@
       "logo": "radioestel",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -12.4,
+      "loudnessLufs": -13.8,
       "place": {
         "name": "Barcelona",
         "area": "Barcelonès",
@@ -684,7 +684,7 @@
       "logo": "flaixbac",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -8.4,
+      "loudnessLufs": -9.6,
       "place": {
         "name": "Barcelona",
         "area": "Barcelonès",
@@ -733,16 +733,17 @@
       "logo": "digitalhitsfm",
       "hasIcyMetadata": false,
       "lang": "ca",
+      "loudnessLufs": -11.7,
       "place": {
         "name": "Sabadell",
         "area": "Vallès Occidental",
         "lat": 41.5483,
         "lon": 2.1075
       },
+      "newUntil": "2026-12-21",
       "band": "am",
       "region": "barcelona",
-      "coverage": "territory",
-      "newUntil": "2026-12-21"
+      "coverage": "territory"
     },
     {
       "id": "coolturafm",
@@ -757,7 +758,7 @@
       "logo": "coolturafm",
       "hasIcyMetadata": true,
       "lang": "ca",
-      "loudnessLufs": -26.6,
+      "loudnessLufs": -8.1,
       "place": {
         "name": "Barcelona",
         "area": "Barcelonès",
@@ -780,7 +781,7 @@
       "logo": "radiojoventut",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -14.6,
+      "loudnessLufs": -13.3,
       "place": {
         "name": "Barcelona",
         "area": "Barcelonès",
@@ -803,7 +804,7 @@
       "logo": "terrassaradio",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -19,
+      "loudnessLufs": -17.9,
       "place": {
         "name": "Terrassa",
         "area": "Vallès Occidental",
@@ -853,7 +854,7 @@
       "logo": "radiob",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -20.8,
+      "loudnessLufs": -22.4,
       "lowBitrateUrl": "https://streaming.enacast.com/radiob56.mp3",
       "place": {
         "name": "Badalona",
@@ -902,7 +903,7 @@
       "logo": "mataroradio",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -12.4,
+      "loudnessLufs": -14.2,
       "lowBitrateUrl": "https://streaming.enacast.com/mataroradioSD.mp3",
       "place": {
         "name": "Mataró",
@@ -926,7 +927,7 @@
       "logo": "cugatmedia",
       "hasIcyMetadata": true,
       "lang": "ca",
-      "loudnessLufs": -16.5,
+      "loudnessLufs": -18.2,
       "lowBitrateUrl": "https://directe.cugat.cat/directe.mp3",
       "place": {
         "name": "Sant Cugat del Vallès",
@@ -952,7 +953,7 @@
       "logo": "radiocornella",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -14.6,
+      "loudnessLufs": -9.7,
       "place": {
         "name": "Cornellà de Llobregat",
         "area": "Baix Llobregat",
@@ -1003,7 +1004,7 @@
       "logo": "radiorubi",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -12.1,
+      "loudnessLufs": -12.2,
       "lowBitrateUrl": "https://streaming.enacast.com/radiorubi56.mp3",
       "place": {
         "name": "Rubí",
@@ -1077,7 +1078,7 @@
       "logo": "radiomollet",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -19.5,
+      "loudnessLufs": -21.3,
       "lowBitrateUrl": "https://streaming.enacast.com/radiomollet56.mp3",
       "place": {
         "name": "Mollet del Vallès",
@@ -1101,7 +1102,7 @@
       "logo": "radiogava",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -14.2,
+      "loudnessLufs": -17.8,
       "place": {
         "name": "Gavà",
         "area": "Baix Llobregat",
@@ -1124,7 +1125,7 @@
       "logo": "ripolletradio",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -12.1,
+      "loudnessLufs": -13.3,
       "place": {
         "name": "Ripollet",
         "area": "Vallès Occidental",
@@ -1147,7 +1148,7 @@
       "logo": "radiobarbera",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -16.9,
+      "loudnessLufs": -18.1,
       "place": {
         "name": "Barberà del Vallès",
         "area": "Vallès Occidental",
@@ -1172,7 +1173,7 @@
       "logo": "radiopineda",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -8.4,
+      "loudnessLufs": -19.6,
       "lowBitrateUrl": "https://streaming.enacast.com/radiopineda56.mp3",
       "place": {
         "name": "Pineda de Mar",
@@ -1272,7 +1273,7 @@
       "logo": "radioesparreguera",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -31.1,
+      "loudnessLufs": -27.1,
       "place": {
         "name": "Esparreguera",
         "area": "Baix Llobregat",
@@ -1347,7 +1348,7 @@
       "logo": "radiocalella",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -13.3,
+      "loudnessLufs": -14.6,
       "place": {
         "name": "Calella",
         "area": "Maresme",
@@ -1372,7 +1373,7 @@
       "logo": "radiosantquirze",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -6.2,
+      "loudnessLufs": -3.5,
       "lowBitrateUrl": "https://streaming.enacast.com/radiosantquirze56.mp3",
       "place": {
         "name": "Sant Quirze del Vallès",
@@ -1398,7 +1399,7 @@
       "logo": "onamalgrat",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -9.3,
+      "loudnessLufs": -12.4,
       "place": {
         "name": "Malgrat de Mar",
         "area": "Maresme",
@@ -1423,7 +1424,7 @@
       "logo": "radiotordera",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -14.4,
+      "loudnessLufs": -13.4,
       "place": {
         "name": "Tordera",
         "area": "Maresme",
@@ -1472,7 +1473,7 @@
       "logo": "rap107",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -18.9,
+      "loudnessLufs": -23.9,
       "place": {
         "name": "Parets del Vallès",
         "area": "Vallès Oriental",
@@ -1497,7 +1498,7 @@
       "logo": "radiocaldes",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -13.7,
+      "loudnessLufs": -12.7,
       "place": {
         "name": "Caldes de Montbui",
         "area": "Vallès Oriental",
@@ -1522,7 +1523,7 @@
       "logo": "radiosilenci",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -19,
+      "loudnessLufs": -20.6,
       "lowBitrateUrl": "https://streaming.enacast.com/radiosilenci56.mp3",
       "place": {
         "name": "la Garriga",
@@ -1681,7 +1682,7 @@
       "logo": "radiovitamenia",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -22.6,
+      "loudnessLufs": -14.7,
       "lowBitrateUrl": "https://streaming.enacast.com/radiovitameniaSD.mp3",
       "place": {
         "name": "Santa Maria de Palautordera",
@@ -1732,7 +1733,7 @@
       "logo": "matadeperaradio",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -29.1,
+      "loudnessLufs": -30.1,
       "lowBitrateUrl": "https://streaming.enacast.com/radiomatadeperaSD.mp3",
       "place": {
         "name": "Matadepera",
@@ -1808,7 +1809,7 @@
       "logo": "radiosantesteve",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -11.3,
+      "loudnessLufs": -10.3,
       "lowBitrateUrl": "https://streaming.enacast.com/radiosantesteveSD.mp3",
       "place": {
         "name": "Sant Esteve Sesrovires",
@@ -1834,7 +1835,7 @@
       "logo": "radiovila",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -18.2,
+      "loudnessLufs": -25.1,
       "place": {
         "name": "Viladecavalls",
         "area": "Vallès Occidental",
@@ -1859,7 +1860,7 @@
       "logo": "onacodinenca",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -22.6,
+      "loudnessLufs": -25.9,
       "lowBitrateUrl": "https://streaming.enacast.com/onacodinencaSD.mp3",
       "place": {
         "name": "Sant Feliu de Codines",
@@ -1906,7 +1907,7 @@
       "logo": "radiocabrera",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -19.7,
+      "loudnessLufs": -18,
       "place": {
         "name": "Cabrera de Mar",
         "area": "Maresme",
@@ -1931,6 +1932,7 @@
       "logo": "radiovallromanes",
       "hasIcyMetadata": false,
       "lang": "ca",
+      "loudnessLufs": -9.2,
       "lowBitrateUrl": "https://relay.stream.enacast-cloud.com:30363/radiovallromanesSD.mp3",
       "place": {
         "name": "Vallromanes",
@@ -2005,7 +2007,7 @@
       "logo": "palafrugell",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -12.2,
+      "loudnessLufs": -14.7,
       "place": {
         "name": "Palafrugell",
         "area": "Baix Empordà",
@@ -2079,7 +2081,7 @@
       "logo": "radiocassa",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -11.7,
+      "loudnessLufs": -10.2,
       "place": {
         "name": "Cassà de la Selva",
         "area": "Gironès",
@@ -2175,7 +2177,7 @@
       "logo": "radiocelra",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -19.8,
+      "loudnessLufs": -16.3,
       "lowBitrateUrl": "https://streaming.enacast.com/radiocelra56.mp3",
       "place": {
         "name": "Celrà",
@@ -2223,7 +2225,7 @@
       "logo": "radiosantgregori",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -21,
+      "loudnessLufs": -22,
       "place": {
         "name": "Sant Gregori",
         "area": "Gironès",
@@ -2272,7 +2274,7 @@
       "logo": "radiolesplanes",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -23,
+      "loudnessLufs": -21.5,
       "place": {
         "name": "les Planes d'Hostoles",
         "area": "Garrotxa",
@@ -2295,7 +2297,7 @@
       "logo": "radiomanresa",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -17.8,
+      "loudnessLufs": -8,
       "lowBitrateUrl": "https://streaming.enacast.com/taronjadigital-bages56.mp3",
       "place": {
         "name": "Manresa",
@@ -2395,7 +2397,7 @@
       "logo": "radiosantfruitos",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -10.9,
+      "loudnessLufs": -10.4,
       "place": {
         "name": "Sant Fruitós de Bages",
         "area": "Bages",
@@ -2420,7 +2422,7 @@
       "logo": "radiotaradell",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -9.7,
+      "loudnessLufs": -12.9,
       "lowBitrateUrl": "https://streaming.enacast.com/radiotaradellSD.mp3",
       "place": {
         "name": "Taradell",
@@ -2446,7 +2448,7 @@
       "logo": "radiosuria",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -13.8,
+      "loudnessLufs": -17.5,
       "lowBitrateUrl": "https://streaming.enacast.com/radiosuriaSD.mp3",
       "place": {
         "name": "Súria",
@@ -2470,7 +2472,7 @@
       "logo": "radiopuigreig",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -7.8,
+      "loudnessLufs": -13.8,
       "lowBitrateUrl": "https://streaming.enacast.com/radiopuigreig56.mp3",
       "place": {
         "name": "Puig-reig",
@@ -2545,7 +2547,7 @@
       "logo": "radiomontesquiu",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -13.2,
+      "loudnessLufs": -14.2,
       "place": {
         "name": "Montesquiu",
         "area": "Osona",
@@ -2570,7 +2572,7 @@
       "logo": "radioelvendrell",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -16.6,
+      "loudnessLufs": -17.7,
       "place": {
         "name": "el Vendrell",
         "area": "Baix Penedès",
@@ -2595,7 +2597,7 @@
       "logo": "calafellradio",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -11.5,
+      "loudnessLufs": -12.2,
       "lowBitrateUrl": "https://streaming.enacast.com/calafellradio56.mp3",
       "place": {
         "name": "Calafell",
@@ -2619,7 +2621,7 @@
       "logo": "radiomaricel",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -21.8,
+      "loudnessLufs": -23,
       "place": {
         "name": "Sitges",
         "area": "Garraf",
@@ -2642,7 +2644,7 @@
       "logo": "radiopiera",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -16.4,
+      "loudnessLufs": -9.7,
       "place": {
         "name": "Piera",
         "area": "Anoia",
@@ -2665,7 +2667,7 @@
       "logo": "radiocubelles",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -11.1,
+      "loudnessLufs": -12.7,
       "lowBitrateUrl": "https://streaming.enacast.com/cubelles56.mp3",
       "place": {
         "name": "Cubelles",
@@ -2689,7 +2691,7 @@
       "logo": "radiogelida",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -18.6,
+      "loudnessLufs": -19.8,
       "place": {
         "name": "Gelida",
         "area": "Alt Penedès",
@@ -2714,7 +2716,7 @@
       "logo": "onalatorre",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -16.9,
+      "loudnessLufs": -16.4,
       "place": {
         "name": "la Torre de Claramunt",
         "area": "Anoia",
@@ -2739,7 +2741,7 @@
       "logo": "sarrocaradio",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -23,
+      "loudnessLufs": -21.2,
       "lowBitrateUrl": "https://streaming.enacast.com/santmartisarrocaSD.mp3",
       "place": {
         "name": "Sant Martí Sarroca",
@@ -2814,7 +2816,7 @@
       "logo": "rodadeberaradio",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -10.1,
+      "loudnessLufs": -14.4,
       "lowBitrateUrl": "https://streaming.enacast.com/radiorodadeberaSD.mp3",
       "place": {
         "name": "Roda de Berà",
@@ -3044,7 +3046,7 @@
       "logo": "antenacaro",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -7.3,
+      "loudnessLufs": -8.9,
       "lowBitrateUrl": "https://streaming.enacast.com/antenacaro56.mp3",
       "place": {
         "name": "Roquetes",
@@ -3070,7 +3072,7 @@
       "logo": "radioulldecona",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -14,
+      "loudnessLufs": -15.2,
       "lowBitrateUrl": "https://enacast.com/radioulldecona/streams/SD",
       "place": {
         "name": "Ulldecona",
@@ -3097,7 +3099,7 @@
       "logo": "laplanaradio",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -21.6,
+      "loudnessLufs": -18.6,
       "lowBitrateUrl": "https://streaming.enacast.com/laplanaradio56.mp3",
       "place": {
         "name": "Santa Bàrbara",
@@ -3127,7 +3129,7 @@
       "logo": "radiotarrega",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -9,
+      "loudnessLufs": -11.4,
       "place": {
         "name": "Tàrrega",
         "area": "Urgell",
@@ -3152,7 +3154,7 @@
       "logo": "alpicatradio",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -12.4,
+      "loudnessLufs": -13.4,
       "place": {
         "name": "Alpicat",
         "area": "Segrià",
@@ -3177,7 +3179,7 @@
       "logo": "radiosioagramunt",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -24.2,
+      "loudnessLufs": -26.1,
       "place": {
         "name": "Agramunt",
         "area": "Urgell",
@@ -3202,7 +3204,7 @@
       "logo": "emunfmradio",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -20.7,
+      "loudnessLufs": -18.9,
       "place": {
         "name": "Torrefarrera",
         "area": "Segrià",
@@ -3225,7 +3227,7 @@
       "logo": "andorramusica",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -24.8,
+      "loudnessLufs": -22.1,
       "place": {
         "name": "Andorra la Vella",
         "area": "Andorra",
@@ -3255,7 +3257,7 @@
       "logo": "aldaiaradio",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -24.1,
+      "loudnessLufs": -25,
       "lowBitrateUrl": "https://streaming.enacast.com/aldaiaradioSD.mp3",
       "place": {
         "name": "Aldaia",
@@ -3304,7 +3306,7 @@
       "logo": "laveudondara",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -8.6,
+      "loudnessLufs": -10.2,
       "lowBitrateUrl": "https://streaming.enacast.com/laveudondaraSD.mp3",
       "place": {
         "name": "Ondara",
@@ -3358,7 +3360,7 @@
       "logo": "onamed",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -12.5,
+      "loudnessLufs": -14.9,
       "lowBitrateUrl": "https://streaming.enacast.com/onamediterrania56.mp3",
       "place": {
         "name": "Palma",
@@ -3385,7 +3387,7 @@
       "logo": "alcudiaradio",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -24.4,
+      "loudnessLufs": -22.9,
       "lowBitrateUrl": "https://streaming.enacast.com/alcudiaradio56.mp3",
       "place": {
         "name": "Alcúdia",
