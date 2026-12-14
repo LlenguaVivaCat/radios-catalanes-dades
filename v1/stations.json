@@ -1,5 +1,5 @@
 {
-  "serial": 14,
+  "serial": 15,
   "version": 2,
   "source": "llenguaviva.cat",
   "license": "Tots els drets reservats",
@@ -1186,7 +1186,7 @@
     },
     {
       "id": "molinsdereiradio",
-      "name": "Molins de Rei Ràdio",
+      "name": "Ràdio Molins de Rei",
       "shortName": "Molins de Rei",
       "territory": "catalunya",
       "category": "local",
