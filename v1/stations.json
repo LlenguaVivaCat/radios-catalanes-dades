@@ -1,5 +1,5 @@
 {
-  "serial": 17,
+  "serial": 18,
   "version": 2,
   "source": "llenguaviva.cat",
   "license": "Tots els drets reservats",
@@ -61,7 +61,7 @@
         "type": "triton",
         "mount": "RAC_1AAC_RW",
         "clock": {
-          "baseMs": 1796758670541,
+          "baseMs": 1796758720068,
           "segmentMs": 9984.580498866213,
           "encoderOffsetsMs": {
             "20053": 0,
