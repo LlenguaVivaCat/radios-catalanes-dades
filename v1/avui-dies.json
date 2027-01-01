@@ -1,5 +1,5 @@
 {
-  "serial": 8,
+  "serial": 9,
   "versio": 2,
  "iniciCicle": "2026-11-16",
  "fonts": {
@@ -3939,8 +3939,8 @@
      "fontId": "pamies-tematic"
     },
     {
-     "text": "Dites populars i refranys del mes de març",
-     "fontId": "pamies-tematic"
+     "text": "Boires de març, fred de maig.",
+     "fontId": "viquidites"
     }
    ],
    "efemerides": [
@@ -7159,6 +7159,22 @@
      "text": "Maig calent i plujós, fan l'any ric i abundós",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1904,
+      "text": "La revista «Joventut» comença a publicar en fulletons la novel·la «Solitud», de Caterina Albert, Víctor Català.",
+      "url": "https://ca.wikipedia.org/wiki/Solitud"
+     }
+    ],
+    [
+     {
+      "any": 1971,
+      "text": "Mor a Barcelona l'historiador i escriptor Ferran Soldevila i Zubiburu.",
+      "url": "https://ca.wikipedia.org/wiki/Ferran_Soldevila_i_Zubiburu"
+     }
+    ]
    ]
   },
   "05-20": {
@@ -7206,6 +7222,22 @@
      "text": "Sant Baldiri, a vint de maig; el dinou és la vigília; tant si plou com si no plou, la vigília és el dinou",
      "fontId": "gargallo"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1922,
+      "text": "Neix a Reus, al Baix Camp, el poeta, crític, traductor i lingüista Gabriel Ferrater i Soler.",
+      "url": "https://ca.wikipedia.org/wiki/Gabriel_Ferrater_i_Soler"
+     }
+    ],
+    [
+     {
+      "any": 1888,
+      "text": "S'inaugura oficialment a Barcelona l'Exposició Universal, amb el rei Alfons XIII, de dos anys, i la reina regent.",
+      "url": "https://ca.wikipedia.org/wiki/Exposici%C3%B3_Universal_de_Barcelona"
+     }
+    ]
    ]
   },
   "05-21": {
@@ -7239,8 +7271,8 @@
    ],
    "refranys": [
     {
-     "text": "A l'ase, al mes de maig li ve una vegada a l'any, però per a l'enamorat ho és tot l'any",
-     "fontId": "pamies-tematic"
+     "text": "Una flor no fa maig.",
+     "fontId": "viquidites"
     },
     {
      "text": "Maig, a segar vaig.",
@@ -7254,6 +7286,22 @@
      "text": "Ningú s'alabi del blat, fins que el maig no hagi passat",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1886,
+      "text": "S'estrena al teatre Romea de Barcelona «El lliri d'aigua», de Frederic Soler, Serafí Pitarra.",
+      "url": "https://ca.wikipedia.org/wiki/El_lliri_d'aigua"
+     }
+    ],
+    [
+     {
+      "any": 1966,
+      "text": "Mor a Barcelona el dibuixant i caricaturista Ricard Opisso i Sala, nascut a Tarragona.",
+      "url": "https://ca.wikipedia.org/wiki/Ricard_Opisso_i_Sala"
+     }
+    ]
    ]
   },
   "05-22": {
@@ -7304,6 +7352,22 @@
      "text": "Beneïda Santa Rita, feu-me casar de seguida",
      "fontId": "gargallo"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1909,
+      "text": "S'inaugura a València l'Exposició Regional Valenciana, una mostra del comerç i la indústria.",
+      "url": "https://ca.wikipedia.org/wiki/Exposici%C3%B3_Regional_Valenciana_del_1909"
+     }
+    ],
+    [
+     {
+      "any": 1865,
+      "text": "Neix a la ciutat de Barcelona el compositor català Enric Morera i Viura.",
+      "url": "https://ca.wikipedia.org/wiki/Enric_Morera_i_Viura"
+     }
+    ]
    ]
   },
   "05-23": {
@@ -7335,6 +7399,22 @@
      "text": "Per Nadal, ventura, per Sant Joan, desventura",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1925,
+      "text": "Neix a Palma el poeta, assagista, editor i activista cultural Josep Maria Llompart de la Peña.",
+      "url": "https://ca.wikipedia.org/wiki/Josep_Maria_Llompart_de_la_Pe%C3%B1a"
+     }
+    ],
+    [
+     {
+      "any": 1423,
+      "text": "Mor al castell de Peníscola Benet XIII, el papa Luna, papa de l'obediència d'Avinyó.",
+      "url": "https://ca.wikipedia.org/wiki/Benet_XIII"
+     }
+    ]
    ]
   },
   "05-24": {
@@ -7351,7 +7431,7 @@
    ],
    "refranys": [
     {
-     "text": "Per la Mare de Déu Carmeta, a sembrar la mongeta.",
+     "text": "Febres de maig, salut per tot l'any.",
      "fontId": "viquidites"
     },
     {
@@ -7366,6 +7446,22 @@
      "text": "Per la Mare de Déu de setembre, els raïms són bons per a prendre.",
      "fontId": "viquidites"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1928,
+      "text": "Comencen a la vall de Ribes, al Ripollès, les obres del cremallera de Ribes de Freser a Queralbs i Núria.",
+      "url": "https://ca.wikipedia.org/wiki/Cremallera_de_N%C3%BAria"
+     }
+    ],
+    [
+     {
+      "any": 1914,
+      "text": "Neix a València el director de cinema, guionista i advocat Lluís Lúcia i Mingarro.",
+      "url": "https://ca.wikipedia.org/wiki/Llu%C3%ADs_L%C3%BAcia_i_Mingarro"
+     }
+    ]
    ]
   },
   "05-25": {
@@ -7416,6 +7512,22 @@
      "text": "Sant Urbà, lleva vi i no dóna pa",
      "fontId": "gargallo"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1933,
+      "text": "El Parlament de Catalunya vota l'Estatut Interior, la primera llei amb rang de llei fonamental de Catalunya.",
+      "url": "https://ca.wikipedia.org/wiki/Estatut_de_R%C3%A8gim_Interior_de_Catalunya"
+     }
+    ],
+    [
+     {
+      "any": 1853,
+      "text": "Neix a Vila-seca, al Tarragonès, la metgessa i pedagoga Maria Elena Maseras i Ribera.",
+      "url": "https://ca.wikipedia.org/wiki/Maria_Elena_Maseras_i_Ribera"
+     }
+    ]
    ]
   },
   "05-26": {
@@ -7457,6 +7569,22 @@
      "text": "Per Sant Feliu es vesteix de gala [o pinta] la perdiu",
      "fontId": "gargallo"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1963,
+      "text": "Se celebra a Mallorca l'acabament del «Diccionari català-valencià-balear», culminat per Francesc de Borja Moll en deu volums.",
+      "url": "https://ca.wikipedia.org/wiki/Diccionari_catal%C3%A0-valenci%C3%A0-balear"
+     }
+    ],
+    [
+     {
+      "any": 1825,
+      "text": "Neix a Barcelona el guitarrista i compositor Jaume Bosch i Renard, que morirà a París.",
+      "url": "https://ca.wikipedia.org/wiki/Jaume_Bosch_i_Renard"
+     }
+    ]
    ]
   },
   "05-27": {
@@ -7478,8 +7606,8 @@
    "mundials": [],
    "refranys": [
     {
-     "text": "No hi ha sermó sense sant Agustí",
-     "fontId": "pamies-tematic"
+     "text": "La fusta de maig fa més bona música.",
+     "fontId": "viquidites"
     },
     {
      "text": "Monges de Sant Agustí, dos caps en un coixí",
@@ -7493,6 +7621,22 @@
      "text": "De l'orde de Sant Agustí, que dormen dos en un coixí",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1976,
+      "text": "Comencen al Paranimf de la Universitat de Barcelona les Primeres Jornades Catalanes de la Dona.",
+      "url": "https://ca.wikipedia.org/wiki/Primeres_Jornades_Catalanes_de_la_Dona"
+     }
+    ],
+    [
+     {
+      "any": 1816,
+      "text": "Neix a la ciutat de Barcelona l'arquitecte català Antoni Rovira i Trias.",
+      "url": "https://ca.wikipedia.org/wiki/Antoni_Rovira_i_Trias"
+     }
+    ]
    ]
   },
   "05-28": {
@@ -7532,6 +7676,22 @@
      "text": "Pel maig el boc al ramat",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1984,
+      "text": "Surt a la venda a València el primer número de la revista «El Temps».",
+      "url": "https://ca.wikipedia.org/wiki/El_Temps"
+     }
+    ],
+    [
+     {
+      "any": 1912,
+      "text": "Neix a Barcelona el periodista, escriptor, ninotaire i escenògraf Avel·lí Artís-Gener, Tísner.",
+      "url": "https://ca.wikipedia.org/wiki/Avel%C2%B7l%C3%AD_Art%C3%ADs-Gener"
+     }
+    ]
    ]
   },
   "05-29": {
@@ -7549,8 +7709,8 @@
    ],
    "refranys": [
     {
-     "text": "El mal de Sant Pau",
-     "fontId": "pamies-tematic"
+     "text": "Qui bon maig ha de tenir, primerenc comença.",
+     "fontId": "viquidites"
     },
     {
      "text": "Valga'm Sant Pau",
@@ -7564,6 +7724,22 @@
      "text": "Sant Pau obre l'hivern o el tanca amb clau",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1860,
+      "text": "Neix a Camprodon, al Ripollès, el compositor i pianista Isaac Albéniz i Pascual.",
+      "url": "https://ca.wikipedia.org/wiki/Isaac_Alb%C3%A9niz_i_Pascual"
+     }
+    ],
+    [
+     {
+      "any": 1311,
+      "text": "Mor a la ciutat de Mallorca Jaume II, rei de Mallorca, comte de Rosselló i Cerdanya i senyor de Montpeller.",
+      "url": "https://ca.wikipedia.org/wiki/Jaume_II_de_Mallorca"
+     }
+    ]
    ]
   },
   "05-30": {
@@ -7610,6 +7786,22 @@
      "text": "Tan vermella està la sua cara com fa la rosa de maig",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1947,
+      "text": "Neix a Beniopa, a la Safor, l'escriptor i traductor valencià Josep Piera i Rubió.",
+      "url": "https://ca.wikipedia.org/wiki/Josep_Piera_Rubio"
+     }
+    ],
+    [
+     {
+      "any": 1920,
+      "text": "Neix a la ciutat de Barcelona el filòleg i lingüista Antoni Maria Badia i Margarit.",
+      "url": "https://ca.wikipedia.org/wiki/Antoni_Maria_Badia_i_Margarit"
+     }
+    ]
    ]
   },
   "05-31": {
@@ -7641,6 +7833,22 @@
      "text": "Pel maig els cargols a raig",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1550,
+      "text": "Els pollencins, encapçalats per Joan Mas, fan front al corsari turc Dragut, que ha desembarcat i ocupat la vila.",
+      "url": "https://ca.wikipedia.org/wiki/Saqueig_de_Pollen%C3%A7a_(1550)"
+     }
+    ],
+    [
+     {
+      "any": 1925,
+      "text": "Neix a Cases Altes, al Racó d'Ademús, l'escriptor i periodista Francesc Candel Tortajada.",
+      "url": "https://ca.wikipedia.org/wiki/Francesc_Candel_Tortajada"
+     }
+    ]
    ]
   },
   "06-01": {
@@ -7717,6 +7925,22 @@
      "text": "Pel juny, primerenc o tardà, el blat has de segar",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 2001,
+      "text": "Obre el nou Teatre d'Artà, a Mallorca, que substitueix el Teatre Principal, cremat anys enrere.",
+      "url": "https://ca.wikipedia.org/wiki/Teatre_d'Art%C3%A0"
+     }
+    ],
+    [
+     {
+      "any": 2017,
+      "text": "Mor a Barcelona el periodista Carles Capdevila i Plandiura, nascut als Hostalets de Balenyà.",
+      "url": "https://ca.wikipedia.org/wiki/Carles_Capdevila_i_Plandiura"
+     }
+    ]
    ]
   },
   "06-02": {
@@ -7742,6 +7966,22 @@
      "text": "Qui pel juny no pot matar bou, ni pel setembre ca, val més que plegui",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1565,
+      "text": "Neix a Solsona el pintor Francesc Ribalta, influït pel tenebrisme, que morirà a València.",
+      "url": "https://ca.wikipedia.org/wiki/Francesc_Ribalta"
+     }
+    ],
+    [
+     {
+      "any": 1442,
+      "text": "Alfons el Magnànim entra a Nàpols després de mesos de setge i esdevé rei de Nàpols.",
+      "url": "https://ca.wikipedia.org/wiki/Conquesta_del_Regne_de_N%C3%A0pols"
+     }
+    ]
    ]
   },
   "06-03": {
@@ -7776,7 +8016,7 @@
    ],
    "refranys": [
     {
-     "text": "A Sant Carles de la Ràpita, robatermes.",
+     "text": "Al juny, la falç al puny.",
      "fontId": "viquidites"
     },
     {
@@ -7791,6 +8031,22 @@
      "text": "El juny diu al juliol: jo he plogut; tu fes bon sol",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1700,
+      "text": "Es funda a Barcelona, al palau Dalmases, l'Acadèmia dels Desconfiats, una associació literària i musical barroca.",
+      "url": "https://ca.wikipedia.org/wiki/Acad%C3%A8mia_dels_Desconfiats"
+     }
+    ],
+    [
+     {
+      "any": 2012,
+      "text": "Mor a l'Alcúdia, a la Ribera Alta, el professor i activista cultural valencià Josep Lluís Bausset i Ciscar.",
+      "url": "https://ca.wikipedia.org/wiki/Josep_Llu%C3%ADs_Bausset_i_Ciscar"
+     }
+    ]
    ]
   },
   "06-04": {
@@ -7835,6 +8091,22 @@
      "text": "Juny formós, és abundós",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1977,
+      "text": "Les forces polítiques de les Illes Balears signen a Palma el Pacte Autonòmic per exigir el reconeixement dels drets de les Illes.",
+      "url": "https://ca.wikipedia.org/wiki/Pacte_Auton%C3%B2mic_de_1977"
+     }
+    ],
+    [
+     {
+      "any": 1862,
+      "text": "Neix a Sabadell la dirigent anarcosindicalista Teresa Claramunt i Creus.",
+      "url": "https://ca.wikipedia.org/wiki/Teresa_Claramunt_i_Creus"
+     }
+    ]
    ]
   },
   "06-05": {
@@ -7882,6 +8154,22 @@
      "text": "Aigües de juny, mal (o mals) solen dur",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1887,
+      "text": "Neix a Cervera, a la Segarra, l'historiador, arxiver i arqueòleg Agustí Duran i Sanpere.",
+      "url": "https://ca.wikipedia.org/wiki/Agust%C3%AD_Duran_i_Sanpere"
+     }
+    ],
+    [
+     {
+      "any": 1907,
+      "text": "Es funda el Club Esportiu Europa, club de futbol de la vila de Gràcia, a Barcelona.",
+      "url": "https://ca.wikipedia.org/wiki/Club_Esportiu_Europa"
+     }
+    ]
    ]
   },
   "06-06": {
@@ -7913,6 +8201,22 @@
      "text": "De prop o de lluny, Corpus pel juny.",
      "fontId": "viquidites"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1910,
+      "text": "Neix a Girona l'historiador, catedràtic i editor Jaume Vicens i Vives.",
+      "url": "https://ca.wikipedia.org/wiki/Jaume_Vicens_i_Vives"
+     }
+    ],
+    [
+     {
+      "any": 1808,
+      "text": "Té lloc al Bruc, a l'Anoia, el primer combat contra les tropes franceses, primera victòria popular de la guerra del Francès.",
+      "url": "https://ca.wikipedia.org/wiki/Batalla_del_Bruc_(1808)"
+     }
+    ]
    ]
   },
   "06-07": {
@@ -7934,8 +8238,8 @@
    ],
    "refranys": [
     {
-     "text": "Boires per sant Pere maten les oliveres",
-     "fontId": "pamies-tematic"
+     "text": "Si plou a primers de juny, el bon temps és lluny.",
+     "fontId": "viquidites"
     },
     {
      "text": "Ésser l'avi del gall de sant Pere o de la Passió",
@@ -7949,6 +8253,22 @@
      "text": "La figa que no és nada per sant Pere, vés-li al darrera",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1902,
+      "text": "Neix a Barcelona la nedadora i dirigent esportiva Josefina Torrens i Illas, pionera de la natació a Catalunya.",
+      "url": "https://ca.wikipedia.org/wiki/Josefina_Torrens_i_Illas"
+     }
+    ],
+    [
+     {
+      "any": 1877,
+      "text": "Neix a Martorell, al Baix Llobregat, el tenor català Josep Palet i Bartomeu.",
+      "url": "https://ca.wikipedia.org/wiki/Josep_Palet_i_Bartomeu"
+     }
+    ]
    ]
   },
   "06-08": {
@@ -7980,6 +8300,22 @@
      "text": "Si plou per sant Medard, freds tardans",
      "fontId": "gargallo"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1969,
+      "text": "Els Castellers de Barcelona fan la primera actuació al Vendrell, on aixequen un pilar de quatre.",
+      "url": "https://ca.wikipedia.org/wiki/Castellers_de_Barcelona"
+     }
+    ],
+    [
+     {
+      "any": 1908,
+      "text": "Neix a Os de Balaguer, a la Noguera, l'escultor Leandre Cristòfol, pioner de l'escultura surrealista a Catalunya.",
+      "url": "https://ca.wikipedia.org/wiki/Leandre_Crist%C3%B2fol_i_Peralba"
+     }
+    ]
    ]
   },
   "06-09": {
@@ -8017,6 +8353,22 @@
      "text": "El juny madura i el juliol duu la fruita",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1933,
+      "text": "Neix a la ciutat de Barcelona la pintora catalana Montserrat Gudiol i Corominas.",
+      "url": "https://ca.wikipedia.org/wiki/Montserrat_Gudiol_i_Corominas"
+     }
+    ],
+    [
+     {
+      "any": 1359,
+      "text": "L'estol de Castella es presenta davant de Barcelona; en la batalla, la marina catalana fa servir una bombarda per primer cop.",
+      "url": "https://ca.wikipedia.org/wiki/Batalla_naval_de_Barcelona_(1359)"
+     }
+    ]
    ]
   },
   "06-10": {
@@ -8065,6 +8417,22 @@
      "text": "El juny ha plogut, el juliol ha de fer bon sol",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1926,
+      "text": "Mor a Barcelona l'arquitecte Antoni Gaudí, tres dies després de ser atropellat per un tramvia.",
+      "url": "https://ca.wikipedia.org/wiki/Antoni_Gaud%C3%AD_i_Cornet"
+     }
+    ],
+    [
+     {
+      "any": 1936,
+      "text": "Es publica a Mallorca la «Resposta als catalans», un manifest signat per 151 representants de la cultura de l'illa.",
+      "url": "https://ca.wikipedia.org/wiki/Resposta_als_catalans"
+     }
+    ]
    ]
   },
   "06-11": {
@@ -8109,6 +8477,22 @@
      "text": "Per Sant Bernabé quaranta dies plogué i encara deixà morir el carbasser",
      "fontId": "gargallo"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1838,
+      "text": "Neix a Reus, al Baix Camp, el pintor català Marià Fortuny, que morirà a Roma als trenta-sis anys.",
+      "url": "https://ca.wikipedia.org/wiki/Mari%C3%A0_Fortuny_i_Marsal"
+     }
+    ],
+    [
+     {
+      "any": 1969,
+      "text": "Mor a Barcelona el violinista i compositor Joan Massià i Prats, als setanta-nou anys.",
+      "url": "https://ca.wikipedia.org/wiki/Joan_Massi%C3%A0_i_Prats"
+     }
+    ]
    ]
   },
   "06-12": {
@@ -8141,6 +8525,22 @@
      "text": "Sembraràs quan voldràs, però per Sant Joan segaràs.",
      "fontId": "viquidites"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1976,
+      "text": "Es presenta a Perpinyà el Congrés de Cultura Catalana, que també fa actes a València, Palma, Andorra la Vella i Barcelona.",
+      "url": "https://ca.wikipedia.org/wiki/Congr%C3%A9s_de_Cultura_Catalana"
+     }
+    ],
+    [
+     {
+      "any": 1921,
+      "text": "Neix a València el guionista i director de cinema Luis García Berlanga.",
+      "url": "https://ca.wikipedia.org/wiki/Luis_Garc%C3%ADa_Berlanga"
+     }
+    ]
    ]
   },
   "06-13": {
@@ -8184,6 +8584,22 @@
      "text": "Sant Antoni, aquest ciri és meu perquè em feu trobar un bon hereu",
      "fontId": "gargallo"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1946,
+      "text": "Neix a la ciutat de Barcelona l'escriptora catalana Montserrat Roig i Fransitorra.",
+      "url": "https://ca.wikipedia.org/wiki/Montserrat_Roig_i_Fransitorra"
+     }
+    ],
+    [
+     {
+      "any": 1262,
+      "text": "L'infant Pere, futur Pere el Gran, es casa a Montpeller amb Constança de Sicília.",
+      "url": "https://ca.wikipedia.org/wiki/Pere_el_Gran"
+     }
+    ]
    ]
   },
   "06-14": {
@@ -8215,6 +8631,22 @@
      "text": "Pel juny, les puces a munts",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1991,
+      "text": "Sau, Sopa de Cabra, Els Pets i Sangtraït omplen el Palau Sant Jordi de Barcelona en un concert conjunt de rock català.",
+      "url": "https://ca.wikipedia.org/wiki/Concert_del_Palau_Sant_Jordi_del_14_de_juny_de_1991"
+     }
+    ],
+    [
+     {
+      "any": 1819,
+      "text": "Neix a Ciutadella de Menorca l'historiador, arxiver i periodista Josep Maria Quadrado.",
+      "url": "https://ca.wikipedia.org/wiki/Josep_Maria_Quadrado_Nieto"
+     }
+    ]
    ]
   },
   "06-15": {
@@ -8231,8 +8663,8 @@
    ],
    "refranys": [
     {
-     "text": "Tenir el ball de Sant Vito",
-     "fontId": "pamies-tematic"
+     "text": "El juny fred mata l'esplet.",
+     "fontId": "viquidites"
     },
     {
      "text": "Si plou a primers de juny, es bon temps és lluny",
@@ -8246,6 +8678,22 @@
      "text": "Pel juny, cada gota com el puny.",
      "fontId": "viquidites"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1923,
+      "text": "Es funda a Barcelona l'Agrupació Fotogràfica de Catalunya, en una reunió a la seu de l'Agrupació Excursionista Catalunya.",
+      "url": "https://ca.wikipedia.org/wiki/Agrupaci%C3%B3_Fotogr%C3%A0fica_de_Catalunya"
+     }
+    ],
+    [
+     {
+      "any": 1880,
+      "text": "Neix a València Miracle Andreu i Boigues, ginecòloga i pediatra, una de les primeres dones metgesses.",
+      "url": "https://ca.wikipedia.org/wiki/Miracle_Andreu_Boigues"
+     }
+    ]
    ]
   },
   "06-16": {
@@ -8277,6 +8725,22 @@
      "text": "El juny formós és abundós",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1900,
+      "text": "Comencen a Barcelona les obres del funicular del Tibidabo, projectat per l'enginyer Bonaventura Roig.",
+      "url": "https://ca.wikipedia.org/wiki/Funicular_del_Tibidabo"
+     }
+    ],
+    [
+     {
+      "any": 1915,
+      "text": "Neix a Lleida la poeta, escriptora i pedagoga Cèlia Viñas Olivella.",
+      "url": "https://ca.wikipedia.org/wiki/C%C3%A8lia_Vi%C3%B1as_Olivella"
+     }
+    ]
    ]
   },
   "06-17": {
@@ -8323,6 +8787,22 @@
      "text": "Pel juny, l'albercoc, en vuit dies és groc.",
      "fontId": "viquidites"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1888,
+      "text": "Neix a Banyoles, al Pla de l'Estany, el compositor de sardanes Josep Juncà i Juscafresa.",
+      "url": "https://ca.wikipedia.org/wiki/Josep_Junc%C3%A0_i_Juscafresa"
+     }
+    ],
+    [
+     {
+      "any": 1970,
+      "text": "Mor a Barcelona el pintor Josep de Togores i Llach, nascut a Cerdanyola del Vallès.",
+      "url": "https://ca.wikipedia.org/wiki/Josep_de_Togores_i_Llach"
+     }
+    ]
    ]
   },
   "06-18": {
@@ -8368,6 +8848,22 @@
      "text": "Diu el blat: \"Amb un gra o dos, pel juny sóc per vós\"",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1907,
+      "text": "Enric Prat de la Riba, president de la Diputació de Barcelona, funda l'Institut d'Estudis Catalans.",
+      "url": "https://ca.wikipedia.org/wiki/Institut_d'Estudis_Catalans"
+     }
+    ],
+    [
+     {
+      "any": 1986,
+      "text": "Mor a Barcelona el poeta i dramaturg sabadellenc Joan Oliver, conegut com a Pere Quart.",
+      "url": "https://ca.wikipedia.org/wiki/Joan_Oliver_i_Sallar%C3%A8s"
+     }
+    ]
    ]
   },
   "06-19": {
@@ -8415,6 +8911,22 @@
      "text": "Pel juny, gotes com a punys",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1927,
+      "text": "Neix a Barcelona la geòloga, professora i política Carmina Virgili i Rodon.",
+      "url": "https://ca.wikipedia.org/wiki/Carmina_Virgili_i_Rod%C3%B3n"
+     }
+    ],
+    [
+     {
+      "any": 1707,
+      "text": "S'executa l'ordre de Felip V d'incendiar la ciutat de Xàtiva, a la Costera.",
+      "url": "https://ca.wikipedia.org/wiki/Extermini_de_X%C3%A0tiva"
+     }
+    ]
    ]
   },
   "06-20": {
@@ -8460,6 +8972,22 @@
      "text": "Pel juny, confitures, pel juliol, fesols i per a l'agost, figues i most.",
      "fontId": "viquidites"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1983,
+      "text": "Catalunya Ràdio comença les emissions a les zero hores, amb la veu de Miquel Calçada.",
+      "url": "https://ca.wikipedia.org/wiki/Catalunya_R%C3%A0dio"
+     }
+    ],
+    [
+     {
+      "any": 1940,
+      "text": "Neix a Barcelona el dramaturg i guionista Josep Maria Benet i Jornet.",
+      "url": "https://ca.wikipedia.org/wiki/Josep_Maria_Benet_i_Jornet"
+     }
+    ]
    ]
   },
   "06-21": {
@@ -8507,6 +9035,22 @@
      "text": "Sant Albà, ensenyeu-me de cavar",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1884,
+      "text": "S'inaugura a la plaça de Catalunya de Barcelona el Teatre Ribas, que més endavant es dirà Teatre Eldorado.",
+      "url": "https://ca.wikipedia.org/wiki/Teatre_Eldorado_(Barcelona)"
+     }
+    ],
+    [
+     {
+      "any": 1992,
+      "text": "Mor a Sueca, la seva vila natal, l'escriptor i assagista Joan Fuster.",
+      "url": "https://ca.wikipedia.org/wiki/Joan_Fuster_i_Ortells"
+     }
+    ]
    ]
   },
   "06-22": {
@@ -8527,8 +9071,8 @@
    "mundials": [],
    "refranys": [
     {
-     "text": "Per Sant Jaume festa Albons, per Sant Joan a Bellcaire, per Sant Climent a Tort, i per Santa Màxima a l'Escala",
-     "fontId": "gargallo"
+     "text": "Pel juny, molt sol i molta son.",
+     "fontId": "viquidites"
     },
     {
      "text": "De poll de Sant Joan no te'n menjaràs cap",
@@ -8542,6 +9086,22 @@
      "text": "Si per Sant Joan plou, quaranta dies plou",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 2018,
+      "text": "S'inauguren a Tarragona els XVIII Jocs Mediterranis, que duren fins a l'1 de juliol.",
+      "url": "https://ca.wikipedia.org/wiki/Jocs_Mediterranis_de_2018"
+     }
+    ],
+    [
+     {
+      "any": 1925,
+      "text": "Neix a Benassal, a l'Alt Maestrat, l'escriptora i mestra Sofia Salvador i Monferrer.",
+      "url": "https://ca.wikipedia.org/wiki/Sofia_Salvador_i_Monferrer"
+     }
+    ]
    ]
   },
   "06-23": {
@@ -8589,6 +9149,22 @@
      "text": "Per Sant Pere i Sant Feliu, l'avellana surt del niu",
      "fontId": "gargallo"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1931,
+      "text": "Surt a Barcelona el primer número del setmanari satíric «El Be Negre», dirigit per Josep Maria Planes.",
+      "url": "https://ca.wikipedia.org/wiki/El_Be_Negre"
+     }
+    ],
+    [
+     {
+      "any": 1860,
+      "text": "Neix a la ciutat de Barcelona el pintor català Joan Llimona i Bruguera.",
+      "url": "https://ca.wikipedia.org/wiki/Joan_Llimona_i_Bruguera"
+     }
+    ]
    ]
   },
   "06-24": {
@@ -8632,6 +9208,22 @@
      "text": "La pluja de Sant Joan s’emporta les avellanes i les glans",
      "fontId": "gargallo"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1927,
+      "text": "Margarida Xirgu estrena al Teatre Goya de Barcelona «Mariana Pineda», de García Lorca, amb decorats de Salvador Dalí.",
+      "url": "https://ca.wikipedia.org/wiki/Mariana_Pineda_(obra_de_teatre)"
+     }
+    ],
+    [
+     {
+      "any": 1872,
+      "text": "Neix a Sant Quirze de Besora Carme Martí i Riera, modista i empresària, creadora del sistema de patronatge Martí.",
+      "url": "https://ca.wikipedia.org/wiki/Carme_Mart%C3%AD_i_Riera"
+     }
+    ]
    ]
   },
   "06-25": {
@@ -8678,6 +9270,22 @@
      "text": "El sol de juny i de juliol escalda i omple el fesol.",
      "fontId": "viquidites"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1852,
+      "text": "Neix al Baix Camp, a Reus o a Riudoms, l'arquitecte Antoni Gaudí i Cornet.",
+      "url": "https://ca.wikipedia.org/wiki/Antoni_Gaud%C3%AD_i_Cornet"
+     }
+    ],
+    [
+     {
+      "any": 1971,
+      "text": "Obre a Caldes de Montbui la primera botiga d'alimentació de la Cooperativa 70.",
+      "url": "https://ca.wikipedia.org/wiki/Cooperativa_70"
+     }
+    ]
    ]
   },
   "06-26": {
@@ -8700,8 +9308,8 @@
    ],
    "refranys": [
     {
-     "text": "Fer bon Sant Joan",
-     "fontId": "pamies-tematic"
+     "text": "Hivern fangós, juny granellós.",
+     "fontId": "viquidites"
     },
     {
      "text": "Sant Joan o barres?",
@@ -8715,6 +9323,22 @@
      "text": "Riquesa de Sant Joan, misèria de Nadal",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1977,
+      "text": "El Front d'Alliberament Gai de Catalunya organitza a les Rambles de Barcelona la primera manifestació de l'orgull gai.",
+      "url": "https://ca.wikipedia.org/wiki/Front_d'Alliberament_Gai_de_Catalunya"
+     }
+    ],
+    [
+     {
+      "any": 1904,
+      "text": "Neix a Palma l'entomòloga Mariana d'Ibarra i Montís, especialista en lepidòpters.",
+      "url": "https://ca.wikipedia.org/wiki/Mariana_d'Ibarra_i_Mont%C3%ADs"
+     }
+    ]
    ]
   },
   "06-27": {
@@ -8766,6 +9390,22 @@
      "text": "El juny és blader i el setembre raïmer",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1976,
+      "text": "Es presenta a Palma el Congrés de Cultura Catalana, que vol aplegar entitats d'arreu dels Països Catalans.",
+      "url": "https://ca.wikipedia.org/wiki/Congr%C3%A9s_de_Cultura_Catalana"
+     }
+    ],
+    [
+     {
+      "any": 1894,
+      "text": "Neix a la Canonja, al Tarragonès, el violinista Antoni Brosa i Vives.",
+      "url": "https://ca.wikipedia.org/wiki/Antoni_Brosa_i_Vives"
+     }
+    ]
    ]
   },
   "06-28": {
@@ -8776,8 +9416,8 @@
    "mundials": [],
    "refranys": [
     {
-     "text": "A Santa Anna i a Sant Pol, marxen en la refresca i tornen en lo sol.",
-     "fontId": "gargallo"
+     "text": "Per Sant Pere, juny enrere, i Sant Pau el tanca amb clau.",
+     "fontId": "viquidites"
     },
     {
      "text": "Qui va a Sant Marçal i hi dorm, i va de juny i en torna de juliol",
@@ -8791,6 +9431,22 @@
      "text": "Pel juny, de tres vestits, posa-te'n un",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1881,
+      "text": "Neix a Cadaqués el periodista, escriptor i historiador Carles Rahola i Llorens.",
+      "url": "https://ca.wikipedia.org/wiki/Carles_Rahola_i_Llorens"
+     }
+    ],
+    [
+     {
+      "any": 1980,
+      "text": "Mor a Los Angeles el pianista, compositor i director d'orquestra valencià Josep Iturbi.",
+      "url": "https://ca.wikipedia.org/wiki/Josep_Iturbi_B%C3%A0guena"
+     }
+    ]
    ]
   },
   "06-29": {
@@ -8829,6 +9485,22 @@
      "text": "Dels pecats del piu el Senyor [o sant Pere] se'n riu",
      "fontId": "gargallo"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1707,
+      "text": "Felip V promulga a Madrid el decret de Nova Planta que aboleix els furs del Regne de València i els d'Aragó.",
+      "url": "https://ca.wikipedia.org/wiki/Decrets_de_Nova_Planta"
+     }
+    ],
+    [
+     {
+      "any": 1881,
+      "text": "Neix a Sabadell, al Vallès Occidental, el pedagog i geògraf Pau Vila i Dinarès.",
+      "url": "https://ca.wikipedia.org/wiki/Pau_Vila_i_Dinar%C3%A8s"
+     }
+    ]
    ]
   },
   "06-30": {
@@ -8886,6 +9558,22 @@
      "text": "Qui va a Sant Marçal i hi dorm, hi va de lluna i en torna de sol",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1994,
+      "text": "El Parlament de Catalunya aprova una proposició per promoure i difondre la llengua de signes catalana.",
+      "url": "https://ca.wikipedia.org/wiki/Llengua_de_signes_catalana"
+     }
+    ],
+    [
+     {
+      "any": 1987,
+      "text": "Mor a Barcelona, la seva ciutat natal, el compositor Frederic Mompou i Dencausse.",
+      "url": "https://ca.wikipedia.org/wiki/Frederic_Mompou_i_Dencausse"
+     }
+    ]
    ]
   },
   "07-01": {
@@ -8911,8 +9599,8 @@
    "mundials": [],
    "refranys": [
     {
-     "text": "Que se'n vagi el diable de mi, i que vingui sant Martí",
-     "fontId": "pamies-tematic"
+     "text": "A primers de juliol, sembra el fesol.",
+     "fontId": "viquidites"
     },
     {
      "text": "Matar el porc per sant Martí",
@@ -8926,6 +9614,22 @@
      "text": "Ja és aquí l'estiuet de sant Martí",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1994,
+      "text": "Una quarantena d'entitats juvenils d'arreu de Mallorca creen Joves de Mallorca per la Llengua.",
+      "url": "https://ca.wikipedia.org/wiki/Joves_de_Mallorca_per_la_Llengua"
+     }
+    ],
+    [
+     {
+      "any": 1940,
+      "text": "Neix a Vinaròs, al Baix Maestrat, l'artista valencià Carles Santos Ventura.",
+      "url": "https://ca.wikipedia.org/wiki/Carles_Santos_Ventura"
+     }
+    ]
    ]
   },
   "07-02": {
@@ -8960,6 +9664,22 @@
      "text": "El juliol, les eugues a l'era i els bous al sol",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1855,
+      "text": "Comença a Barcelona la vaga general obrera, que durarà fins al dia 11 i serà seguida massivament.",
+      "url": "https://ca.wikipedia.org/wiki/Vaga_general_de_1855"
+     }
+    ],
+    [
+     {
+      "any": 1911,
+      "text": "Mor a València el poeta Teodor Llorente, principal figura de la Renaixença valenciana.",
+      "url": "https://ca.wikipedia.org/wiki/Teodor_Llorente"
+     }
+    ]
    ]
   },
   "07-03": {
@@ -8996,6 +9716,22 @@
      "text": "Qui no pesca pel juliol, no pesca quan vol",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1914,
+      "text": "Neix a la ciutat de Barcelona el poeta català Joan Vinyoli i Pladevall.",
+      "url": "https://ca.wikipedia.org/wiki/Joan_Vinyoli_i_Pladevall"
+     }
+    ],
+    [
+     {
+      "any": 1754,
+      "text": "Neix a Carlet, a la Ribera Alta, el compositor i mestre de capella Antoni Montesinos i Millo.",
+      "url": "https://ca.wikipedia.org/wiki/Antoni_Montesinos_i_Millo"
+     }
+    ]
    ]
   },
   "07-04": {
@@ -9040,6 +9776,22 @@
      "text": "A primers de juliol, un pas de caragol; a darrers de juliol, una hora s'ha perdut de sol",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1895,
+      "text": "Mor a Barcelona el dramaturg i poeta Frederic Soler, conegut com a Serafí Pitarra.",
+      "url": "https://ca.wikipedia.org/wiki/Frederic_Soler_i_Hubert"
+     }
+    ],
+    [
+     {
+      "any": 1903,
+      "text": "Neix a Bétera, al Camp de Túria, el sacerdot, escriptor i crític d'art Alfons Roig Izquierdo.",
+      "url": "https://ca.wikipedia.org/wiki/Alfons_Roig_Izquierdo"
+     }
+    ]
    ]
   },
   "07-05": {
@@ -9064,8 +9816,8 @@
    "mundials": [],
    "refranys": [
     {
-     "text": "Per sant Esteve plou i neva",
-     "fontId": "pamies-tematic"
+     "text": "Pel juliol, qui no balla és perquè no vol.",
+     "fontId": "viquidites"
     },
     {
      "text": "Per Nadal un pas de pardal, per sant Esteve un pas de llebre i per Reis un cec ho coneix",
@@ -9079,6 +9831,22 @@
      "text": "De Nadal a sant Esteve, un pas de llebre",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1917,
+      "text": "La Lliga Regionalista reuneix a Barcelona una assemblea de parlamentaris catalans que reclama reformes de l'Estat.",
+      "url": "https://ca.wikipedia.org/wiki/Assemblea_de_Parlamentaris"
+     }
+    ],
+    [
+     {
+      "any": 1921,
+      "text": "Neix a València l'escriptor i filantrop Pere Maria Orts i Bosch.",
+      "url": "https://ca.wikipedia.org/wiki/Pere_Maria_Orts_i_Bosch"
+     }
+    ]
    ]
   },
   "07-06": {
@@ -9123,6 +9891,22 @@
      "text": "Pel juliol, les mules al redol.",
      "fontId": "viquidites"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1985,
+      "text": "Lluís Llach aplega més de cent mil persones al Camp Nou de Barcelona en un concert.",
+      "url": "https://ca.wikipedia.org/wiki/Llu%C3%ADs_Llach_i_Grande"
+     }
+    ],
+    [
+     {
+      "any": 1889,
+      "text": "Neix a la ciutat de Barcelona la poeta catalana Clementina Arderiu i Voltas.",
+      "url": "https://ca.wikipedia.org/wiki/Clementina_Arderiu_i_Voltas"
+     }
+    ]
    ]
   },
   "07-07": {
@@ -9161,6 +9945,22 @@
      "text": "Al juliol, tota la roba al vol",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1977,
+      "text": "El grup llibertari mallorquí Terra i Llibertat ocupa l'illa de sa Dragonera per evitar que sigui urbanitzada.",
+      "url": "https://ca.wikipedia.org/wiki/Dragonera"
+     }
+    ],
+    [
+     {
+      "any": 1955,
+      "text": "Mor a València el poeta i gramàtic valencià Carles Salvador i Gimeno.",
+      "url": "https://ca.wikipedia.org/wiki/Carles_Salvador_i_Gimeno"
+     }
+    ]
    ]
   },
   "07-08": {
@@ -9197,6 +9997,22 @@
      "text": "Si vol tenir bona col, planta-la pel (o es) juliol",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1908,
+      "text": "Es funda a Barcelona l'Esbart Català de Dansaires, dedicat a la dansa tradicional catalana.",
+      "url": "https://ca.wikipedia.org/wiki/Esbart_Catal%C3%A0_de_Dansaires"
+     }
+    ],
+    [
+     {
+      "any": 1913,
+      "text": "Neix a València Alejandra Soler Gilabert, mestra durant la Segona República.",
+      "url": "https://ca.wikipedia.org/wiki/Alejandra_Soler_Gilabert"
+     }
+    ]
    ]
   },
   "07-09": {
@@ -9235,8 +10051,8 @@
    "mundials": [],
    "refranys": [
     {
-     "text": "Monja (o frare) de Sant Agustí, dos caps en un coixí",
-     "fontId": "pamies-tematic"
+     "text": "Qui no es banya pel juliol no es banya quan vol.",
+     "fontId": "viquidites"
     },
     {
      "text": "La que no fila per Sant Agustí no farà bon bocí (28 d'agost)",
@@ -9250,6 +10066,22 @@
      "text": "Tenir més corretja que Sant Agustí",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1995,
+      "text": "Paco Cabanes, el Genovés, guanya a Sagunt la seva última final individual de pilota, l'anomenada «partida del segle».",
+      "url": "https://ca.wikipedia.org/wiki/Paco_Cabanes_Pastor"
+     }
+    ],
+    [
+     {
+      "any": 1364,
+      "text": "Mor al monestir de Pedralbes, a Barcelona, Elisenda de Montcada, reina consort de la Corona d'Aragó.",
+      "url": "https://ca.wikipedia.org/wiki/Elisenda_de_Montcada"
+     }
+    ]
    ]
   },
   "07-10": {
@@ -9299,6 +10131,22 @@
      "text": "Fer veure [o pintar] el Sant Cristòfol nano",
      "fontId": "gargallo"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1880,
+      "text": "Surt el primer número de «La Ilustració Catalana», la primera revista gràfica en català.",
+      "url": "https://ca.wikipedia.org/wiki/La_Ilustraci%C3%B3_Catalana"
+     }
+    ],
+    [
+     {
+      "any": 1982,
+      "text": "Entra en vigor l'Estatut d'Autonomia del País Valencià, el mateix dia que es publica al Butlletí Oficial de l'Estat.",
+      "url": "https://ca.wikipedia.org/wiki/Estatut_d'Autonomia_de_la_Comunitat_Valenciana"
+     }
+    ]
    ]
   },
   "07-11": {
@@ -9360,6 +10208,22 @@
      "text": "Per Sant Benet cada cucut canta en son (o al seu) indret, i, si no canta, és mort de fred (21 de març)",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1961,
+      "text": "Es funda a Barcelona Òmnium Cultural, entitat dedicada a la llengua i la cultura catalanes.",
+      "url": "https://ca.wikipedia.org/wiki/%C3%92mnium_Cultural"
+     }
+    ],
+    [
+     {
+      "any": 2000,
+      "text": "Mor a la ciutat de València el lexicògraf valencià Francesc Ferrer Pastor.",
+      "url": "https://ca.wikipedia.org/wiki/Francesc_Ferrer_Pastor"
+     }
+    ]
    ]
   },
   "07-12": {
@@ -9424,6 +10288,22 @@
      "text": "Abelles de juliol, el cap li dol",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1959,
+      "text": "Mor a Barcelona el poeta, escriptor i humanista Carles Riba i Bracons.",
+      "url": "https://ca.wikipedia.org/wiki/Carles_Riba_i_Bracons"
+     }
+    ],
+    [
+     {
+      "any": 1984,
+      "text": "Neix a Barcelona el primer nadó concebut per fecundació in vitro a l'Estat espanyol.",
+      "url": "https://ca.wikipedia.org/wiki/Victoria_Anna_Perea_S%C3%A1nchez"
+     }
+    ]
    ]
   },
   "07-13": {
@@ -9476,6 +10356,22 @@
      "text": "Juliol, agost i Maó, els millors ports del Mediterrani són",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1935,
+      "text": "Mor a Girona l'arquitecte noucentista Rafael Masó i Valentí, també poeta i polític.",
+      "url": "https://ca.wikipedia.org/wiki/Rafael_Mas%C3%B3_i_Valent%C3%AD"
+     }
+    ],
+    [
+     {
+      "any": 1903,
+      "text": "Neix a la ciutat de València el pintor muralista Ramon Stolz Viciano.",
+      "url": "https://ca.wikipedia.org/wiki/Ramon_Stolz_Viciano"
+     }
+    ]
    ]
   },
   "07-14": {
@@ -9531,6 +10427,22 @@
      "text": "Aigua de juliol encén el sol",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1925,
+      "text": "Neix a Barcelona l'astrònoma i matemàtica Assumpció Català i Poch.",
+      "url": "https://ca.wikipedia.org/wiki/Assumpci%C3%B3_Catal%C3%A0_i_Poch"
+     }
+    ],
+    [
+     {
+      "any": 1979,
+      "text": "Es presenta a Terrassa la colla castellera dels Minyons de Terrassa, creada unes setmanes abans.",
+      "url": "https://ca.wikipedia.org/wiki/Minyons_de_Terrassa"
+     }
+    ]
    ]
   },
   "07-15": {
@@ -9600,6 +10512,22 @@
      "text": "Si no vols veure els teus dols, no vagis a la vinya pel juliol",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1854,
+      "text": "Neix a Sant Feliu de Codines Sebastià Farnés i Badó, advocat, escriptor i folklorista.",
+      "url": "https://ca.wikipedia.org/wiki/Sebasti%C3%A0_Farn%C3%A9s_i_Bad%C3%B3"
+     }
+    ],
+    [
+     {
+      "any": 1986,
+      "text": "Es funda a la ciutat de València el club de bàsquet València Basket Club.",
+      "url": "https://ca.wikipedia.org/wiki/Val%C3%A8ncia_Basket_Club"
+     }
+    ]
    ]
   },
   "07-16": {
@@ -9652,6 +10580,22 @@
      "text": "Pel juliol balla qui vol",
      "fontId": "gargallo"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1884,
+      "text": "Mor a Vilafranca del Penedès el filòleg, erudit i escriptor Manuel Milà i Fontanals.",
+      "url": "https://ca.wikipedia.org/wiki/Manuel_Mil%C3%A0_i_Fontanals"
+     }
+    ],
+    [
+     {
+      "any": 1918,
+      "text": "Obre al públic a Valls la primera de les biblioteques populars de la Mancomunitat de Catalunya.",
+      "url": "https://ca.wikipedia.org/wiki/Biblioteca_Popular_de_Valls"
+     }
+    ]
    ]
   },
   "07-17": {
@@ -9694,6 +10638,22 @@
      "text": "Pel juliol, el raïm (o el raïmet) porta dol, i l'oliva també en vol",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 2000,
+      "text": "Mor a la ciutat de Barcelona el filòleg català Ramon Aramon i Serra.",
+      "url": "https://ca.wikipedia.org/wiki/Ramon_Aramon_i_Serra"
+     }
+    ],
+    [
+     {
+      "any": 1881,
+      "text": "Neix a Inca, a Mallorca, el compositor mallorquí Antoni Torrandell i Jaume.",
+      "url": "https://ca.wikipedia.org/wiki/Antoni_Torrandell_i_Jaume"
+     }
+    ]
    ]
   },
   "07-18": {
@@ -9739,6 +10699,22 @@
      "text": "Pel juliol, els temporals a posta de sol",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1924,
+      "text": "Mor a Barcelona el poeta i dramaturg Àngel Guimerà, autor de «Terra baixa».",
+      "url": "https://ca.wikipedia.org/wiki/%C3%80ngel_Guimer%C3%A0_i_Jorge"
+     }
+    ],
+    [
+     {
+      "any": 1659,
+      "text": "Neix a Perpinyà el pintor Jacint Rigau-Ros i Serra, conegut a França com a Hyacinthe Rigaud.",
+      "url": "https://ca.wikipedia.org/wiki/Jacint_Rigau-Ros_i_Serra"
+     }
+    ]
    ]
   },
   "07-19": {
@@ -9778,6 +10754,22 @@
      "text": "Pel juliol, pesca qui vol",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1936,
+      "text": "Mor a Barcelona l'escriptor, músic i dibuixant català Apel·les Mestres.",
+      "url": "https://ca.wikipedia.org/wiki/Apel%C2%B7les_Mestres_i_O%C3%B1%C3%B3s"
+     }
+    ],
+    [
+     {
+      "any": 2022,
+      "text": "Mor a Ciutadella el filòleg, poeta i polític menorquí Joan Francesc López Casasnovas.",
+      "url": "https://ca.wikipedia.org/wiki/Joan_Francesc_L%C3%B3pez_Casasnovas"
+     }
+    ]
    ]
   },
   "07-20": {
@@ -9831,6 +10823,22 @@
      "text": "Per Santa Àgueda, planta l'alfàbrega. Per Santa Margarida ja serà florida",
      "fontId": "gargallo"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1996,
+      "text": "Mor a Palma, a Mallorca, l'escriptor mallorquí Miquel Àngel Riera Nadal.",
+      "url": "https://ca.wikipedia.org/wiki/Miquel_%C3%80ngel_Riera_Nadal"
+     }
+    ],
+    [
+     {
+      "any": 1894,
+      "text": "Neix a la ciutat de Girona l'escultor català Fidel Aguilar i Marcó.",
+      "url": "https://ca.wikipedia.org/wiki/Fidel_Aguilar_i_Marc%C3%B3"
+     }
+    ]
    ]
   },
   "07-21": {
@@ -9841,8 +10849,8 @@
    "mundials": [],
    "refranys": [
     {
-     "text": "A Figueres tots són lladres; a Llers, fins el pagès; a Terrades, de vegades; Sant Llorenç, els carre",
-     "fontId": "pamies-tematic"
+     "text": "Qui no bat pel juliol no bat quan vol.",
+     "fontId": "viquidites"
     },
     {
      "text": "Sant Llorenç és filaner",
@@ -9856,6 +10864,22 @@
      "text": "Sant Llorenç és desgraciat: cada any hi ha un ofegat",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1994,
+      "text": "Mor a Barcelona l'escriptor Pere Calders, autor de «Cròniques de la veritat oculta».",
+      "url": "https://ca.wikipedia.org/wiki/Pere_Calders_i_Rossinyol"
+     }
+    ],
+    [
+     {
+      "any": 1911,
+      "text": "Neix a Maó Maria Lluïsa Serra Belabre, arqueòloga, historiadora i arxivera menorquina.",
+      "url": "https://ca.wikipedia.org/wiki/Maria_Llu%C3%AFsa_Serra_Belabre"
+     }
+    ]
    ]
   },
   "07-22": {
@@ -9895,6 +10919,22 @@
      "text": "Per Santa Magdalena, la nou plena.",
      "fontId": "gargallo"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1966,
+      "text": "Surt el primer número de «Tele/Estel», primera revista no eclesiàstica en català de després de la Guerra Civil.",
+      "url": "https://ca.wikipedia.org/wiki/Tele%2FEstel"
+     }
+    ],
+    [
+     {
+      "any": 2000,
+      "text": "Mor a Alcúdia l'advocat, polític i escriptor mallorquí Josep Melià i Pericàs.",
+      "url": "https://ca.wikipedia.org/wiki/Josep_Meli%C3%A0_i_Peric%C3%A0s"
+     }
+    ]
    ]
   },
   "07-23": {
@@ -9937,6 +10977,22 @@
      "text": "Si trona pel juliol, tot el món remou",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1890,
+      "text": "Neix al Raval de Barcelona l'etnòleg i folklorista Joan Amades i Gelats.",
+      "url": "https://ca.wikipedia.org/wiki/Joan_Amades_i_Gelats"
+     }
+    ],
+    [
+     {
+      "any": 1930,
+      "text": "Es funda el Girona Futbol Club al cafè Norat de la Rambla de Girona.",
+      "url": "https://ca.wikipedia.org/wiki/Girona_Futbol_Club"
+     }
+    ]
    ]
   },
   "07-24": {
@@ -9973,6 +11029,22 @@
      "text": "Quan plou pel juliol, plou fusta",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1832,
+      "text": "Es fa la primera funció al Teatre Principal de València, quan l'edifici encara no és acabat.",
+      "url": "https://ca.wikipedia.org/wiki/Teatre_Principal_(Val%C3%A8ncia)"
+     }
+    ],
+    [
+     {
+      "any": 1942,
+      "text": "Mor afusellat a Paterna el sindicalista Joan Peiró, antic secretari general de la CNT i ministre d'Indústria de la República.",
+      "url": "https://ca.wikipedia.org/wiki/Joan_Peir%C3%B3_i_Belis"
+     }
+    ]
    ]
   },
   "07-25": {
@@ -10038,6 +11110,22 @@
      "text": "Per sant Jaume i santa Anna pinta el raïm i la magrana",
      "fontId": "gargallo"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1992,
+      "text": "Se celebra a l'Estadi Olímpic de Montjuïc la cerimònia d'obertura dels Jocs Olímpics de Barcelona.",
+      "url": "https://ca.wikipedia.org/wiki/Jocs_Ol%C3%ADmpics_d'Estiu_de_1992"
+     }
+    ],
+    [
+     {
+      "any": 1982,
+      "text": "Mor a Barcelona l'erudit, bibliotecari, filòleg i historiador Jordi Rubió i Balaguer.",
+      "url": "https://ca.wikipedia.org/wiki/Jordi_Rubi%C3%B3_i_Balaguer"
+     }
+    ]
    ]
   },
   "07-26": {
@@ -10081,6 +11169,22 @@
      "text": "Quan l'olla és al foc se'n cuida Sant Roc, i quan és escumada  se'n cuida Santa Anna",
      "fontId": "gargallo"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1975,
+      "text": "Comença a Canet de Mar, al Maresme, el primer festival Canet Rock, «dotze hores de música i follia».",
+      "url": "https://ca.wikipedia.org/wiki/Canet_Rock"
+     }
+    ],
+    [
+     {
+      "any": 1930,
+      "text": "Mor a Barcelona el novel·lista Narcís Oller i de Moragas, autor de «La febre d'or».",
+      "url": "https://ca.wikipedia.org/wiki/Narc%C3%ADs_Oller_i_de_Moragas"
+     }
+    ]
    ]
   },
   "07-27": {
@@ -10107,6 +11211,22 @@
      "text": "Pel juliol no crema el gavell qui vol",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1867,
+      "text": "Neix a Lleida el compositor i pianista Enric Granados i Campiña.",
+      "url": "https://ca.wikipedia.org/wiki/Enric_Granados_i_Campi%C3%B1a"
+     }
+    ],
+    [
+     {
+      "any": 1276,
+      "text": "Mor a València Jaume I, el Conqueridor, rei d'Aragó, de Mallorca i de València i comte de Barcelona.",
+      "url": "https://ca.wikipedia.org/wiki/Jaume_I"
+     }
+    ]
    ]
   },
   "07-28": {
@@ -10155,6 +11275,22 @@
      "text": "Pel juliol, la garrofa es posa dol",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1993,
+      "text": "Andorra és admesa a les Nacions Unides, i el català se sent per primera vegada en una assemblea de l'organització.",
+      "url": "https://ca.wikipedia.org/wiki/Andorra"
+     }
+    ],
+    [
+     {
+      "any": 2010,
+      "text": "Mor a Barcelona la pianista catalana Maria Canals i Cendrós.",
+      "url": "https://ca.wikipedia.org/wiki/Maria_Canals_i_Cendr%C3%B3s"
+     }
+    ]
    ]
   },
   "07-29": {
@@ -10197,6 +11333,22 @@
      "text": "Anar fet un Sant Llàtzer",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1899,
+      "text": "Neix a Barcelona Rosario Pi, directora, guionista i productora, pionera del cinema català.",
+      "url": "https://ca.wikipedia.org/wiki/Rosario_Pi_Brujas"
+     }
+    ],
+    [
+     {
+      "any": 1926,
+      "text": "Neix a Ciutadella l'escriptor i traductor menorquí Antoni Moll Camps.",
+      "url": "https://ca.wikipedia.org/wiki/Antoni_Moll_Camps"
+     }
+    ]
    ]
   },
   "07-30": {
@@ -10234,6 +11386,22 @@
      "text": "Obres de pobres, va dir Sant Pere... i sort que no ho va dir més que una vegada, si ho hagués dit tres…",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1921,
+      "text": "Neix a Ribes de Freser, al Ripollès, l'escriptor, crític literari i pedagog Joan Triadú i Font.",
+      "url": "https://ca.wikipedia.org/wiki/Joan_Triad%C3%BA_i_Font"
+     }
+    ],
+    [
+     {
+      "any": 1991,
+      "text": "Mor a Barcelona Fabià Puigserver, escenògraf, figurinista i director teatral.",
+      "url": "https://ca.wikipedia.org/wiki/Fabi%C3%A0_Puigserver_i_Plana"
+     }
+    ]
    ]
   },
   "07-31": {
@@ -10281,6 +11449,22 @@
      "text": "Qui anar bé vol, es compra roba pel desembre i sabates pel juliol",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1818,
+      "text": "Neix a Barcelona l'escriptor Joaquim Rubió i Ors, conegut pel pseudònim de Lo Gayter del Llobregat.",
+      "url": "https://ca.wikipedia.org/wiki/Joaquim_Rubi%C3%B3_i_Ors"
+     }
+    ],
+    [
+     {
+      "any": 2021,
+      "text": "Mor el pilotari valencià Paco Cabanes, el Genovés, una de les figures de l'escala i corda del segle XX.",
+      "url": "https://ca.wikipedia.org/wiki/Paco_Cabanes_Pastor"
+     }
+    ]
    ]
   },
   "08-01": {
@@ -10325,6 +11509,22 @@
      "text": "Amb bona casa i bon foc, tot l'any agost",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1917,
+      "text": "Mor a Castellterçol Enric Prat de la Riba, primer president de la Mancomunitat de Catalunya.",
+      "url": "https://ca.wikipedia.org/wiki/Enric_Prat_de_la_Riba_i_Sarr%C3%A0"
+     }
+    ],
+    [
+     {
+      "any": 1851,
+      "text": "Neix a Sabadell el ceramista i lliurepensador Marian Burguès i Serra.",
+      "url": "https://ca.wikipedia.org/wiki/Marian_Burgu%C3%A8s_i_Serra"
+     }
+    ]
    ]
   },
   "08-02": {
@@ -10336,7 +11536,7 @@
    "mundials": [],
    "refranys": [
     {
-     "text": "A Reus, per Sant Pere bou i arròs.",
+     "text": "L'agost té la clau de l'any.",
      "fontId": "viquidites"
     },
     {
@@ -10351,6 +11551,22 @@
      "text": "Per Sant Pere el juny queda enrera, i Sant Pau ja el tanca amb clau",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1931,
+      "text": "Els catalans aproven en referèndum l'Estatut de Núria, amb un 99% de vots favorables.",
+      "url": "https://ca.wikipedia.org/wiki/Refer%C3%A8ndum_estatutari_a_Catalunya_de_1931"
+     }
+    ],
+    [
+     {
+      "any": 1922,
+      "text": "Neix a Barcelona el primatòleg Jordi Sabater Pi, especialista en etologia.",
+      "url": "https://ca.wikipedia.org/wiki/Jordi_Sabater_Pi"
+     }
+    ]
    ]
   },
   "08-03": {
@@ -10397,6 +11613,22 @@
      "text": "Si plou massa (o molt) per l'agost, no gastis diners en most",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1918,
+      "text": "Neix a Barcelona l'escriptora i activista cultural Maria Aurèlia Capmany i Farnés.",
+      "url": "https://ca.wikipedia.org/wiki/Maria_Aur%C3%A8lia_Capmany_i_Farn%C3%A9s"
+     }
+    ],
+    [
+     {
+      "any": 1921,
+      "text": "S'inaugura a la platja de la Barceloneta l'Escola del Mar, impulsada pel pedagog Pere Vergés.",
+      "url": "https://ca.wikipedia.org/wiki/Escola_del_Mar_(Barcelona)"
+     }
+    ]
    ]
   },
   "08-04": {
@@ -10438,6 +11670,22 @@
      "text": "Per l'agost, la perdiueta es vesteix de donzelleta",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1897,
+      "text": "Un jove treballador del camp troba per casualitat la Dama d'Elx al tossal de l'Alcúdia.",
+      "url": "https://ca.wikipedia.org/wiki/Dama_d'Elx"
+     }
+    ],
+    [
+     {
+      "any": 1985,
+      "text": "Mor a Cadaqués, a l'Alt Empordà, l'escriptora catalana Rosa Leveroni i Valls.",
+      "url": "https://ca.wikipedia.org/wiki/Rosa_Leveroni_i_Valls"
+     }
+    ]
    ]
   },
   "08-05": {
@@ -10462,7 +11710,7 @@
    "mundials": [],
    "refranys": [
     {
-     "text": "La Mare de Déu / quan era xiqueta / anava a costura / a aprendre de lletra.",
+     "text": "Les nits d'agost, les més clares de l'any.",
      "fontId": "viquidites"
     },
     {
@@ -10477,6 +11725,22 @@
      "text": "Per la Mare de Déu de març, treu els xais de totes parts.",
      "fontId": "viquidites"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 2009,
+      "text": "Mor a Barcelona el primatòleg Jordi Sabater Pi, especialista en etologia.",
+      "url": "https://ca.wikipedia.org/wiki/Jordi_Sabater_i_Pi"
+     }
+    ],
+    [
+     {
+      "any": 1929,
+      "text": "Neix a València l'escultor Andreu Alfaro, vinculat al Grup Parpalló.",
+      "url": "https://ca.wikipedia.org/wiki/Andreu_Alfaro_i_Hern%C3%A1ndez"
+     }
+    ]
    ]
   },
   "08-06": {
@@ -10518,6 +11782,22 @@
      "text": "Per Sant Jordi garbes d'ordi; per Sant Just i Pastor, tenen les nous ja sabor.",
      "fontId": "gargallo"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1905,
+      "text": "Neix a Cabestany, al Rosselló, Maria Montserrat Capdevila d'Oriola, una de les primeres matemàtiques de l'Estat espanyol.",
+      "url": "https://ca.wikipedia.org/wiki/Maria_Montserrat_Capdevila_d'Oriola"
+     }
+    ],
+    [
+     {
+      "any": 1911,
+      "text": "S'inaugura a Tiana la Sala Albéniz, dedicada al teatre, els concerts i les celebracions del poble.",
+      "url": "https://ca.wikipedia.org/wiki/Sala_Alb%C3%A9niz"
+     }
+    ]
    ]
   },
   "08-07": {
@@ -10560,6 +11840,22 @@
      "text": "L'aigua d'agost, tot oli i tot most.",
      "fontId": "viquidites"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1948,
+      "text": "Neix a Palma el cantant i músic Pau Riba i Romeva, figura de la contracultura catalana.",
+      "url": "https://ca.wikipedia.org/wiki/Pau_Riba_i_Romeva"
+     }
+    ],
+    [
+     {
+      "any": 1924,
+      "text": "Mor a Barcelona el poeta Joan Salvat-Papasseit, a trenta anys.",
+      "url": "https://ca.wikipedia.org/wiki/Joan_Salvat-Papasseit"
+     }
+    ]
    ]
   },
   "08-08": {
@@ -10585,6 +11881,22 @@
      "text": "Per l'agost, val més el vi que el most",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1235,
+      "text": "Les tropes de Guillem de Montgrí, arquebisbe electe de Tarragona, prenen la vila d'Eivissa i culminen la conquesta de l'illa.",
+      "url": "https://ca.wikipedia.org/wiki/Conquesta_catalana_d'Eivissa_i_Formentera"
+     }
+    ],
+    [
+     {
+      "any": 2020,
+      "text": "Mor a Batatais, al Brasil, el bisbe i escriptor Pere Casaldàliga i Pla, nascut a Balsareny.",
+      "url": "https://ca.wikipedia.org/wiki/Pere_Casald%C3%A0liga_i_Pla"
+     }
+    ]
    ]
   },
   "08-09": {
@@ -10617,8 +11929,8 @@
    ],
    "refranys": [
     {
-     "text": "Beneïda Santa Teresa, patrona dels paranyers, i beneït Sant Francesc, patró dels escopeters",
-     "fontId": "pamies-tematic"
+     "text": "Pluja d'agost, bona per als horts.",
+     "fontId": "viquidites"
     },
     {
      "text": "Per sant Teresa, planta l'ametlla",
@@ -10632,6 +11944,22 @@
      "text": "La llampuga, la Mare de Déu la mulla i Santa Teresa l'eixuga",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1992,
+      "text": "Es clausuren a l'Estadi de Montjuïc els Jocs Olímpics de Barcelona.",
+      "url": "https://ca.wikipedia.org/wiki/Jocs_Ol%C3%ADmpics_d'Estiu_de_1992"
+     }
+    ],
+    [
+     {
+      "any": 1930,
+      "text": "Neix a Santa Fe de Segarra, a les Oluges, l'agent literària Carme Balcells i Segalà.",
+      "url": "https://ca.wikipedia.org/wiki/Carme_Balcells_i_Segal%C3%A0"
+     }
+    ]
    ]
   },
   "08-10": {
@@ -10666,6 +11994,22 @@
      "text": "La nit de sant Llorenç, els estels cauen del cel.",
      "fontId": "gargallo"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1846,
+      "text": "Neix a Valls l'escriptor i advocat Narcís Oller i Moragas, autor de «La febre d'or».",
+      "url": "https://ca.wikipedia.org/wiki/Narc%C3%ADs_Oller_i_Moragas"
+     }
+    ],
+    [
+     {
+      "any": 1923,
+      "text": "Mor a Cercedilla, prop de Madrid, el pintor valencià Joaquim Sorolla i Bastida.",
+      "url": "https://ca.wikipedia.org/wiki/Joaquim_Sorolla_i_Bastida"
+     }
+    ]
    ]
   },
   "08-11": {
@@ -10715,6 +12059,22 @@
      "text": "Quan plou per l'agost, no gastis diners en most",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1137,
+      "text": "Ramon Berenguer IV i Ramir II d'Aragó signen a Barbastre els capítols del casament del comte amb Peronella.",
+      "url": "https://ca.wikipedia.org/wiki/Ramon_Berenguer_IV"
+     }
+    ],
+    [
+     {
+      "any": 1900,
+      "text": "Neix a la Vall d'Uixó, a la Plana Baixa, la cantant d'òpera Carmen Tur Melchor.",
+      "url": "https://ca.wikipedia.org/wiki/Carmen_Tur_Melchor"
+     }
+    ]
    ]
   },
   "08-12": {
@@ -10763,6 +12123,22 @@
      "text": "Si per Santa Clara està seré i trona, la tardor serà bona",
      "fontId": "gargallo"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1888,
+      "text": "Es funda a Barcelona el sindicat Unió General de Treballadors (UGT).",
+      "url": "https://ca.wikipedia.org/wiki/Uni%C3%B3_General_de_Treballadors"
+     }
+    ],
+    [
+     {
+      "any": 1897,
+      "text": "Neix a Algemesí, a la Ribera Alta, el compositor Josep Moreno i Gans.",
+      "url": "https://ca.wikipedia.org/wiki/Josep_Moreno_i_Gans"
+     }
+    ]
    ]
   },
   "08-13": {
@@ -10806,6 +12182,22 @@
      "text": "Si la ceba no es grilla i l'alficós grana, a Sant Hipòlit bona diana",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1913,
+      "text": "Neix a Palma, a Mallorca, el poeta i traductor Bartomeu Rosselló-Pòrcel.",
+      "url": "https://ca.wikipedia.org/wiki/Bartomeu_Rossell%C3%B3-P%C3%B2rcel"
+     }
+    ],
+    [
+     {
+      "any": 1714,
+      "text": "Comença la batalla de Talamanca, en què les tropes catalanes del marquès del Poal vencen les borbòniques.",
+      "url": "https://ca.wikipedia.org/wiki/Batalla_de_Talamanca"
+     }
+    ]
    ]
   },
   "08-14": {
@@ -10833,6 +12225,22 @@
      "text": "Agost i veremar, cada dia no es fa",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1930,
+      "text": "Neix a Ciutadella de Menorca la filòloga Aina Moll i Marquès.",
+      "url": "https://ca.wikipedia.org/wiki/Aina_Moll_Marqu%C3%A8s"
+     }
+    ],
+    [
+     {
+      "any": 1970,
+      "text": "S'inaugura a Girona l'Estadi Municipal de Montilivi, el camp on juga el Girona FC.",
+      "url": "https://ca.wikipedia.org/wiki/Estadi_Municipal_de_Montilivi"
+     }
+    ]
    ]
   },
   "08-15": {
@@ -10882,6 +12290,22 @@
      "text": "Per la Mare de Déu d'agost, tornen els frares al rebost",
      "fontId": "gargallo"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1901,
+      "text": "S'inaugura a Alaró la primera xarxa de llum elèctrica de Mallorca, durant les festes del poble.",
+      "url": "https://ca.wikipedia.org/wiki/Alar%C3%B3"
+     }
+    ],
+    [
+     {
+      "any": 1983,
+      "text": "Mor a Sabadell, al Vallès Occidental, el paleontòleg Miquel Crusafont i Pairó.",
+      "url": "https://ca.wikipedia.org/wiki/Miquel_Crusafont_i_Pair%C3%B3"
+     }
+    ]
    ]
   },
   "08-16": {
@@ -10926,6 +12350,22 @@
      "text": "Si vols que la pesta no et toc, encomana't a Sant Roc",
      "fontId": "gargallo"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1880,
+      "text": "Neix a Girona, al Gironès, l'arquitecte català Rafael Masó i Valentí.",
+      "url": "https://ca.wikipedia.org/wiki/Rafael_Mas%C3%B3_i_Valent%C3%AD"
+     }
+    ],
+    [
+     {
+      "any": 1808,
+      "text": "L'exèrcit napoleònic aixeca el segon setge de Girona, després de gairebé un mes de resistència de la ciutat.",
+      "url": "https://ca.wikipedia.org/wiki/Segon_setge_de_Girona_de_1808"
+     }
+    ]
    ]
   },
   "08-17": {
@@ -10966,6 +12406,22 @@
      "text": "Quartanes d'agost duren un any o dos",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1934,
+      "text": "Neix a Tortosa l'escriptor i director teatral Ricard Salvat i Ferré.",
+      "url": "https://ca.wikipedia.org/wiki/Ricard_Salvat_i_Ferr%C3%A9"
+     }
+    ],
+    [
+     {
+      "any": 1912,
+      "text": "Neix a Sallagosa, a l'Alta Cerdanya, Georgette Clerc, militant comunista i resistent nord-catalana.",
+      "url": "https://ca.wikipedia.org/wiki/Georgette_Clerc"
+     }
+    ]
    ]
   },
   "08-18": {
@@ -11012,6 +12468,22 @@
      "text": "Plenes pluges per l'agost, bones verdures pertot",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1937,
+      "text": "Neix a Barcelona Purita Campos, dibuixant de còmics, il·lustradora i pintora.",
+      "url": "https://ca.wikipedia.org/wiki/Purita_Campos"
+     }
+    ],
+    [
+     {
+      "any": 2014,
+      "text": "Mor a Valldoreix, a Sant Cugat del Vallès, la pintora i artista tèxtil Mercè Diogène Guilera.",
+      "url": "https://ca.wikipedia.org/wiki/Merc%C3%A8_Diog%C3%A8ne_Guilera"
+     }
+    ]
    ]
   },
   "08-19": {
@@ -11068,6 +12540,22 @@
      "text": "Per Sant Magí, l'avellana has de collir",
      "fontId": "gargallo"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1922,
+      "text": "Mor a Barcelona el compositor i musicòleg tortosí Felip Pedrell i Sabaté.",
+      "url": "https://ca.wikipedia.org/wiki/Felip_Pedrell_i_Sabat%C3%A9"
+     }
+    ],
+    [
+     {
+      "any": 1910,
+      "text": "Neix a Paiporta, a l'Horta, el professor i activista valencià Josep Lluís Bausset i Ciscar.",
+      "url": "https://ca.wikipedia.org/wiki/Josep_Llu%C3%ADs_Bausset_i_Ciscar"
+     }
+    ]
    ]
   },
   "08-20": {
@@ -11108,6 +12596,22 @@
      "text": "Sant Bernat cura de febres i del mal de cap",
      "fontId": "gargallo"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1868,
+      "text": "S'inaugura a València el Trinquet de Pelayo, conegut com la catedral de l'escala i corda.",
+      "url": "https://ca.wikipedia.org/wiki/Trinquet_de_Pelayo"
+     }
+    ],
+    [
+     {
+      "any": 1883,
+      "text": "Neix a València l'escriptor i activista cultural Miquel Duran i Tortajada, Miquel Duran de València.",
+      "url": "https://ca.wikipedia.org/wiki/Miquel_Duran_i_Tortajada"
+     }
+    ]
    ]
   },
   "08-21": {
@@ -11124,7 +12628,7 @@
    ],
    "refranys": [
     {
-     "text": "Per tot l'agost, ha d'estar fet el most.",
+     "text": "Per l'agost, a les set ja és fosc.",
      "fontId": "viquidites"
     },
     {
@@ -11139,6 +12643,22 @@
      "text": "Quan l'agost és aquí, l'ametlla s'ha de collir",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1876,
+      "text": "Mor a Caldas de Besaya, a Cantàbria, l'enginyer i urbanista Ildefons Cerdà, autor de l'Eixample de Barcelona.",
+      "url": "https://ca.wikipedia.org/wiki/Ildefons_Cerd%C3%A0_i_Sunyer"
+     }
+    ],
+    [
+     {
+      "any": 1739,
+      "text": "Neix a València el pintor neoclàssic Mariano Salvador Maella.",
+      "url": "https://ca.wikipedia.org/wiki/Mariano_Salvador_Maella_P%C3%A9rez"
+     }
+    ]
    ]
   },
   "08-22": {
@@ -11158,8 +12678,8 @@
    ],
    "refranys": [
     {
-     "text": "El primer no n'és dia, el segon Santa Maria, i Sant Blai el tercer dia",
-     "fontId": "pamies-tematic"
+     "text": "Agost i setembre no duren sempre.",
+     "fontId": "viquidites"
     },
     {
      "text": "Per Santa Maria, la guineu ja agafa una gallina",
@@ -11173,6 +12693,22 @@
      "text": "A Santa Maria hi ha unes quatre o cinc polletes que guarden carabassetes que un jove les va donar",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1911,
+      "text": "Neix a Castalla, a l'Alcoià, l'escriptor, rondallista i gramàtic Enric Valor i Vives.",
+      "url": "https://ca.wikipedia.org/wiki/Enric_Valor_i_Vives"
+     }
+    ],
+    [
+     {
+      "any": 1894,
+      "text": "Mor a Sóller el poeta Josep Lluís Pons i Gallarza, un dels impulsors dels Jocs Florals.",
+      "url": "https://ca.wikipedia.org/wiki/Josep_Llu%C3%ADs_Pons_i_Gallarza"
+     }
+    ]
    ]
   },
   "08-23": {
@@ -11208,6 +12744,22 @@
      "text": "Al mes d'agost, temporals a entrada de fosc",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 2014,
+      "text": "Mor a Barcelona l'editor Jaume Vallcorba i Plana, fundador de Quaderns Crema.",
+      "url": "https://ca.wikipedia.org/wiki/Jaume_Vallcorba_i_Plana"
+     }
+    ],
+    [
+     {
+      "any": 1914,
+      "text": "Neix a Barcelona Enric Cluselles i Albertí, dibuixant, il·lustrador i artista polifacètic.",
+      "url": "https://ca.wikipedia.org/wiki/Enric_Cluselles_i_Albert%C3%AD"
+     }
+    ]
    ]
   },
   "08-24": {
@@ -11233,6 +12785,22 @@
      "text": "Sembreu per Sant Bartomeu i naixerà el nap per Sant Andreu",
      "fontId": "gargallo"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1911,
+      "text": "«La Veu de Catalunya» publica la primera glossa de «La Ben Plantada», d'Eugeni d'Ors, signada Xènius.",
+      "url": "https://ca.wikipedia.org/wiki/La_Ben_Plantada"
+     }
+    ],
+    [
+     {
+      "any": 1997,
+      "text": "Mor a Barcelona, a seixanta-quatre anys, el pianista de jazz Tete Montoliu.",
+      "url": "https://ca.wikipedia.org/wiki/Tete_Montoliu"
+     }
+    ]
    ]
   },
   "08-25": {
@@ -11264,6 +12832,22 @@
      "text": "Un mes d'agost mai no s'assembla a un altre",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1797,
+      "text": "S'estrena al Teatre de la Santa Creu de Barcelona «Il Telemaco nell'isola di Calipso», l'única òpera de Ferran Sor.",
+      "url": "https://ca.wikipedia.org/wiki/Il_Telemaco_nell'isola_di_Calipso"
+     }
+    ],
+    [
+     {
+      "any": 1864,
+      "text": "Neix a Alcoi el jesuïta i químic Eduard Vitòria i Miralles, fundador de l'Institut Químic de Sarrià.",
+      "url": "https://ca.wikipedia.org/wiki/Eduard_Vit%C3%B2ria_i_Miralles"
+     }
+    ]
    ]
   },
   "08-26": {
@@ -11287,7 +12871,7 @@
    "mundials": [],
    "refranys": [
     {
-     "text": "Per Santa Teresa, ton blat estesa.",
+     "text": "Qui canta a l'agost, al desembre dejuna.",
      "fontId": "viquidites"
     },
     {
@@ -11302,6 +12886,22 @@
      "text": "Per Sant Teresa, sembra o tesa",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 2010,
+      "text": "Mor a Tavertet, a Osona, el filòsof i teòleg Raimon Panikkar i Alemany.",
+      "url": "https://ca.wikipedia.org/wiki/Raimon_Panikkar_i_Alemany"
+     }
+    ],
+    [
+     {
+      "any": 1985,
+      "text": "Mor a Benicàssim, a la Plana Alta, el pianista valencià Leopold Querol i Roso.",
+      "url": "https://ca.wikipedia.org/wiki/Leopold_Querol_i_Roso"
+     }
+    ]
    ]
   },
   "08-27": {
@@ -11333,6 +12933,22 @@
      "text": "Si tot l'agost fa bon sol, per la novena sempre plou",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1936,
+      "text": "Un decret de la Generalitat aprova la divisió territorial de Catalunya en comarques.",
+      "url": "https://ca.wikipedia.org/wiki/Divisi%C3%B3_territorial_de_Catalunya_de_1936"
+     }
+    ],
+    [
+     {
+      "any": 2014,
+      "text": "Mor a Barcelona Pere Pubill i Calaf, Peret, músic considerat el creador de la rumba catalana.",
+      "url": "https://ca.wikipedia.org/wiki/Peret"
+     }
+    ]
    ]
   },
   "08-28": {
@@ -11364,6 +12980,22 @@
      "text": "Per Sant Agustí, ni bereneta ni dormir",
      "fontId": "gargallo"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1927,
+      "text": "Neix a Sant Pau de Fenollet l'escriptora i lingüista nord-catalana Renada-Laura Portet.",
+      "url": "https://ca.wikipedia.org/wiki/Renada_Laura_Portet"
+     }
+    ],
+    [
+     {
+      "any": 2018,
+      "text": "Mor a Barcelona l'historiador Josep Fontana i Lázaro, professor emèrit de la Universitat Pompeu Fabra.",
+      "url": "https://ca.wikipedia.org/wiki/Josep_Fontana_i_L%C3%A1zaro"
+     }
+    ]
    ]
   },
   "08-29": {
@@ -11383,8 +13015,8 @@
    ],
    "refranys": [
     {
-     "text": "Entre juny i juliol, Sant Joan posa son coll",
-     "fontId": "pamies-tematic"
+     "text": "L'agost els pastura i el setembre els madura.",
+     "fontId": "viquidites"
     },
     {
      "text": "Qui es vol fer ric per Nadal, el pengen per Sant Joan",
@@ -11398,6 +13030,22 @@
      "text": "Qui per Sant Joan es torreia, per Nadal s'assoleia",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1884,
+      "text": "Neix a la ciutat de València l'escultor Josep Capuz i Mamano.",
+      "url": "https://ca.wikipedia.org/wiki/Josep_Capuz_i_Mamano"
+     }
+    ],
+    [
+     {
+      "any": 1974,
+      "text": "Mor a Barcelona Cecília A. Màntua, escriptora, dramaturga i guionista de ràdio.",
+      "url": "https://ca.wikipedia.org/wiki/Cec%C3%ADlia_Alonso_i_Bozzo"
+     }
+    ]
    ]
   },
   "08-30": {
@@ -11438,6 +13086,22 @@
      "text": "Aigua per la Mare de Déu d'Agost, treu oli i aigua al most.",
      "fontId": "viquidites"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1910,
+      "text": "Neix a Lleida el poeta Màrius Torres, autor de «La ciutat llunyana».",
+      "url": "https://ca.wikipedia.org/wiki/M%C3%A0rius_Torres_i_Perenya"
+     }
+    ],
+    [
+     {
+      "any": 2005,
+      "text": "Els Castellers de Vilafranca carreguen per Sant Fèlix el primer 2 de 9 amb folre de la història.",
+      "url": "https://ca.wikipedia.org/wiki/2_de_9_amb_folre"
+     }
+    ]
    ]
   },
   "08-31": {
@@ -11477,6 +13141,22 @@
      "text": "Per Sant Ramon, orenetes per tot el món.",
      "fontId": "gargallo"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1775,
+      "text": "Neix a Perpinyà el guitarrista i compositor Francesc de Paula de Fossà, conegut com a François de Fossa.",
+      "url": "https://ca.wikipedia.org/wiki/Francesc_de_Paula_de_Foss%C3%A0"
+     }
+    ],
+    [
+     {
+      "any": 1995,
+      "text": "Els Castellers de Vilafranca carreguen per Sant Ramon el primer pilar de 8 amb folre i manilles del segle XX.",
+      "url": "https://ca.wikipedia.org/wiki/Pilar_de_8_amb_folre_i_manilles"
+     }
+    ]
    ]
   },
   "09-01": {
@@ -11502,6 +13182,22 @@
      "text": "Per Sant Gil, encén el gresol, apaga'l per la Pasqua i vés a prendre el sol",
      "fontId": "gargallo"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1300,
+      "text": "El rei Jaume el Just crea l'Estudi General de Lleida, una institució d'ensenyament superior.",
+      "url": "https://ca.wikipedia.org/wiki/Estudi_General_de_Lleida"
+     }
+    ],
+    [
+     {
+      "any": 1913,
+      "text": "Neix a Barcelona Mary Santpere, actriu catalana de trajectòria polifacètica.",
+      "url": "https://ca.wikipedia.org/wiki/Mary_Santpere"
+     }
+    ]
    ]
   },
   "09-02": {
@@ -11512,8 +13208,8 @@
    "mundials": [],
    "refranys": [
     {
-     "text": "Pel setembre, carbasses (o carabasses)",
-     "fontId": "pamies-tematic"
+     "text": "Pel setembre, carabasses.",
+     "fontId": "viquidites"
     },
     {
      "text": "Pel setembre, qui tingui blat, que en sembri",
@@ -11527,6 +13223,22 @@
      "text": "Si el catorze de setembre és ventoler, l'any vinent serà plover",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1623,
+      "text": "Mor a Vallfogona de Riucorb el poeta Francesc Vicent Garcia, conegut com el Rector de Vallfogona.",
+      "url": "https://ca.wikipedia.org/wiki/Francesc_Vicent_Garcia_i_Ferrandis"
+     }
+    ],
+    [
+     {
+      "any": 1843,
+      "text": "Esclata a Barcelona la Jamància, una revolta popular contra el govern per la situació de gana i pobresa.",
+      "url": "https://ca.wikipedia.org/wiki/Jam%C3%A0ncia"
+     }
+    ]
    ]
   },
   "09-03": {
@@ -11557,6 +13269,22 @@
      "text": "Al setembre, carabasses.",
      "fontId": "viquidites"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1450,
+      "text": "Alfons el Magnànim signa el privilegi que permet crear l'Estudi General de Barcelona.",
+      "url": "https://ca.wikipedia.org/wiki/Estudi_General_de_Barcelona"
+     }
+    ],
+    [
+     {
+      "any": 1652,
+      "text": "Mor a Nàpols el pintor i gravador Josep de Ribera, lo Spagnoletto, nascut a Xàtiva.",
+      "url": "https://ca.wikipedia.org/wiki/Josep_de_Ribera"
+     }
+    ]
    ]
   },
   "09-04": {
@@ -11587,6 +13315,22 @@
      "text": "La saó de setembre dels pèsols és la reina",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1924,
+      "text": "Neix a Burjassot, a l'Horta, el poeta i periodista valencià Vicent Andrés i Estellés.",
+      "url": "https://ca.wikipedia.org/wiki/Vicent_Andr%C3%A9s_i_Estell%C3%A9s"
+     }
+    ],
+    [
+     {
+      "any": 1907,
+      "text": "Mor a Sagunt, la seva ciutat natal, l'historiador valencià Antoni Chabret i Fraga.",
+      "url": "https://ca.wikipedia.org/wiki/Antoni_Chabret_i_Fraga"
+     }
+    ]
    ]
   },
   "09-05": {
@@ -11611,8 +13355,8 @@
    ],
    "refranys": [
     {
-     "text": "Més lletja que la que va enganyar sant Pere, va temptar sant Antoni i va apedregar sant Esteve",
-     "fontId": "pamies-tematic"
+     "text": "Setembre fruiter, alegre i fester.",
+     "fontId": "viquidites"
     },
     {
      "text": "Quan sant Pere (de Roda) fa l'ullet a la Mare de Déu (del Mont), pluja o neu",
@@ -11626,6 +13370,22 @@
      "text": "Per Santa Teresa, planta l'ametlla.",
      "fontId": "viquidites"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1976,
+      "text": "Joaquim Maria Puyal fa la primera retransmissió radiofònica d'un partit de futbol en català des de la República.",
+      "url": "https://ca.wikipedia.org/wiki/Joaquim_Maria_Puyal_i_Ortiga"
+     }
+    ],
+    [
+     {
+      "any": 2021,
+      "text": "Mor a Elna, al Rosselló, l'escriptora nord-catalana Renada Laura Portet.",
+      "url": "https://ca.wikipedia.org/wiki/Renada_Laura_Portet"
+     }
+    ]
    ]
   },
   "09-06": {
@@ -11655,6 +13415,22 @@
      "text": "Pel setembre, o s'asseca la font o s'enduu el pont",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1885,
+      "text": "Mor a Sant Martí de Provençals, avui Barcelona, Narcís Monturiol, inventor i pioner de la navegació submarina.",
+      "url": "https://ca.wikipedia.org/wiki/Narc%C3%ADs_Monturiol_i_Estarriol"
+     }
+    ],
+    [
+     {
+      "any": 1881,
+      "text": "Neix a Mataró l'arquitecte i historiador de l'art Josep Goday i Casals.",
+      "url": "https://ca.wikipedia.org/wiki/Josep_Goday_i_Casals"
+     }
+    ]
    ]
   },
   "09-07": {
@@ -11702,6 +13478,22 @@
      "text": "Pel setembre, pomes a vendre",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1640,
+      "text": "Representants de Catalunya i de França signen a Ceret una aliança contra Felip IV, en plena guerra dels Segadors.",
+      "url": "https://ca.wikipedia.org/wiki/Pacte_de_Ceret"
+     }
+    ],
+    [
+     {
+      "any": 2006,
+      "text": "Mor a Barcelona Josefina Torrens, nedadora i dirigent esportiva, pionera de la natació a Catalunya.",
+      "url": "https://ca.wikipedia.org/wiki/Josefina_Torrens_i_Illa"
+     }
+    ]
    ]
   },
   "09-08": {
@@ -11742,6 +13534,22 @@
      "text": "A Sant Adrià, passacolls.",
      "fontId": "viquidites"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1904,
+      "text": "Comença a funcionar a Roquetes, al Baix Ebre, l'Observatori de l'Ebre, fundat per la Companyia de Jesús.",
+      "url": "https://ca.wikipedia.org/wiki/Observatori_de_l'Ebre"
+     }
+    ],
+    [
+     {
+      "any": 1848,
+      "text": "Neix a València Constantí Llombart, escriptor i activista valencianista.",
+      "url": "https://ca.wikipedia.org/wiki/Constant%C3%AD_Llombart"
+     }
+    ]
    ]
   },
   "09-09": {
@@ -11776,6 +13584,22 @@
      "text": "Si plou per Sant Pere Regalat, plou quaranta dies encabat, i l'herba s'asseca al prat",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1932,
+      "text": "Les Corts de la República aproven a Madrid l'Estatut d'Autonomia de Catalunya.",
+      "url": "https://ca.wikipedia.org/wiki/Estatut_d'Autonomia_de_Catalunya_de_1932"
+     }
+    ],
+    [
+     {
+      "any": 1911,
+      "text": "Neix a València Manuel Sanchis i Guarner, filòleg, historiador i escriptor.",
+      "url": "https://ca.wikipedia.org/wiki/Manuel_Sanchis_i_Guarner"
+     }
+    ]
    ]
   },
   "09-10": {
@@ -11806,6 +13630,22 @@
      "text": "Ésser el bisbetó de Sant Nicolau, respectat la diada del sant",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1983,
+      "text": "TV3 fa la primera emissió, de manera experimental; la programació regular arribarà el gener següent.",
+      "url": "https://ca.wikipedia.org/wiki/TV3"
+     }
+    ],
+    [
+     {
+      "any": 1877,
+      "text": "Neix a Sueca, a la Ribera Baixa, l'historiador i empresari valencià Nicolau Primitiu Gómez i Serrano.",
+      "url": "https://ca.wikipedia.org/wiki/Nicolau-Primitiu_G%C3%B3mez_i_Serrano"
+     }
+    ]
    ]
   },
   "09-11": {
@@ -11822,7 +13662,7 @@
    "mundials": [],
    "refranys": [
     {
-     "text": "Setembre, tant de bo ho fos sempre.",
+     "text": "Pel setembre, el dia duu espardenyes.",
      "fontId": "viquidites"
     },
     {
@@ -11837,6 +13677,22 @@
      "text": "Raïm de setembre te'n llepes els dits",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1714,
+      "text": "Després de catorze mesos de setge, Barcelona cau en mans de les tropes borbòniques de Felip V.",
+      "url": "https://ca.wikipedia.org/wiki/Setge_de_Barcelona_(1713-1714)"
+     }
+    ],
+    [
+     {
+      "any": 1869,
+      "text": "Neix a l'Escala Caterina Albert, l'escriptora que signa amb el nom de ploma de Víctor Català.",
+      "url": "https://ca.wikipedia.org/wiki/V%C3%ADctor_Catal%C3%A0"
+     }
+    ]
    ]
   },
   "09-12": {
@@ -11869,6 +13725,22 @@
      "text": "Pel setembre, acaba la nansa i comença la xarxa",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1213,
+      "text": "Les tropes catalanes i occitanes de Pere el Catòlic s'enfronten a Muret amb els croats de Simó de Montfort.",
+      "url": "https://ca.wikipedia.org/wiki/Batalla_de_Muret"
+     }
+    ],
+    [
+     {
+      "any": 1984,
+      "text": "Mor a la vila de Tiana, al Maresme, la dibuixant catalana Lola Anglada.",
+      "url": "https://ca.wikipedia.org/wiki/Lola_Anglada"
+     }
+    ]
    ]
   },
   "09-13": {
@@ -11883,7 +13755,7 @@
    "mundials": [],
    "refranys": [
     {
-     "text": "Si vols tenir pa, llaura per Sant Joan.",
+     "text": "Pel setembre cull les pomes abans no vinguin les bromes.",
      "fontId": "viquidites"
     },
     {
@@ -11898,6 +13770,22 @@
      "text": "El braç de Sant Joan",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1935,
+      "text": "Neix a Terrassa la fotògrafa Joana Biarnés, la primera fotoperiodista i reportera gràfica.",
+      "url": "https://ca.wikipedia.org/wiki/Joana_Biarn%C3%A9s_i_Florensa"
+     }
+    ],
+    [
+     {
+      "any": 1419,
+      "text": "Les Corts de València disposen que els documents de l'administració reial es guardin al Palau del Real, origen de l'Arxiu del Regne.",
+      "url": "https://ca.wikipedia.org/wiki/Corts_de_Val%C3%A8ncia_(1419)"
+     }
+    ]
    ]
   },
   "09-14": {
@@ -11928,6 +13816,22 @@
      "text": "Si per Santa Creu fa bon vent, collita d'olives per l'any vinent",
      "fontId": "gargallo"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1855,
+      "text": "Es funda a Barcelona l'empresa La Maquinista Terrestre i Marítima, nascuda de la fusió de tallers metal·lúrgics.",
+      "url": "https://ca.wikipedia.org/wiki/La_Maquinista_Terrestre_i_Mar%C3%ADtima"
+     }
+    ],
+    [
+     {
+      "any": 1918,
+      "text": "Neix a Montitxelvo, a la Vall d'Albaida, el poeta valencià Joan Climent i Pascual.",
+      "url": "https://ca.wikipedia.org/wiki/Joan_Climent_i_Pascual"
+     }
+    ]
    ]
   },
   "09-15": {
@@ -11962,6 +13866,22 @@
      "text": "La Mare de Déu d'Agost els madura i la de Setembre els cull",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 2000,
+      "text": "Es crea a Tortosa la Plataforma en Defensa de l'Ebre, contrària als transvasaments del Pla Hidrològic Nacional.",
+      "url": "https://ca.wikipedia.org/wiki/Plataforma_en_Defensa_de_l'Ebre"
+     }
+    ],
+    [
+     {
+      "any": 1886,
+      "text": "Neix a Barcelona Joaquim Folch i Torres, museòleg, historiador i crític d'art.",
+      "url": "https://ca.wikipedia.org/wiki/Joaquim_Folch_i_Torres"
+     }
+    ]
    ]
   },
   "09-16": {
@@ -12008,6 +13928,22 @@
      "text": "Sant Cebrià el gresol encén, i pateix el fadrí i l'aprenent.",
      "fontId": "viquidites"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1976,
+      "text": "Obre les portes a Perpinyà la Bressola, la primera escola en català de la Catalunya del Nord.",
+      "url": "https://ca.wikipedia.org/wiki/La_Bressola"
+     }
+    ],
+    [
+     {
+      "any": 1879,
+      "text": "Neix a Tarragona l'arquitecte modernista Josep Maria Jujol i Gibert.",
+      "url": "https://ca.wikipedia.org/wiki/Josep_Maria_Jujol_i_Gibert"
+     }
+    ]
    ]
   },
   "09-17": {
@@ -12051,6 +13987,22 @@
      "text": "Si la pluja, pel setembre, la terra banya, puja la baciva a la muntanya",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 2013,
+      "text": "Mor a Barcelona Martí de Riquer, humanista i especialista en literatura medieval i trobadoresca.",
+      "url": "https://ca.wikipedia.org/wiki/Mart%C3%AD_de_Riquer_i_Morera"
+     }
+    ],
+    [
+     {
+      "any": 1991,
+      "text": "S'inaugura el Pavelló Olímpic de Badalona amb un partit de bàsquet entre el Joventut i l'Aris de Salònica.",
+      "url": "https://ca.wikipedia.org/wiki/Pavell%C3%B3_Ol%C3%ADmpic_de_Badalona"
+     }
+    ]
    ]
   },
   "09-18": {
@@ -12069,8 +14021,8 @@
    ],
    "refranys": [
     {
-     "text": "Fer com l'arbre de Sant Josep de Villeneta",
-     "fontId": "pamies-tematic"
+     "text": "Pel setembre, les cabres a la serra i el vi a la gerra.",
+     "fontId": "viquidites"
     },
     {
      "text": "Tens fred? Abriga't amb la capa de Sant Josep",
@@ -12084,6 +14036,22 @@
      "text": "Si tens fred, abriga't amb la capa de Sant Josep",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1970,
+      "text": "Mor a Barcelona, als cent anys, el meteoròleg i sismòleg Eduard Fontserè i Riba.",
+      "url": "https://ca.wikipedia.org/wiki/Eduard_Fontser%C3%A8_i_Riba"
+     }
+    ],
+    [
+     {
+      "any": 1863,
+      "text": "Neix a Godella, a l'Horta Nord, el tenor i pintor valencià Lambert Alonso i Torres.",
+      "url": "https://ca.wikipedia.org/wiki/Lambert_Alonso_i_Torres"
+     }
+    ]
    ]
   },
   "09-19": {
@@ -12114,6 +14082,22 @@
      "text": "Raves i espinacs, pel setembre sembrats.",
      "fontId": "viquidites"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1989,
+      "text": "Mònica Verge i Magda Nos fan el cim del Cho Oyu, el primer vuit mil femení de l'Estat espanyol.",
+      "url": "https://ca.wikipedia.org/wiki/M%C3%B2nica_Verge_Folia"
+     }
+    ],
+    [
+     {
+      "any": 1772,
+      "text": "Neix a València Vicent López i Portaña, pintor neoclàssic i pintor de cambra de la monarquia.",
+      "url": "https://ca.wikipedia.org/wiki/Vicent_L%C3%B3pez_i_Porta%C3%B1a"
+     }
+    ]
    ]
   },
   "09-20": {
@@ -12147,6 +14131,22 @@
      "text": "Per Sant Andreu, el vi nou ja és vell (30 de novembre)",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1903,
+      "text": "Neix a l'Armentera, a l'Alt Empordà, Alexandre Deulofeu, farmacèutic, químic i filòsof de la història.",
+      "url": "https://ca.wikipedia.org/wiki/Alexandre_Deulofeu_i_Torres"
+     }
+    ],
+    [
+     {
+      "any": 2015,
+      "text": "Mor a la ciutat de Barcelona l'agent literària catalana Carme Balcells i Segalà.",
+      "url": "https://ca.wikipedia.org/wiki/Carme_Balcells_i_Segal%C3%A0"
+     }
+    ]
    ]
   },
   "09-21": {
@@ -12166,7 +14166,7 @@
    ],
    "refranys": [
     {
-     "text": "Si vols bon sementer, per Sant. Mateu sembra primer.",
+     "text": "Si vols bon sementer, per Sant Mateu sembra primer.",
      "fontId": "gargallo"
     },
     {
@@ -12181,6 +14181,22 @@
      "text": "Si per Sant Mateu plou, ovelles com un bou.",
      "fontId": "gargallo"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1990,
+      "text": "S'inaugura a Barcelona el Palau Sant Jordi, obra de l'arquitecte japonès Arata Isozaki.",
+      "url": "https://ca.wikipedia.org/wiki/Palau_Sant_Jordi"
+     }
+    ],
+    [
+     {
+      "any": 1941,
+      "text": "Neix al barri de Sants de Barcelona la cantant i actriu Núria Feliu.",
+      "url": "https://ca.wikipedia.org/wiki/N%C3%BAria_Feliu"
+     }
+    ]
    ]
   },
   "09-22": {
@@ -12208,6 +14224,22 @@
      "text": "Pel setembre, a collir les ametlles",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1942,
+      "text": "Neix a Altea, a la Marina Baixa, el periodista i escriptor valencià Toni Mestre.",
+      "url": "https://ca.wikipedia.org/wiki/Toni_Mestre"
+     }
+    ],
+    [
+     {
+      "any": 1980,
+      "text": "Mor a Barcelona María Luz Morales, periodista i escriptora nascuda a la Corunya.",
+      "url": "https://ca.wikipedia.org/wiki/Mar%C3%ADa_Luz_Morales"
+     }
+    ]
    ]
   },
   "09-23": {
@@ -12240,6 +14272,22 @@
      "text": "Per Santa Tecla, el ventre en regla.",
      "fontId": "gargallo"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1893,
+      "text": "Neix a Barcelona Carles Riba i Bracons, escriptor i humanista català.",
+      "url": "https://ca.wikipedia.org/wiki/Carles_Riba_i_Bracons"
+     }
+    ],
+    [
+     {
+      "any": 1961,
+      "text": "Mor a Valldemossa la pintora mallorquina Pilar Montaner i Maturana.",
+      "url": "https://ca.wikipedia.org/wiki/Pilar_Montaner_i_Maturana"
+     }
+    ]
    ]
   },
   "09-24": {
@@ -12268,6 +14316,22 @@
      "text": "La Mare de Déu d'Agost és festa molt senyalada, a l'endemà n'és sant Roc, festa major d'Argilaga",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1870,
+      "text": "Jacint Verdaguer és ordenat sacerdot a Vic, pocs dies abans de cantar la primera missa a Sant Jordi de Puigseslloses.",
+      "url": "https://ca.wikipedia.org/wiki/Jacint_Verdaguer_i_Santal%C3%B3"
+     }
+    ],
+    [
+     {
+      "any": 1868,
+      "text": "Neix a Alacant Tomàs López Torregrosa, compositor valencià de sarsuela.",
+      "url": "https://ca.wikipedia.org/wiki/Tom%C3%A0s_L%C3%B3pez_Torregrosa"
+     }
+    ]
    ]
   },
   "09-25": {
@@ -12304,6 +14368,22 @@
      "text": "Setembre o seca les fonts i s'enduu els ponts",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1962,
+      "text": "Una gran riuada causa centenars de morts i desapareguts al Vallès, el Barcelonès i el Baix Llobregat.",
+      "url": "https://ca.wikipedia.org/wiki/Riuada_del_Vall%C3%A8s_Occidental_del_1962"
+     }
+    ],
+    [
+     {
+      "any": 1896,
+      "text": "Neix a Valls, a l'Alt Camp, el compositor Robert Gerhard i Ottenwaelder.",
+      "url": "https://ca.wikipedia.org/wiki/Robert_Gerhard_i_Ottenwaelder"
+     }
+    ]
    ]
   },
   "09-26": {
@@ -12340,6 +14420,22 @@
      "text": "Per sant Cebrià, pren most i fa el vi clar",
      "fontId": "gargallo"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 2002,
+      "text": "Es constitueix a Barcelona la Plataforma Aturem la Guerra, que mesos després encapçala l'oposició ciutadana a la guerra de l'Iraq.",
+      "url": "https://ca.wikipedia.org/wiki/Plataforma_Aturem_la_Guerra"
+     }
+    ],
+    [
+     {
+      "any": 1965,
+      "text": "Mor a València l'escriptor, historiador i arxiver Ernest Martínez Ferrando.",
+      "url": "https://ca.wikipedia.org/wiki/Jes%C3%BAs_Ernest_Mart%C3%ADnez_Ferrando"
+     }
+    ]
    ]
   },
   "09-27": {
@@ -12359,7 +14455,7 @@
    ],
    "refranys": [
     {
-     "text": "Per Sant Vicenç, una hora corrent.",
+     "text": "Del setembre a la tardor, torna la calor.",
      "fontId": "viquidites"
     },
     {
@@ -12374,6 +14470,22 @@
      "text": "Sant Vicenç és el temps dels vents.",
      "fontId": "viquidites"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1978,
+      "text": "Dagoll Dagom estrena a Barcelona «Antaviana», espectacle musical sobre contes de Pere Calders amb cançons de Jaume Sisa.",
+      "url": "https://ca.wikipedia.org/wiki/Antaviana"
+     }
+    ],
+    [
+     {
+      "any": 1858,
+      "text": "Neix a Girona Joaquim Ruyra i Oms, escriptor i narrador en llengua catalana.",
+      "url": "https://ca.wikipedia.org/wiki/Joaquim_Ruyra_i_Oms"
+     }
+    ]
    ]
   },
   "09-28": {
@@ -12399,7 +14511,7 @@
    ],
    "refranys": [
     {
-     "text": "L'endemà de Sant Llorenç comença l'hivern.",
+     "text": "Pel setembre, vi per vendre.",
      "fontId": "viquidites"
     },
     {
@@ -12414,6 +14526,22 @@
      "text": "Sant Llorenç duu la filera pel davant o pel darrere, i si no comences a fer fil, te n'hauràs de penedir.",
      "fontId": "viquidites"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 2003,
+      "text": "S'inaugura a Salses, al Rosselló, la Porta dels Països Catalans, després de més de vint anys de projecte.",
+      "url": "https://ca.wikipedia.org/wiki/Porta_dels_Pa%C3%AFsos_Catalans"
+     }
+    ],
+    [
+     {
+      "any": 1819,
+      "text": "Neix a Figueres l'inventor i polític Narcís Monturiol i Estarriol, creador d'un dels primers submarins tripulats.",
+      "url": "https://ca.wikipedia.org/wiki/Narc%C3%ADs_Monturiol_i_Estarriol"
+     }
+    ]
    ]
   },
   "09-29": {
@@ -12446,9 +14574,25 @@
      "fontId": "gargallo"
     },
     {
-     "text": "De Sant. Miquel a Nadal reina el mero pel roquissal.",
+     "text": "De Sant Miquel a Nadal reina el mero pel roquissal.",
      "fontId": "gargallo"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1977,
+      "text": "El govern espanyol deroga la llei franquista que havia abolit l'autogovern i restableix provisionalment la Generalitat de Catalunya.",
+      "url": "https://ca.wikipedia.org/wiki/Generalitat_de_Catalunya"
+     }
+    ],
+    [
+     {
+      "any": 1912,
+      "text": "Neix a Barcelona l'escriptor Pere Calders i Rossinyol, conegut sobretot pels seus contes.",
+      "url": "https://ca.wikipedia.org/wiki/Pere_Calders_i_Rossinyol"
+     }
+    ]
    ]
   },
   "09-30": {
@@ -12482,9 +14626,25 @@
      "fontId": "pamies-tematic"
     },
     {
-     "text": "Dites populars i refranys del mes de setembre i de la tardor",
-     "fontId": "pamies-tematic"
+     "text": "Al setembre, qui tinga blat que sembre.",
+     "fontId": "viquidites"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 2005,
+      "text": "El Parlament de Catalunya aprova la proposta de nou Estatut d'Autonomia amb el vot favorable de vuit novenes parts de la cambra.",
+      "url": "https://ca.wikipedia.org/wiki/Estatut_d'Autonomia_de_Catalunya_de_2006"
+     }
+    ],
+    [
+     {
+      "any": 2010,
+      "text": "Mor a Barcelona Joan Triadú i Font, escriptor, pedagog i activista cultural.",
+      "url": "https://ca.wikipedia.org/wiki/Joan_Triad%C3%BA_i_Font"
+     }
+    ]
    ]
   },
   "10-01": {
@@ -12512,8 +14672,8 @@
    ],
    "refranys": [
     {
-     "text": "Per sant Teresa, ocells a la vesca",
-     "fontId": "pamies-tematic"
+     "text": "Quan l'octubre és arribat, sembra el segle, l'ordi i el blat.",
+     "fontId": "viquidites"
     },
     {
      "text": "Per Santa Teresa, sembra a tesa.",
@@ -12527,6 +14687,22 @@
      "text": "Sant Teresa, patrona dels caçadors, i Sant Roc, patró dels gossos",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1792,
+      "text": "Apareix a Barcelona el primer número del «Diario de Barcelona», que es publicarà fins a la darreria del segle XX.",
+      "url": "https://ca.wikipedia.org/wiki/Diario_de_Barcelona"
+     }
+    ],
+    [
+     {
+      "any": 1961,
+      "text": "Mor a Barcelona la mestra i pedagoga Rosa Sensat i Vilà, nascuda al Masnou.",
+      "url": "https://ca.wikipedia.org/wiki/Rosa_Sensat_i_Vil%C3%A0"
+     }
+    ]
    ]
   },
   "10-02": {
@@ -12565,6 +14741,22 @@
      "text": "L'octubre fred, mor el cuquet.",
      "fontId": "viquidites"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1998,
+      "text": "Softcatalà es dona a conèixer públicament amb la versió en català del navegador Netscape.",
+      "url": "https://ca.wikipedia.org/wiki/Softcatal%C3%A0"
+     }
+    ],
+    [
+     {
+      "any": 1991,
+      "text": "Mor a Barcelona l'escriptora i activista cultural Maria Aurèlia Capmany i Farnés.",
+      "url": "https://ca.wikipedia.org/wiki/Maria_Aur%C3%A8lia_Capmany_i_Farn%C3%A9s"
+     }
+    ]
    ]
   },
   "10-03": {
@@ -12593,6 +14785,22 @@
      "text": "Per Sant Francesc, agafa el tord amb vesc",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1489,
+      "text": "Es publica a Venècia el «Liber elegantiarum» del valencià Joan Esteve, repertori de paraules i frases en català i llatí.",
+      "url": "https://ca.wikipedia.org/wiki/Liber_Elegantiarum"
+     }
+    ],
+    [
+     {
+      "any": 1947,
+      "text": "Neix a Bages de Rosselló el cantant i autor nord-català Joan Pau Giné.",
+      "url": "https://ca.wikipedia.org/wiki/Joan_Pau_Gin%C3%A9"
+     }
+    ]
    ]
   },
   "10-04": {
@@ -12623,6 +14831,22 @@
      "text": "Per Sant Francesc i Sant Tristany, comencen els cerers els seus guanys.",
      "fontId": "gargallo"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1897,
+      "text": "Neix a Barcelona el filòleg i editor Josep Maria de Casacuberta, fundador de l'Editorial Barcino i de la col·lecció «Els Nostres Clàssics».",
+      "url": "https://ca.wikipedia.org/wiki/Josep_Maria_de_Casacuberta_i_Roger"
+     }
+    ],
+    [
+     {
+      "any": 1955,
+      "text": "Mor a Alcoi la mestra i filantropa Amàlia García Miralles, coneguda com a donya Amàlia.",
+      "url": "https://ca.wikipedia.org/wiki/Am%C3%A0lia_Garc%C3%ADa_Miralles"
+     }
+    ]
    ]
   },
   "10-05": {
@@ -12661,6 +14885,22 @@
      "text": "Quan l'octubre és a la fi, de Tots els Sants és el matí",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 2007,
+      "text": "Mor a València la compositora i pintora Matilde Salvador i Segarra, nascuda a Castelló de la Plana.",
+      "url": "https://ca.wikipedia.org/wiki/Matilde_Salvador_i_Segarra"
+     }
+    ],
+    [
+     {
+      "any": 1285,
+      "text": "Mor a Perpinyà el rei Felip III de França, després de quinze anys de regnat.",
+      "url": "https://ca.wikipedia.org/wiki/Felip_III_de_Fran%C3%A7a"
+     }
+    ]
    ]
   },
   "10-06": {
@@ -12690,6 +14930,22 @@
      "text": "El convit de Sant Bru que se'l paga cadascú.",
      "fontId": "viquidites"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1934,
+      "text": "El president Lluís Companys proclama a Barcelona l'Estat Català de la República Federal Espanyola.",
+      "url": "https://ca.wikipedia.org/wiki/Fets_del_sis_d'octubre"
+     }
+    ],
+    [
+     {
+      "any": 2018,
+      "text": "Mor a Barcelona, la seva ciutat natal, la soprano Montserrat Caballé i Folch.",
+      "url": "https://ca.wikipedia.org/wiki/Montserrat_Caball%C3%A9_i_Folch"
+     }
+    ]
    ]
   },
   "10-07": {
@@ -12727,6 +14983,22 @@
      "text": "A la fira no vages si no tens diners, i a la Mare de Déu d'Agres si no tens promès.",
      "fontId": "viquidites"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1926,
+      "text": "Se celebra per primera vegada el Dia del Llibre, promogut per l'editor Vicent Clavel; anys després passarà al 23 d'abril.",
+      "url": "https://ca.wikipedia.org/wiki/Dia_internacional_del_llibre"
+     }
+    ],
+    [
+     {
+      "any": 1873,
+      "text": "Neix a Palma Gabriel Alomar i Villalonga, poeta, prosista i assagista mallorquí.",
+      "url": "https://ca.wikipedia.org/wiki/Gabriel_Alomar_i_Villalonga"
+     }
+    ]
    ]
   },
   "10-08": {
@@ -12757,6 +15029,22 @@
      "text": "La lluna d'octubre, set ne descubre",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1919,
+      "text": "Neix a Balaguer, a la Noguera, l'escriptora Teresa Pàmies i Bertran.",
+      "url": "https://ca.wikipedia.org/wiki/Teresa_P%C3%A0mies_i_Bertran"
+     }
+    ],
+    [
+     {
+      "any": 1996,
+      "text": "S'inaugura el Gran Teatre d'Elx, sala que succeeix l'antic teatre Kursaal de la ciutat.",
+      "url": "https://ca.wikipedia.org/wiki/Gran_Teatre_d'Elx"
+     }
+    ]
    ]
   },
   "10-09": {
@@ -12798,6 +15086,22 @@
      "text": "La Mare de Déu d'Agost, a quinze d'agost; a quants s'ensopega?",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1238,
+      "text": "Jaume I entra a València al capdavant de la host catalanoaragonesa i culmina la conquesta de la ciutat.",
+      "url": "https://ca.wikipedia.org/wiki/Conquesta_de_la_ciutat_de_Val%C3%A8ncia"
+     }
+    ],
+    [
+     {
+      "any": 1839,
+      "text": "Neix a Barcelona Frederic Soler i Hubert, Serafí Pitarra, dramaturg, poeta i empresari teatral.",
+      "url": "https://ca.wikipedia.org/wiki/Frederic_Soler_i_Hubert"
+     }
+    ]
    ]
   },
   "10-10": {
@@ -12835,6 +15139,22 @@
      "text": "Diu el pinsà: quan ve l'octubre, quin fred farà.",
      "fontId": "viquidites"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1908,
+      "text": "Neix a Barcelona Mercè Rodoreda i Gurguí, novel·lista i contista en llengua catalana.",
+      "url": "https://ca.wikipedia.org/wiki/Merc%C3%A8_Rodoreda_i_Gurgu%C3%AD"
+     }
+    ],
+    [
+     {
+      "any": 1903,
+      "text": "Neix a Ciutadella de Menorca Francesc de Borja Moll i Casasnovas, lingüista, filòleg i editor.",
+      "url": "https://ca.wikipedia.org/wiki/Francesc_de_Borja_Moll_i_Casasnovas"
+     }
+    ]
    ]
   },
   "10-11": {
@@ -12875,6 +15195,22 @@
      "text": "Tronades a darrers d’octubre, any de neu",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1896,
+      "text": "L'Orfeó Català estrena a Montserrat el «Cant de la senyera» en la benedicció de la bandera de l'entitat.",
+      "url": "https://ca.wikipedia.org/wiki/Cant_de_la_Senyera"
+     }
+    ],
+    [
+     {
+      "any": 1941,
+      "text": "Neix a Barcelona l'humorista Eugeni Jofra i Bafalluy, conegut artísticament com a Eugenio.",
+      "url": "https://ca.wikipedia.org/wiki/Eugeni_Jofra_i_Bafalluy"
+     }
+    ]
    ]
   },
   "10-12": {
@@ -12903,6 +15239,22 @@
      "text": "A la Mare de Déu del Pilar, el tord ve i l'oreneta se'n va",
      "fontId": "gargallo"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1910,
+      "text": "Neix a Terrassa Margot Moles Piña, esportista pionera que practica atletisme, hoquei, natació i esquí.",
+      "url": "https://ca.wikipedia.org/wiki/Margot_Moles_Pi%C3%B1a"
+     }
+    ],
+    [
+     {
+      "any": 2022,
+      "text": "Mor a València Bernat Adam Ferrero, compositor, director d'orquestra, pianista i musicòleg nascut a Algemesí.",
+      "url": "https://ca.wikipedia.org/wiki/Bernat_Adam_Ferrero"
+     }
+    ]
    ]
   },
   "10-13": {
@@ -12939,6 +15291,22 @@
      "text": "L'octubre acabat, mosca i mosquit enterrat",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1906,
+      "text": "S'inaugura a Barcelona el I Congrés Internacional de la Llengua Catalana, organitzat i presidit per Antoni Maria Alcover.",
+      "url": "https://ca.wikipedia.org/wiki/I_Congr%C3%A9s_Internacional_de_la_Llengua_Catalana"
+     }
+    ],
+    [
+     {
+      "any": 1940,
+      "text": "Neix a Sabadell, al Vallès Occidental, el periodista Ramon Barnils i Folguera.",
+      "url": "https://ca.wikipedia.org/wiki/Ramon_Barnils_i_Folguera"
+     }
+    ]
    ]
   },
   "10-14": {
@@ -12966,6 +15334,22 @@
      "text": "Nafra de l'octubre no es cura.",
      "fontId": "viquidites"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1873,
+      "text": "Neix a Sueca el compositor Josep Serrano i Simeón, autor de l'«Himne de l'Exposició», avui himne oficial valencià.",
+      "url": "https://ca.wikipedia.org/wiki/Josep_Serrano_i_Sime%C3%B3n"
+     }
+    ],
+    [
+     {
+      "any": 1917,
+      "text": "S'inaugura al parc de la Ciutadella de Barcelona el monument a la pintora Pepita Texidor, obra de Manuel Fuxà.",
+      "url": "https://ca.wikipedia.org/wiki/Josefa_Teixidor_i_Torres"
+     }
+    ]
    ]
   },
   "10-15": {
@@ -13001,6 +15385,22 @@
      "text": "Tindre més cases que santa Teresa convents",
      "fontId": "gargallo"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1940,
+      "text": "Mor afusellat al castell de Montjuïc Lluís Companys i Jover, president de la Generalitat de Catalunya.",
+      "url": "https://ca.wikipedia.org/wiki/Llu%C3%ADs_Companys_i_Jover"
+     }
+    ],
+    [
+     {
+      "any": 1840,
+      "text": "Neix a Barcelona Emili Vilanova i March, escriptor català del segle XIX.",
+      "url": "https://ca.wikipedia.org/wiki/Emili_Vilanova_i_March"
+     }
+    ]
    ]
   },
   "10-16": {
@@ -13041,6 +15441,22 @@
      "text": "El bolet i el moixernó de l'octubre és el millor.",
      "fontId": "viquidites"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1922,
+      "text": "Mor a Palma el poeta mallorquí Miquel Costa i Llobera, nascut a Pollença.",
+      "url": "https://ca.wikipedia.org/wiki/Miquel_Costa_i_Llobera"
+     }
+    ],
+    [
+     {
+      "any": 2000,
+      "text": "Mor a València l'actor Antoni Ferrandis Monrabal, nascut a Paterna.",
+      "url": "https://ca.wikipedia.org/wiki/Antoni_Ferrandis_Monrabal"
+     }
+    ]
    ]
   },
   "10-17": {
@@ -13058,7 +15474,7 @@
    ],
    "refranys": [
     {
-     "text": "Les ventades d'octubre els ocells diuen, o se'ls enduen, perquè, acabades les figues, guatlles fregides.",
+     "text": "Pluja d'octubre, ni una gota perduda.",
      "fontId": "viquidites"
     },
     {
@@ -13073,6 +15489,22 @@
      "text": "Si per l'octubre canta l'alosa en jorn bromós, no serà plujós",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1986,
+      "text": "El Comitè Olímpic Internacional, reunit a Lausana, tria Barcelona com a seu dels XXV Jocs Olímpics d'estiu.",
+      "url": "https://ca.wikipedia.org/wiki/Candidatura_de_Barcelona_als_Jocs_Ol%C3%ADmpics_d'Estiu_de_1992"
+     }
+    ],
+    [
+     {
+      "any": 1867,
+      "text": "Neix a Mataró Josep Puig i Cadafalch, arquitecte modernista, historiador de l'art i polític.",
+      "url": "https://ca.wikipedia.org/wiki/Josep_Puig_i_Cadafalch"
+     }
+    ]
    ]
   },
   "10-18": {
@@ -13102,6 +15534,22 @@
      "text": "Per Sant Lluc, vé l'ànec de mar i l'ànec mut.",
      "fontId": "gargallo"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 2009,
+      "text": "Televisió de Catalunya estrena el Canal Super3, per a infants i joves, durant la Festa dels Súpers i en substitució del K3.",
+      "url": "https://ca.wikipedia.org/wiki/Canal_Super3"
+     }
+    ],
+    [
+     {
+      "any": 1916,
+      "text": "Mor a Godella, a l'Horta Nord, el pintor impressionista valencià Ignasi Pinazo i Camarlench.",
+      "url": "https://ca.wikipedia.org/wiki/Ignasi_Pinazo_i_Camarlench"
+     }
+    ]
    ]
   },
   "10-19": {
@@ -13119,7 +15567,7 @@
    "mundials": [],
    "refranys": [
     {
-     "text": "De Sant Joan de juny a Sant Joan de Nadal, mig any per igual.",
+     "text": "Per l'octubre, caliuet.",
      "fontId": "viquidites"
     },
     {
@@ -13134,6 +15582,22 @@
      "text": "Arribar Sant Joan d'estopa",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1997,
+      "text": "Els Castellers de Sants descarreguen, durant la diada de la colla, el seu primer quatre de vuit.",
+      "url": "https://ca.wikipedia.org/wiki/Castellers_de_Sants"
+     }
+    ],
+    [
+     {
+      "any": 1995,
+      "text": "Mor a l'Hospitalet de Llobregat l'escriptor Lluís Ferran de Pol, nascut a Arenys de Mar.",
+      "url": "https://ca.wikipedia.org/wiki/Llu%C3%ADs_Ferran_de_Pol"
+     }
+    ]
    ]
   },
   "10-20": {
@@ -13159,6 +15623,22 @@
      "text": "Quan s'octubre està finit, mor sa mosca i es mosquit.",
      "fontId": "viquidites"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1894,
+      "text": "Neix a Sabadell el pintor, gravador i muralista Antoni Vila i Arrufat.",
+      "url": "https://ca.wikipedia.org/wiki/Antoni_Vila_i_Arrufat"
+     }
+    ],
+    [
+     {
+      "any": 1982,
+      "text": "La presa de Tous cedeix per les pluges torrencials i provoca una gran riuada a les riberes del Xúquer.",
+      "url": "https://ca.wikipedia.org/wiki/Pantanada_de_Tous"
+     }
+    ]
    ]
   },
   "10-21": {
@@ -13187,6 +15667,22 @@
      "text": "L'octubre vinater, pare del bon graner",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1955,
+      "text": "Aigüestortes i Estany de Sant Maurici, al Pirineu, és declarat parc nacional.",
+      "url": "https://ca.wikipedia.org/wiki/Parc_Nacional_d'Aig%C3%BCestortes_i_Estany_de_Sant_Maurici"
+     }
+    ],
+    [
+     {
+      "any": 1957,
+      "text": "Mor a Santa Eulària des Riu, a Eivissa, el pintor català Laureà Barrau i Buñol.",
+      "url": "https://ca.wikipedia.org/wiki/Laure%C3%A0_Barrau_i_Bu%C3%B1ol"
+     }
+    ]
    ]
   },
   "10-22": {
@@ -13217,6 +15713,22 @@
      "text": "L'octubre al peu, prepara l'arreu",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1973,
+      "text": "Mor a l'exili, a San Juan de Puerto Rico, el violoncel·lista català Pau Casals.",
+      "url": "https://ca.wikipedia.org/wiki/Pau_Casals_i_Defill%C3%B3"
+     }
+    ],
+    [
+     {
+      "any": 1927,
+      "text": "Neix a Barcelona el dibuixant i pintor Francesc Vila i Rufas, conegut com a Cesc.",
+      "url": "https://ca.wikipedia.org/wiki/Francesc_Vila_i_Rufas"
+     }
+    ]
    ]
   },
   "10-23": {
@@ -13238,8 +15750,8 @@
    ],
    "refranys": [
     {
-     "text": "De polls de Sant Joan, no te'n menjaràs cap",
-     "fontId": "pamies-tematic"
+     "text": "Quan l'octubre trona, neu dóna.",
+     "fontId": "viquidites"
     },
     {
      "text": "Ni calor fins Sant Joan, ni fred fins Nadal",
@@ -13253,6 +15765,22 @@
      "text": "Aigua de Sant Joan, cap guany i molta fam.",
      "fontId": "viquidites"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1977,
+      "text": "El president Josep Tarradellas torna de l'exili: arriba al Prat de Llobregat i és rebut per una multitud a Barcelona.",
+      "url": "https://ca.wikipedia.org/wiki/Josep_Tarradellas_i_Joan"
+     }
+    ],
+    [
+     {
+      "any": 1820,
+      "text": "Neix a Vilafranca del Penedès el filòsof Francesc Xavier Llorens i Barba.",
+      "url": "https://ca.wikipedia.org/wiki/Francesc_Xavier_Llorens_i_Barba"
+     }
+    ]
    ]
   },
   "10-24": {
@@ -13292,6 +15820,22 @@
      "text": "Per l'octubre, del foc, ni massa lluny ni massa a prop",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1971,
+      "text": "Pau Casals pronuncia a la seu de les Nacions Unides, a Nova York, el discurs que comença amb «I am a Catalan».",
+      "url": "https://ca.wikipedia.org/wiki/I_am_a_Catalan"
+     }
+    ],
+    [
+     {
+      "any": 1889,
+      "text": "Mor a Bétera, al Camp de Túria, el poeta valencià Vicent Wenceslau Querol i Campos.",
+      "url": "https://ca.wikipedia.org/wiki/Vicent_Wenceslau_Querol_i_Campos"
+     }
+    ]
    ]
   },
   "10-25": {
@@ -13318,6 +15862,22 @@
      "text": "No hi ha millor salsa que la de Sant Bernat.",
      "fontId": "viquidites"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1837,
+      "text": "Neix a la Pinya, a la Garrotxa, el pintor paisatgista Josep Berga i Boix, fundador de l'Escola d'Olot.",
+      "url": "https://ca.wikipedia.org/wiki/Josep_Berga_i_Boix"
+     }
+    ],
+    [
+     {
+      "any": 1349,
+      "text": "Les tropes de Pere el Cerimoniós derroten a Llucmajor les de Jaume III de Mallorca, que mor en la batalla.",
+      "url": "https://ca.wikipedia.org/wiki/Batalla_de_Llucmajor"
+     }
+    ]
    ]
   },
   "10-26": {
@@ -13332,8 +15892,8 @@
    "mundials": [],
    "refranys": [
     {
-     "text": "Dites populars i refranys del mes d'octubre -tardor",
-     "fontId": "pamies-tematic"
+     "text": "Si a l'octubre fa bon fred, mor el cuquet.",
+     "fontId": "viquidites"
     },
     {
      "text": "El fred d'octubre fa créixer la llana",
@@ -13347,6 +15907,22 @@
      "text": "Quan l'octubre ver a la fi, tords i guatlles són aquí.",
      "fontId": "viquidites"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1923,
+      "text": "Neix a la ciutat de Lleida, al Segrià, el bioquímic català Joan Oró i Florensa.",
+      "url": "https://ca.wikipedia.org/wiki/Joan_Or%C3%B3_i_Florensa"
+     }
+    ],
+    [
+     {
+      "any": 1884,
+      "text": "Obre les portes a Vilanova i la Geltrú la Biblioteca Museu Víctor Balaguer.",
+      "url": "https://ca.wikipedia.org/wiki/Biblioteca_Museu_V%C3%ADctor_Balaguer"
+     }
+    ]
    ]
   },
   "10-27": {
@@ -13382,6 +15958,22 @@
      "text": "La lluna d'octubre, set altres en cubreix, i si no plou, en cobreix nou",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1964,
+      "text": "TVE emet des de Barcelona «La ferida lluminosa», de Josep Maria de Sagarra, primera obra dramàtica en català a la televisió.",
+      "url": "https://ca.wikipedia.org/wiki/La_ferida_lluminosa"
+     }
+    ],
+    [
+     {
+      "any": 1897,
+      "text": "Neix a la ciutat de Barcelona el metge català Josep Trueta i Raspall.",
+      "url": "https://ca.wikipedia.org/wiki/Josep_Trueta_i_Raspall"
+     }
+    ]
    ]
   },
   "10-28": {
@@ -13410,6 +16002,22 @@
      "text": "Per Sant Simó i Sant Judes, veremes collites, tant si són verdes com si són madures",
      "fontId": "gargallo"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1848,
+      "text": "S'inaugura el ferrocarril de Barcelona a Mataró, el primer de la península Ibèrica.",
+      "url": "https://ca.wikipedia.org/wiki/Companyia_dels_Camins_de_Ferro_de_Barcelona_a_Matar%C3%B3"
+     }
+    ],
+    [
+     {
+      "any": 1970,
+      "text": "Mor a València el compositor, escriptor i teòric musical Eduard López-Chávarri i Marco.",
+      "url": "https://ca.wikipedia.org/wiki/Eduard_L%C3%B3pez-Ch%C3%A1varri_i_Marco"
+     }
+    ]
    ]
   },
   "10-29": {
@@ -13445,6 +16053,22 @@
      "text": "Per sant Narcís de sis a sis.",
      "fontId": "gargallo"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1892,
+      "text": "Neix a la ciutat de Girona l'escriptora catalana Aurora Bertrana i Salazar.",
+      "url": "https://ca.wikipedia.org/wiki/Aurora_Bertrana_i_Salazar"
+     }
+    ],
+    [
+     {
+      "any": 1984,
+      "text": "El president Jordi Pujol inaugura el túnel del Cadí, entre el Berguedà i la Cerdanya.",
+      "url": "https://ca.wikipedia.org/wiki/T%C3%BAnel_del_Cad%C3%AD"
+     }
+    ]
    ]
   },
   "10-30": {
@@ -13460,7 +16084,7 @@
    "mundials": [],
    "refranys": [
     {
-     "text": "Mal vergonyós, per l'octubre, perillós.",
+     "text": "Trons d'octubre, any de diluvi.",
      "fontId": "viquidites"
     },
     {
@@ -13475,6 +16099,22 @@
      "text": "Octubre humit, la fruita ha podrit",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1046,
+      "text": "Mor al monestir de Sant Miquel de Cuixà, al Conflent, l'abat Oliba, bisbe de Vic i fundador del monestir de Montserrat.",
+      "url": "https://ca.wikipedia.org/wiki/Abat_Oliba"
+     }
+    ],
+    [
+     {
+      "any": 1926,
+      "text": "Neix a Barcelona l'escriptor i traductor Ramon Folch i Camarasa, guionista de les aventures d'en Massagran.",
+      "url": "https://ca.wikipedia.org/wiki/Ramon_Folch_i_Camarasa"
+     }
+    ]
    ]
   },
   "10-31": {
@@ -13496,7 +16136,7 @@
    ],
    "refranys": [
     {
-     "text": "Sant Quintí de Mediona, les Deus, llac i grutes.",
+     "text": "Quan l'octubre fa la fi, Tots-Sants és al dematí.",
      "fontId": "viquidites"
     },
     {
@@ -13511,6 +16151,22 @@
      "text": "Octubre, octubrot, fuig de l'ombra i busca el foc",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1413,
+      "text": "Jaume d'Urgell, el Dissortat, es rendeix a Balaguer al rei Ferran d'Antequera després del fracàs de la seva revolta.",
+      "url": "https://ca.wikipedia.org/wiki/Jaume_II_d'Urgell"
+     }
+    ],
+    [
+     {
+      "any": 1947,
+      "text": "Neix a Castelló de Rugat, a la Vall d'Albaida, Carmen Alborch, escriptora, política i ministra de Cultura.",
+      "url": "https://ca.wikipedia.org/wiki/Carmen_Alborch_Bataller"
+     }
+    ]
    ]
   },
   "11-01": {
@@ -13546,6 +16202,22 @@
      "text": "Per Tots Sants i pels Morts, si sembres blat, colliràs escardots",
      "fontId": "gargallo"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1874,
+      "text": "Surt a Nova York el primer número de «La Llumanera de Nova York», revista mensual il·lustrada escrita en català.",
+      "url": "https://ca.wikipedia.org/wiki/La_Llumanera_de_Nova_York"
+     }
+    ],
+    [
+     {
+      "any": 1923,
+      "text": "Neix a la ciutat de Barcelona la soprano catalana Victòria dels Àngels.",
+      "url": "https://ca.wikipedia.org/wiki/Vict%C3%B2ria_dels_%C3%80ngels"
+     }
+    ]
    ]
   },
   "11-02": {
@@ -13580,6 +16252,22 @@
      "text": "Malaltia de novembre no té cura i paga amb la sepultura",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1918,
+      "text": "Neix a Barcelona el filòsof i teòleg Raimon Panikkar i Alemany.",
+      "url": "https://ca.wikipedia.org/wiki/Raimon_Panikkar_i_Alemany"
+     }
+    ],
+    [
+     {
+      "any": 1937,
+      "text": "L'aviació franquista bombardeja Lleida i hi causa centenars de morts, entre els quals molts alumnes del Liceu Escolar.",
+      "url": "https://ca.wikipedia.org/wiki/Bombardeig_de_Lleida_(novembre_de_1937)"
+     }
+    ]
    ]
   },
   "11-03": {
@@ -13591,7 +16279,7 @@
    "mundials": [],
    "refranys": [
     {
-     "text": "L'arc de Sant Martí, val més veure'l al vespre que al matí",
+     "text": "Quan pel novembre fa cluc la lluna, de dues cabres ven-ne una",
      "fontId": "pamies-tematic"
     },
     {
@@ -13606,6 +16294,22 @@
      "text": "Arc de Sant Martí a la prima, tapa't mariner, amb caputxina",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1383,
+      "text": "Es col·loca l'última clau de volta de Santa Maria del Mar, a Barcelona, i s'acaben les obres de l'església.",
+      "url": "https://ca.wikipedia.org/wiki/Santa_Maria_del_Mar"
+     }
+    ],
+    [
+     {
+      "any": 1941,
+      "text": "Neix a Palma Josep Massot i Muntaner, monjo benedictí, filòleg, historiador i assagista.",
+      "url": "https://ca.wikipedia.org/wiki/Josep_Massot_i_Muntaner"
+     }
+    ]
    ]
   },
   "11-04": {
@@ -13638,6 +16342,22 @@
      "text": "Si al novembre trona, la collita és bona",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1798,
+      "text": "Neix a Barcelona l'escriptor i economista Bonaventura Carles Aribau.",
+      "url": "https://ca.wikipedia.org/wiki/Bonaventura_Carles_Aribau"
+     }
+    ],
+    [
+     {
+      "any": 1926,
+      "text": "Les autoritats franceses desarticulen a Prats de Molló i Estagell l'intent d'invasió de Catalunya organitzat per Francesc Macià.",
+      "url": "https://ca.wikipedia.org/wiki/Fets_de_Prats_de_Moll%C3%B3"
+     }
+    ]
    ]
   },
   "11-05": {
@@ -13673,6 +16393,22 @@
      "text": "A finals de novembre arreplegaràs l'oliva sempre",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1886,
+      "text": "Neix a Illa, al Rosselló, l'escriptor nord-català Josep Sebastià Pons.",
+      "url": "https://ca.wikipedia.org/wiki/Josep_Sebasti%C3%A0_Pons"
+     }
+    ],
+    [
+     {
+      "any": 1941,
+      "text": "Neix a la ciutat de Barcelona l'humorista gràfic català Jaume Perich.",
+      "url": "https://ca.wikipedia.org/wiki/Jaume_Perich"
+     }
+    ]
    ]
   },
   "11-06": {
@@ -13711,6 +16447,22 @@
      "text": "Per Sant Sever, la sípia pica l'esquer",
      "fontId": "gargallo"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1937,
+      "text": "Comença a Barcelona el Primer Congrés Nacional de la Dona, d'on sorgirà la Unió de Dones de Catalunya.",
+      "url": "https://ca.wikipedia.org/wiki/Primer_Congr%C3%A9s_Nacional_de_la_Dona"
+     }
+    ],
+    [
+     {
+      "any": 2023,
+      "text": "Mor a Escaldes-Engordany Antoni Martí Petit, arquitecte i cap de Govern d'Andorra durant vuit anys.",
+      "url": "https://ca.wikipedia.org/wiki/Antoni_Mart%C3%AD_Petit"
+     }
+    ]
    ]
   },
   "11-07": {
@@ -13733,7 +16485,7 @@
    "mundials": [],
    "refranys": [
     {
-     "text": "Els innocents no tenen dents, no tenen pa per a menjar, no tenen vi per a dormir",
+     "text": "Pel novembre festes grans: Sant Martí i Tots Sants",
      "fontId": "pamies-tematic"
     },
     {
@@ -13748,6 +16500,22 @@
      "text": "De Tots Sants a Nadal, les set setmanes fosques de l'any (1 de novembre - 25 de desembre)",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1659,
+      "text": "Se signa a l'illa dels Faisans el tractat dels Pirineus, pel qual la monarquia hispànica cedeix a França la Catalunya del Nord.",
+      "url": "https://ca.wikipedia.org/wiki/Tractat_dels_Pirineus"
+     }
+    ],
+    [
+     {
+      "any": 1920,
+      "text": "Neix a Barcelona Joan Perucho, novel·lista, poeta i crític d'art.",
+      "url": "https://ca.wikipedia.org/wiki/Joan_Perucho"
+     }
+    ]
    ]
   },
   "11-08": {
@@ -13778,6 +16546,22 @@
      "text": "Novembre enllà, agafa la manta i no la deixis anar",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1908,
+      "text": "Neix a la ciutat de Barcelona el poeta, prosista i professor universitari Agustí Bartra.",
+      "url": "https://ca.wikipedia.org/wiki/Agust%C3%AD_Bartra"
+     }
+    ],
+    [
+     {
+      "any": 1925,
+      "text": "Neix a Manresa, al Bages, l'actriu catalana Maria Assumpció Balaguer i Golobart.",
+      "url": "https://ca.wikipedia.org/wiki/Maria_Assumpci%C3%B3_Balaguer_i_Golobart"
+     }
+    ]
    ]
   },
   "11-09": {
@@ -13808,6 +16592,22 @@
      "text": "Pel novembre, bones torrades, castanyes i bunyolades",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1931,
+      "text": "Surt a Barcelona el primer número del diari «La Humanitat», dirigit inicialment per Lluís Companys.",
+      "url": "https://ca.wikipedia.org/wiki/La_Humanitat"
+     }
+    ],
+    [
+     {
+      "any": 1886,
+      "text": "Mor a Perpinyà Andreu Toron i Vaquer, músic i constructor d'instruments rossellonès, inventor de la tenora moderna.",
+      "url": "https://ca.wikipedia.org/wiki/Andreu_Toron_i_Vaquer"
+     }
+    ]
    ]
   },
   "11-10": {
@@ -13842,6 +16642,22 @@
      "text": "Lluna roja pel novembre, se n'enduu tota la sembra",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1991,
+      "text": "Mor a Barcelona l'escriptora Montserrat Roig, autora de novel·les, contes, reportatges i articles periodístics.",
+      "url": "https://ca.wikipedia.org/wiki/Montserrat_Roig_i_Fransitorra"
+     }
+    ],
+    [
+     {
+      "any": 1009,
+      "text": "L'abat Oliba fa la primera consagració de l'església de l'abadia de Sant Martí del Canigó.",
+      "url": "https://ca.wikipedia.org/wiki/Sant_Mart%C3%AD_del_Canig%C3%B3"
+     }
+    ]
    ]
   },
   "11-11": {
@@ -13873,6 +16689,22 @@
      "text": "Per Sant Martí destapa el vi, i per Nadal comença a tasta'l",
      "fontId": "gargallo"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 2008,
+      "text": "El grup Manel publica el seu primer disc, «Els millors professors europeus».",
+      "url": "https://ca.wikipedia.org/wiki/Els_millors_professors_europeus"
+     }
+    ],
+    [
+     {
+      "any": 2003,
+      "text": "Mor a la ciutat de Vic, a la comarca d'Osona, el poeta català Miquel Martí i Pol.",
+      "url": "https://ca.wikipedia.org/wiki/Miquel_Mart%C3%AD_i_Pol"
+     }
+    ]
    ]
   },
   "11-12": {
@@ -13903,6 +16735,22 @@
      "text": "L'olivera plantada pel novembre mai no menteix",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1983,
+      "text": "Mor a Barcelona Joan Sales, escriptor, traductor i editor, autor de la novel·la «Incerta glòria».",
+      "url": "https://ca.wikipedia.org/wiki/Joan_Sales"
+     }
+    ],
+    [
+     {
+      "any": 1891,
+      "text": "Jaume Massó i Torrents pronuncia la primera de les quatre conferències de la campanya lingüística de «L'Avenç».",
+      "url": "https://ca.wikipedia.org/wiki/L'Aven%C3%A7_(1881-1893)"
+     }
+    ]
    ]
   },
   "11-13": {
@@ -13929,6 +16777,22 @@
      "text": "Novembre ve, abriga't bé",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1952,
+      "text": "Neix l'escriptora Maria Mercè Marçal i Serra, d'Ivars d'Urgell, al Pla d'Urgell.",
+      "url": "https://ca.wikipedia.org/wiki/Maria_Merc%C3%A8_Mar%C3%A7al_i_Serra"
+     }
+    ],
+    [
+     {
+      "any": 1951,
+      "text": "El ferrocarril arriba a la Pobla de Segur, al Pallars Jussà, final de la línia que ve de Lleida.",
+      "url": "https://ca.wikipedia.org/wiki/L%C3%ADnia_Lleida_-_la_Pobla_de_Segur"
+     }
+    ]
    ]
   },
   "11-14": {
@@ -13952,9 +16816,8 @@
    ],
    "refranys": [
     {
-     "text": "Qui compra mes del que pot,\naprès so ha de vendre tot.",
-     "font": "Joan Carles Amat, Quatre cents aforismes cathalans (1718)",
-     "fontId": "amat"
+     "text": "En novembre, qui no haja sembrat, que sembre.",
+     "fontId": "viquidites"
     },
     {
      "text": "Pel novembre, vi per vendre",
@@ -13968,6 +16831,22 @@
      "text": "Sembrar pel novembre i llaurar pel desembre",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1924,
+      "text": "Comença a emetre Ràdio Barcelona, EAJ-1, l'emissora de ràdio més antiga dels Països Catalans.",
+      "url": "https://ca.wikipedia.org/wiki/R%C3%A0dio_Barcelona"
+     }
+    ],
+    [
+     {
+      "any": 1936,
+      "text": "Neix a Elda, al Vinalopó Mitjà, el ballarí i coreògraf Antonio Gades.",
+      "url": "https://ca.wikipedia.org/wiki/Antonio_Gades"
+     }
+    ]
    ]
   },
   "11-15": {
@@ -14009,6 +16888,22 @@
      "text": "Sembra pel novembre i llaura al desembre",
      "fontId": "pamies-tematic"
     }
+   ],
+   "efemerides": [
+    [
+     {
+      "any": 1998,
+      "text": "Els Castellers de Vilafranca carreguen el primer 3 de 10 amb folre i manilles de la història.",
+      "url": "https://ca.wikipedia.org/wiki/3_de_10_amb_folre_i_manilles"
+     }
+    ],
+    [
+     {
+      "any": 1901,
+      "text": "Neix a València el bibliotecari i historiador Felip Mateu i Llopis.",
+      "url": "https://ca.wikipedia.org/wiki/Felip_Mateu_i_Llopis"
+     }
+    ]
    ]
   },
   "11-16": {
@@ -16328,5 +19223,5 @@
    "diaSetmana": 4
   }
  ],
- "serialDies": 6
+ "serialDies": 7
 }
