@@ -1,5 +1,5 @@
 {
-  "serial": 18,
+  "serial": 19,
   "version": 2,
   "source": "llenguaviva.cat",
   "license": "Tots els drets reservats",
@@ -47,7 +47,7 @@
       "logo": "rac1",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -18,
+      "loudnessLufs": -15.9,
       "lowBitrateUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/RAC_1AAC.aac",
       "lowDelayUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/RAC_1AAC_LD.aac",
       "place": {
@@ -61,7 +61,7 @@
         "type": "triton",
         "mount": "RAC_1AAC_RW",
         "clock": {
-          "baseMs": 1796758720068,
+          "baseMs": 1796758820969,
           "segmentMs": 9984.580498866213,
           "encoderOffsetsMs": {
             "20053": 0,
@@ -160,7 +160,7 @@
       "logo": "arrels",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -5.7,
+      "loudnessLufs": -14.8,
       "place": {
         "name": "Perpinyà",
         "area": "Rosselló",
@@ -311,7 +311,7 @@
       "logo": "catmusica",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -18.4,
+      "loudnessLufs": -19.6,
       "place": {
         "name": "Barcelona",
         "area": "Barcelonès",
@@ -363,7 +363,7 @@
       "logo": "ib3",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -19.2,
+      "loudnessLufs": -20.6,
       "badge": "Menorca",
       "place": {
         "name": "Maó",
@@ -387,7 +387,7 @@
       "logo": "ib3",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -17.6,
+      "loudnessLufs": -18.8,
       "badge": "Pitiüses",
       "place": {
         "name": "Eivissa",
@@ -411,7 +411,7 @@
       "logo": "radioaltea",
       "hasIcyMetadata": true,
       "lang": "ca",
-      "loudnessLufs": -13.2,
+      "loudnessLufs": -15.8,
       "lowBitrateUrl": "https://enacast.com/radioaltea/streams/SD",
       "place": {
         "name": "Altea",
@@ -573,7 +573,7 @@
       "logo": "radiovic",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -18.2,
+      "loudnessLufs": -20,
       "place": {
         "name": "Vic",
         "area": "Osona",
@@ -596,7 +596,7 @@
       "logo": "gironafm",
       "hasIcyMetadata": true,
       "lang": "ca",
-      "loudnessLufs": -8.6,
+      "loudnessLufs": -7.6,
       "lowBitrateUrl": "https://enacast.com/gironafm/streams/SD",
       "place": {
         "name": "Girona",
@@ -684,7 +684,7 @@
       "logo": "flaixbac",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -9.6,
+      "loudnessLufs": -7.8,
       "place": {
         "name": "Barcelona",
         "area": "Barcelonès",
@@ -708,7 +708,7 @@
       "logo": "rabradio",
       "hasIcyMetadata": true,
       "lang": "ca",
-      "loudnessLufs": -16,
+      "loudnessLufs": -14.6,
       "lowBitrateUrl": "https://s3.radio.co/sf09831a0e/low",
       "place": {
         "name": "Barcelona",
@@ -740,7 +740,6 @@
         "lat": 41.5483,
         "lon": 2.1075
       },
-      "newUntil": "2026-12-21",
       "band": "am",
       "region": "barcelona",
       "coverage": "territory"
@@ -889,6 +888,29 @@
       "region": "barcelona"
     },
     {
+      "id": "radiogracia",
+      "name": "Ràdio Gràcia",
+      "shortName": "Ràdio Gràcia",
+      "territory": "catalunya",
+      "category": "local",
+      "streamUrl": "https://usa20.fastcast4u.com:3590/;",
+      "streamType": "mp3",
+      "fallbackUrls": [],
+      "website": "https://radiogracia.net/",
+      "logo": "radiogracia",
+      "hasIcyMetadata": true,
+      "lang": "ca",
+      "place": {
+        "name": "Gràcia (Barcelona)",
+        "area": "Barcelonès",
+        "lat": 41.3997,
+        "lon": 2.1577
+      },
+      "band": "am",
+      "region": "barcelona",
+      "newUntil": "2027-01-08"
+    },
+    {
       "id": "mataroradio",
       "name": "Mataró Ràdio",
       "shortName": "Mataró",
@@ -903,7 +925,7 @@
       "logo": "mataroradio",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -14.2,
+      "loudnessLufs": -13,
       "lowBitrateUrl": "https://streaming.enacast.com/mataroradioSD.mp3",
       "place": {
         "name": "Mataró",
@@ -1030,7 +1052,7 @@
       "logo": "radiocastelldefels",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -14.2,
+      "loudnessLufs": -20.8,
       "place": {
         "name": "Castelldefels",
         "area": "Baix Llobregat",
@@ -1053,7 +1075,7 @@
       "logo": "elpratradio",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -18.9,
+      "loudnessLufs": -26.4,
       "place": {
         "name": "el Prat de Llobregat",
         "area": "Baix Llobregat",
@@ -1102,7 +1124,7 @@
       "logo": "radiogava",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -17.8,
+      "loudnessLufs": -18.8,
       "place": {
         "name": "Gavà",
         "area": "Baix Llobregat",
@@ -1222,7 +1244,7 @@
       "logo": "molinsdereiradio",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -16.4,
+      "loudnessLufs": -15.3,
       "place": {
         "name": "Molins de Rei",
         "area": "Baix Llobregat",
@@ -1247,7 +1269,7 @@
       "logo": "olesaradio",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -18.1,
+      "loudnessLufs": -21,
       "lowBitrateUrl": "https://streaming.enacast.com/olesaradioSD.mp3",
       "place": {
         "name": "Olesa de Montserrat",
@@ -1273,7 +1295,7 @@
       "logo": "radioesparreguera",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -27.1,
+      "loudnessLufs": -32.1,
       "place": {
         "name": "Esparreguera",
         "area": "Baix Llobregat",
@@ -1373,7 +1395,7 @@
       "logo": "radiosantquirze",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -3.5,
+      "loudnessLufs": -12.1,
       "lowBitrateUrl": "https://streaming.enacast.com/radiosantquirze56.mp3",
       "place": {
         "name": "Sant Quirze del Vallès",
@@ -1399,7 +1421,7 @@
       "logo": "onamalgrat",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -12.4,
+      "loudnessLufs": -11.1,
       "place": {
         "name": "Malgrat de Mar",
         "area": "Maresme",
@@ -1424,7 +1446,7 @@
       "logo": "radiotordera",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -13.4,
+      "loudnessLufs": -15,
       "place": {
         "name": "Tordera",
         "area": "Maresme",
@@ -1449,7 +1471,7 @@
       "logo": "punt7radiosantceloni",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -13.8,
+      "loudnessLufs": -14.8,
       "lowBitrateUrl": "https://streaming.enacast.com/punt7radiosantceloni56.mp3",
       "place": {
         "name": "Sant Celoni",
@@ -1575,7 +1597,7 @@
       "logo": "radiopalau",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -16.4,
+      "loudnessLufs": -18.9,
       "place": {
         "name": "Palau-solità i Plegamans",
         "area": "Vallès Occidental",
@@ -1708,7 +1730,7 @@
       "logo": "radiopalafolls",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -5.7,
+      "loudnessLufs": -7.4,
       "place": {
         "name": "Palafolls",
         "area": "Maresme",
@@ -1757,7 +1779,7 @@
       "logo": "radioarenysdemunt",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -15.4,
+      "loudnessLufs": -17.2,
       "lowBitrateUrl": "https://enacast.com/radioarenysdemunt/streams/SD",
       "place": {
         "name": "Arenys de Munt",
@@ -1783,7 +1805,7 @@
       "logo": "vilassardedaltradio",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -18.8,
+      "loudnessLufs": -17.4,
       "lowBitrateUrl": "https://streaming.enacast.com/radiovilassardedalt56.mp3",
       "place": {
         "name": "Vilassar de Dalt",
@@ -1835,7 +1857,7 @@
       "logo": "radiovila",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -25.1,
+      "loudnessLufs": -23.1,
       "place": {
         "name": "Viladecavalls",
         "area": "Vallès Occidental",
@@ -1860,7 +1882,7 @@
       "logo": "onacodinenca",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -25.9,
+      "loudnessLufs": -23.7,
       "lowBitrateUrl": "https://streaming.enacast.com/onacodinencaSD.mp3",
       "place": {
         "name": "Sant Feliu de Codines",
@@ -1907,7 +1929,7 @@
       "logo": "radiocabrera",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -18,
+      "loudnessLufs": -20.2,
       "place": {
         "name": "Cabrera de Mar",
         "area": "Maresme",
@@ -2007,7 +2029,7 @@
       "logo": "palafrugell",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -14.7,
+      "loudnessLufs": -13.5,
       "place": {
         "name": "Palafrugell",
         "area": "Baix Empordà",
@@ -2129,7 +2151,7 @@
       "logo": "llagosteraradio",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -11.8,
+      "loudnessLufs": -10.8,
       "place": {
         "name": "Llagostera",
         "area": "Gironès",
@@ -2152,7 +2174,7 @@
       "logo": "radiovilafant",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -8.8,
+      "loudnessLufs": -10.2,
       "place": {
         "name": "Vilafant",
         "area": "Alt Empordà",
@@ -2177,7 +2199,7 @@
       "logo": "radiocelra",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -16.3,
+      "loudnessLufs": -21.8,
       "lowBitrateUrl": "https://streaming.enacast.com/radiocelra56.mp3",
       "place": {
         "name": "Celrà",
@@ -2201,7 +2223,7 @@
       "logo": "radiobegur",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -16.1,
+      "loudnessLufs": -17.1,
       "lowBitrateUrl": "https://streaming.enacast.com/radiobegurSD.mp3",
       "place": {
         "name": "Begur",
@@ -2225,7 +2247,7 @@
       "logo": "radiosantgregori",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -22,
+      "loudnessLufs": -23.5,
       "place": {
         "name": "Sant Gregori",
         "area": "Gironès",
@@ -2250,7 +2272,7 @@
       "logo": "radiosantjoan",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -16.9,
+      "loudnessLufs": -15.8,
       "lowBitrateUrl": "https://streaming.enacast.com/rsjSD.mp3",
       "place": {
         "name": "Sant Joan les Fonts",
@@ -2323,7 +2345,7 @@
       "logo": "el9fm",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -9.3,
+      "loudnessLufs": -10.8,
       "place": {
         "name": "Vic",
         "area": "Osona",
@@ -2348,7 +2370,7 @@
       "logo": "radioona",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -11.1,
+      "loudnessLufs": -17.1,
       "lowBitrateUrl": "https://streaming.enacast.com/radioonaSD.mp3",
       "place": {
         "name": "Torelló",
@@ -2374,7 +2396,7 @@
       "logo": "solsonafm",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -19.2,
+      "loudnessLufs": -20.7,
       "place": {
         "name": "Solsona",
         "area": "Solsonès",
@@ -2621,7 +2643,7 @@
       "logo": "radiomaricel",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -23,
+      "loudnessLufs": -19.6,
       "place": {
         "name": "Sitges",
         "area": "Garraf",
@@ -2644,7 +2666,7 @@
       "logo": "radiopiera",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -9.7,
+      "loudnessLufs": -11.7,
       "place": {
         "name": "Piera",
         "area": "Anoia",
@@ -2716,7 +2738,7 @@
       "logo": "onalatorre",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -16.4,
+      "loudnessLufs": -17.7,
       "place": {
         "name": "la Torre de Claramunt",
         "area": "Anoia",
@@ -2741,7 +2763,7 @@
       "logo": "sarrocaradio",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -21.2,
+      "loudnessLufs": -19.9,
       "lowBitrateUrl": "https://streaming.enacast.com/santmartisarrocaSD.mp3",
       "place": {
         "name": "Sant Martí Sarroca",
@@ -2767,7 +2789,7 @@
       "logo": "onabitlles",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -24.4,
+      "loudnessLufs": -26.1,
       "lowBitrateUrl": "https://streaming.enacast.com/onabitlles56.mp3",
       "place": {
         "name": "Sant Pere de Riudebitlles",
@@ -2776,7 +2798,11 @@
         "lon": 1.7047
       },
       "band": "am",
-      "region": "penedes"
+      "region": "penedes",
+      "outage": {
+        "since": "2026-12-26",
+        "message": "L'emissió per internet d'Ona Bitlles ha fallat aquests dies (des del 26 de desembre). Si no sona, ja ho sabem i ho seguim."
+      }
     },
     {
       "id": "radiociutatdetarragona",
@@ -2868,7 +2894,7 @@
       "logo": "radiolhospitaletdelinfant",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -14.9,
+      "loudnessLufs": -20.9,
       "lowBitrateUrl": "https://streaming.enacast.com/radiohospitalet56.mp3",
       "place": {
         "name": "l'Hospitalet de l'Infant",
@@ -2877,11 +2903,7 @@
         "lon": 0.9236
       },
       "band": "am",
-      "region": "camp-de-tarragona",
-      "outage": {
-        "since": "2026-11-21",
-        "message": "L'emissió per internet de Ràdio l'Hospitalet de l'Infant ha fallat aquests dies (des del 21 de novembre). Si no sona, ja ho sabem i ho seguim."
-      }
+      "region": "camp-de-tarragona"
     },
     {
       "id": "constantiradio",
@@ -3099,7 +3121,7 @@
       "logo": "laplanaradio",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -18.6,
+      "loudnessLufs": -16.1,
       "lowBitrateUrl": "https://streaming.enacast.com/laplanaradio56.mp3",
       "place": {
         "name": "Santa Bàrbara",
@@ -3179,7 +3201,7 @@
       "logo": "radiosioagramunt",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -26.1,
+      "loudnessLufs": -24.6,
       "place": {
         "name": "Agramunt",
         "area": "Urgell",
@@ -3332,7 +3354,7 @@
       "logo": "ib3",
       "hasIcyMetadata": true,
       "lang": "ca",
-      "loudnessLufs": -19.5,
+      "loudnessLufs": -18.1,
       "badge": "Música",
       "place": {
         "name": "Palma",
@@ -3360,7 +3382,7 @@
       "logo": "onamed",
       "hasIcyMetadata": false,
       "lang": "ca",
-      "loudnessLufs": -14.9,
+      "loudnessLufs": -17,
       "lowBitrateUrl": "https://streaming.enacast.com/onamediterrania56.mp3",
       "place": {
         "name": "Palma",
